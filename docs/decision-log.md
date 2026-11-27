@@ -1710,3 +1710,7 @@ Gate 2 passed the round 3 changed parts of `b3e0e76`. The listing, nine product 
 ## 2026-11-27 (KST) — Change of Address published, live QA passed
 
 Post 184 (USPS Change of Address) published on schedule at 09:00 KST. Logged-out live QA about 09:20 KST passed (200 on the first fetch, canonical, 147-character meta, og, robots, JSON-LD, one H1, no comment form or pingback, image hash `f9d7b3f46a4befa1` equal to the repository file, alt 1,298 characters, "Two timing details", "7-10" and "364" present, no dollar or percent sign, 3 internal links 200, external links noopener, sitemap, feed, home, category; public posts 44). Backlog row 47 set to published. No action needed.
+
+## 2026-11-27 (KST) — Money Orders published, live QA passed
+
+Post 187 (USPS Money Orders) published on schedule at 3 PM KST. Logged-out live QA about 3:20 PM KST passed. The first two fetches returned a cached 404 although the post was already `publish` and listed in the sitemap, feed, home page and category page; later fetches returned 200 (known first-fetch cache behaviour for a new post). Canonical, 137-character meta, og, robots, JSON-LD, one H1, no comment form or pingback, image hash `d747d458a2e76edd` equal to the repository file, alt 1,209 characters, the FAQ and USPS.com ID wordings, "Form 6387", DMM 3.2.4 and 3.3.5 payee wording, no dollar or percent sign, the Claims link 200, external links noopener. Backlog row 48 set to published; public posts 45. No action needed.
