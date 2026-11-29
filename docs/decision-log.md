@@ -1740,3 +1740,7 @@ Drafted from the USPS.com Label Broker page and USPS FAQ 000006815; Gate 1 done 
 ## 2026-11-30 (KST) — TSA knives article drafted (fourth of six)
 
 Drafted from six TSA What Can I Bring pages (Knives, Pocket Knife, Swiss Army Knife, Utility Knives/Knife, Meat Cleavers, Utensils); Gate 1 done (34 of 34 phrase checks, absence checks on the item text). Two drafting errors were caught in review and fixed before commit: the count of pages carrying the sheathed advice (four, not five) and an overstated "three ways" for the butter-knife wording. Planned slot 2026-12-02 9 AM KST; it links to the scissors article, whose slot comes first. Backlog row 54.
+
+## 2026-11-30 (KST) — USPS Signature Confirmation article drafted (fifth of six)
+
+Drafted from two USPS FAQ articles (Signature Confirmation 000007319, Proof of Delivery 000007102) and the USPS.com extra services page; Gate 1 done (43 of 43 phrase checks, absence checks for the three differences). Demand is weak by the relative Trends index (reported to the user); it was kept because the topic is distinct from Certified Mail, Return Receipt and Registered Mail. All three pages state fees; the article gives none. Planned slot 2026-12-02 3 PM KST. Backlog row 55.

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1616" viewBox="0 0 800 1616" font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<title>Diagram of what USPS pages say about Signature Confirmation. What you get: the recipient&#x27;s signature and name, and the date, time and location of delivery. What it does not do: it does not provide USPS Tracking, expedite the mailing or give a guaranteed delivery time, it must be bought at the time of mailing, and the recipient or a responsible person must be present to sign. How to get the signature: track the item on USPS.com, choose Proof of Delivery and receive an email; Proof of Delivery is available for items with Signature Confirmation or an included signature service, in the 50 states, Puerto Rico and the Virgin Islands. The pages differ on which mail classes qualify, on photo ID before delivery, and on whether a delivery attempt is recorded.</title>
+<rect width="800" height="1616" fill="#ffffff"/>
+<text x="40" y="70" font-size="46" font-weight="bold" fill="#111827" text-anchor="start">USPS Signature Confirmation</text>
+<text x="40" y="120" font-size="32" fill="#374151" text-anchor="start">What the USPS pages say</text>
+<rect x="40" y="160" width="720" height="296" rx="14" fill="#dbeafe" stroke="#1e40af" stroke-width="4"/>
+<text x="70" y="218" font-size="38" font-weight="bold" fill="#111827" text-anchor="start">1. What you get</text>
+<text x="70" y="272" font-size="32" fill="#111827" text-anchor="start">The recipient&#x27;s signature and name, and</text>
+<text x="70" y="318" font-size="32" fill="#111827" text-anchor="start">the date, time and location of delivery.</text>
+<text x="70" y="364" font-size="32" fill="#111827" text-anchor="start">The recipient or a responsible person</text>
+<text x="70" y="410" font-size="32" fill="#111827" text-anchor="start">must be present to sign.</text>
+<rect x="40" y="486" width="720" height="296" rx="14" fill="#dcfce7" stroke="#166534" stroke-width="4"/>
+<text x="70" y="544" font-size="38" font-weight="bold" fill="#111827" text-anchor="start">2. What it does not do</text>
+<text x="70" y="598" font-size="32" fill="#111827" text-anchor="start">No USPS Tracking. It does not expedite</text>
+<text x="70" y="644" font-size="32" fill="#111827" text-anchor="start">the mailing or give a guaranteed delivery</text>
+<text x="70" y="690" font-size="32" fill="#111827" text-anchor="start">time. It must be bought at the time of</text>
+<text x="70" y="736" font-size="32" fill="#111827" text-anchor="start">mailing.</text>
+<rect x="40" y="812" width="720" height="342" rx="14" fill="#fef3c7" stroke="#92400e" stroke-width="4"/>
+<text x="70" y="870" font-size="38" font-weight="bold" fill="#111827" text-anchor="start">3. Getting the signature</text>
+<text x="70" y="924" font-size="32" fill="#111827" text-anchor="start">Track the item on USPS.com, choose Proof</text>
+<text x="70" y="970" font-size="32" fill="#111827" text-anchor="start">of Delivery and get an email. Available for</text>
+<text x="70" y="1016" font-size="32" fill="#111827" text-anchor="start">Signature Confirmation or an included</text>
+<text x="70" y="1062" font-size="32" fill="#111827" text-anchor="start">signature service; 50 states, Puerto Rico</text>
+<text x="70" y="1108" font-size="32" fill="#111827" text-anchor="start">and the Virgin Islands.</text>
+<rect x="40" y="1184" width="720" height="296" rx="14" fill="#f3f4f6" stroke="#4b5563" stroke-width="4" stroke-dasharray="10 8"/>
+<text x="70" y="1242" font-size="38" font-weight="bold" fill="#111827" text-anchor="start">Where the pages differ</text>
+<text x="70" y="1296" font-size="32" fill="#111827" text-anchor="start">Mail classes: four listed (FAQ) vs any</text>
+<text x="70" y="1342" font-size="32" fill="#111827" text-anchor="start">except Marketing Mail and Adult Signature</text>
+<text x="70" y="1388" font-size="32" fill="#111827" text-anchor="start">(USPS.com). Photo ID before delivery and</text>
+<text x="70" y="1434" font-size="32" fill="#111827" text-anchor="start">delivery attempts: only on USPS.com.</text>
+<text x="40" y="1538" font-size="28" fill="#374151" text-anchor="start">Sources: USPS FAQ 000007319 and 000007102;</text>
+<text x="40" y="1572" font-size="28" fill="#374151" text-anchor="start">USPS.com extra services page; read Nov. 30, 2026</text>
+</svg>
