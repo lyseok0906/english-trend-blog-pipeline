@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1708" viewBox="0 0 800 1708" font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<title>Diagram of what TSA says about knives on a plane, from six TSA pages. Knives: carry-on no, checked yes, except knives with rounded blades and blunt edges without serration such as butter knives, or plastic cutlery. Pocket knife: carry-on no, checked yes. Swiss Army knife: carry-on no, checked yes, except plastic or round-bladed butter knives. Utility knives: carry-on no, checked yes, required in checked bags with or without blades. Meat cleavers: carry-on no, checked yes. Utensils: header says carry-on yes, but the text says knives other than plastic or round-bladed butter knives are not allowed in carry-on bags. Sharp objects in checked bags should be sheathed or securely wrapped. The Knives page words the butter-knife exception more broadly than the Swiss Army Knife and Utensils pages, and the final decision rests with the TSA officer.</title>
+<rect width="800" height="1708" fill="#ffffff"/>
+<text x="40" y="70" font-size="46" font-weight="bold" fill="#111827" text-anchor="start">Knives on a Plane</text>
+<text x="40" y="120" font-size="32" fill="#374151" text-anchor="start">What six TSA pages say</text>
+<rect x="40" y="160" width="720" height="296" rx="14" fill="#dbeafe" stroke="#1e40af" stroke-width="4"/>
+<text x="70" y="218" font-size="38" font-weight="bold" fill="#111827" text-anchor="start">1. The Knives page</text>
+<text x="70" y="272" font-size="32" fill="#111827" text-anchor="start">Carry-on: no. Checked bags: yes. Except</text>
+<text x="70" y="318" font-size="32" fill="#111827" text-anchor="start">knives with rounded blades and blunt edges</text>
+<text x="70" y="364" font-size="32" fill="#111827" text-anchor="start">without serration, such as butter knives,</text>
+<text x="70" y="410" font-size="32" fill="#111827" text-anchor="start">or plastic cutlery.</text>
+<rect x="40" y="486" width="720" height="296" rx="14" fill="#dcfce7" stroke="#166534" stroke-width="4"/>
+<text x="70" y="544" font-size="38" font-weight="bold" fill="#111827" text-anchor="start">2. Other knife pages</text>
+<text x="70" y="598" font-size="32" fill="#111827" text-anchor="start">Pocket knife, Swiss Army knife, utility</text>
+<text x="70" y="644" font-size="32" fill="#111827" text-anchor="start">knives and meat cleavers: carry-on no,</text>
+<text x="70" y="690" font-size="32" fill="#111827" text-anchor="start">checked yes. Utility knives: checked bags</text>
+<text x="70" y="736" font-size="32" fill="#111827" text-anchor="start">with or without blades.</text>
+<rect x="40" y="812" width="720" height="342" rx="14" fill="#fef3c7" stroke="#92400e" stroke-width="4"/>
+<text x="70" y="870" font-size="38" font-weight="bold" fill="#111827" text-anchor="start">3. Utensils, and checked bags</text>
+<text x="70" y="924" font-size="32" fill="#111827" text-anchor="start">Utensils header: carry-on yes. Its text:</text>
+<text x="70" y="970" font-size="32" fill="#111827" text-anchor="start">knives except plastic or round-bladed</text>
+<text x="70" y="1016" font-size="32" fill="#111827" text-anchor="start">butter knives are not allowed in carry-on.</text>
+<text x="70" y="1062" font-size="32" fill="#111827" text-anchor="start">In checked bags, sharp objects should be</text>
+<text x="70" y="1108" font-size="32" fill="#111827" text-anchor="start">sheathed or securely wrapped.</text>
+<rect x="40" y="1184" width="720" height="388" rx="14" fill="#f3f4f6" stroke="#4b5563" stroke-width="4" stroke-dasharray="10 8"/>
+<text x="70" y="1242" font-size="38" font-weight="bold" fill="#111827" text-anchor="start">Where the pages differ</text>
+<text x="70" y="1296" font-size="32" fill="#111827" text-anchor="start">The Knives page words the butter-knife</text>
+<text x="70" y="1342" font-size="32" fill="#111827" text-anchor="start">exception more broadly (rounded blades,</text>
+<text x="70" y="1388" font-size="32" fill="#111827" text-anchor="start">blunt edges, plastic cutlery) than the Swiss</text>
+<text x="70" y="1434" font-size="32" fill="#111827" text-anchor="start">Army and Utensils pages. Two pages date</text>
+<text x="70" y="1480" font-size="32" fill="#111827" text-anchor="start">from 2023, four from 2017. The TSA officer</text>
+<text x="70" y="1526" font-size="32" fill="#111827" text-anchor="start">decides.</text>
+<text x="40" y="1630" font-size="28" fill="#374151" text-anchor="start">Sources: six TSA What Can I Bring pages;</text>
+<text x="40" y="1664" font-size="28" fill="#374151" text-anchor="start">read Nov. 30, 2026</text>
+</svg>

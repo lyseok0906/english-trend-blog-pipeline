@@ -1736,3 +1736,7 @@ Drafted from three TSA What Can I Bring pages (Scissors, Multi-tools, Sewing Nee
 ## 2026-11-30 (KST) — USPS Label Broker article drafted (third of six)
 
 Drafted from the USPS.com Label Broker page and USPS FAQ 000006815; Gate 1 done (54 of 54 phrase checks). Kept separate from the Click-N-Ship article by centring on the Label Broker ID, the printer and no-printer routes, and the FAQ's limits; the return-label phrase is covered through the store-sent QR code instead of a separate article. The body links to the Click-N-Ship article, which must be public first (otherwise the link is removed before publishing). Planned slot 2026-12-01 3 PM KST. Backlog row 53.
+
+## 2026-11-30 (KST) — TSA knives article drafted (fourth of six)
+
+Drafted from six TSA What Can I Bring pages (Knives, Pocket Knife, Swiss Army Knife, Utility Knives/Knife, Meat Cleavers, Utensils); Gate 1 done (34 of 34 phrase checks, absence checks on the item text). Two drafting errors were caught in review and fixed before commit: the count of pages carrying the sheathed advice (four, not five) and an overstated "three ways" for the butter-knife wording. Planned slot 2026-12-02 9 AM KST; it links to the scissors article, whose slot comes first. Backlog row 54.
