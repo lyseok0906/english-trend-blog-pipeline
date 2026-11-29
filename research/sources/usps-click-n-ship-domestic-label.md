@@ -1,0 +1,9 @@
+# Sources: USPS Click-N-Ship domestic labels
+
+Read 2026-11-30 (KST) in the built-in browser; source wording and features may change. None of the three pages shows an update date.
+
+- S1: https://faq.usps.com/articles/Knowledge/How-do-I-print-a-Click-N-Ship-label — USPS FAQ 000007274. Four steps for a domestic label (label information incl. domestic return address, service and extra services, cart review, billing and Pay and Print), payment confirmation options, Shipping History printing until 11:59 PM CST of the shipping date, Label Broker QR code, printer and paper, label placement and tape, shipping-date rule and stale-date returns, 2-up option, duplicate label rule (unique label number, Postal Inspection Service list, fraud), "only white paper ... or self-adhesive", Shipping History "as far back as six (6) months".
+- S2: https://faq.usps.com/articles/Knowledge/Click-N-Ship-The-Basics — USPS FAQ 000007500 (refers to user guides dated November 2026). Account requirement, products list, payment methods, extra services (Label Delivery prevents printing), printing options, placement, "cannot be altered" and manually altered labels, refund reasons and timeframe (30 days online, 30-60 days by email, none after 60), First-Class Mail letters and flats refunded by email, Shipping History actions, Print at Post Office route (8-10 character Label Broker ID), SCAN Form rules, business shippers' return labels, "self-adhesive recommended / plain white acceptable".
+- S3: https://www.usps.com/ship/online-shipping.htm — USPS.com page "Online Shipping with Click-N-Ship". Three services named, free account, drop-off or free package pickup (restrictions), return labels printed free and charged on use, Shipping History as a record. The page also states a Label Delivery fee and discount claims; the article gives none of these amounts.
+
+Not used: the Label Broker page and FAQ (reserved for the separate Label Broker article); user-guide PDFs.
