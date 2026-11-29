@@ -1732,3 +1732,7 @@ The bundle draft was re-read against the three USPS pages (103 of 103 phrase che
 ## 2026-11-30 (KST) — TSA scissors article drafted (second of six)
 
 Drafted from three TSA What Can I Bring pages (Scissors, Multi-tools, Sewing Needles); Gate 1 done (21 of 21 phrase checks). The pages are dated 2017 and 2018, which the article states; it makes no claim about current checkpoint practice. Planned slot 2026-12-01 9 AM KST, after Gate 2 and a pre-publication re-read. Backlog row 52.
+
+## 2026-11-30 (KST) — USPS Label Broker article drafted (third of six)
+
+Drafted from the USPS.com Label Broker page and USPS FAQ 000006815; Gate 1 done (54 of 54 phrase checks). Kept separate from the Click-N-Ship article by centring on the Label Broker ID, the printer and no-printer routes, and the FAQ's limits; the return-label phrase is covered through the store-sent QR code instead of a separate article. The body links to the Click-N-Ship article, which must be public first (otherwise the link is removed before publishing). Planned slot 2026-12-01 3 PM KST. Backlog row 53.

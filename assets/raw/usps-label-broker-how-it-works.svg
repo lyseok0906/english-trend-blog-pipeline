@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1616" viewBox="0 0 800 1616" font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<title>Diagram of what USPS pages say about Label Broker. Step 1, get an ID: Click-N-Ship (choose print later at the Post Office), or a store or ecommerce platform sending a returns label by email or text; you receive a QR code with an 8 to 10 character Label Broker ID. Step 2, print: with a printer, enter the ID and ZIP code in the Label Broker tool on USPS.com and download a PDF; without a printer, pack and seal the package and take it and the ID to a Post Office that supports Label Broker, where a retail associate or a self-service kiosk prints the label. Limits from the FAQ: the label is printed at the Post Office and cannot be taken home, no extra services can be added, labels needing a customs form or First-Class Mail letters are not eligible, and up to 11 labels fit in one QR code. The pages differ on how many Post Offices have Label Broker and on who attaches the label.</title>
+<rect width="800" height="1616" fill="#ffffff"/>
+<text x="40" y="70" font-size="46" font-weight="bold" fill="#111827" text-anchor="start">USPS Label Broker</text>
+<text x="40" y="120" font-size="32" fill="#374151" text-anchor="start">Print a prepaid label without a printer</text>
+<rect x="40" y="160" width="720" height="296" rx="14" fill="#dbeafe" stroke="#1e40af" stroke-width="4"/>
+<text x="70" y="218" font-size="38" font-weight="bold" fill="#111827" text-anchor="start">1. Get a Label Broker ID</text>
+<text x="70" y="272" font-size="32" fill="#111827" text-anchor="start">Click-N-Ship: choose print later at the</text>
+<text x="70" y="318" font-size="32" fill="#111827" text-anchor="start">Post Office. Or a store or platform emails</text>
+<text x="70" y="364" font-size="32" fill="#111827" text-anchor="start">or texts you a returns label. You get a</text>
+<text x="70" y="410" font-size="32" fill="#111827" text-anchor="start">QR code with an 8-10 character ID.</text>
+<rect x="40" y="486" width="720" height="342" rx="14" fill="#dcfce7" stroke="#166534" stroke-width="4"/>
+<text x="70" y="544" font-size="38" font-weight="bold" fill="#111827" text-anchor="start">2. Print the label</text>
+<text x="70" y="598" font-size="32" fill="#111827" text-anchor="start">With a printer: enter the ID and ZIP code</text>
+<text x="70" y="644" font-size="32" fill="#111827" text-anchor="start">in the Label Broker tool and download a</text>
+<text x="70" y="690" font-size="32" fill="#111827" text-anchor="start">PDF. Without: take the package and ID to</text>
+<text x="70" y="736" font-size="32" fill="#111827" text-anchor="start">a Post Office; an associate or a self-</text>
+<text x="70" y="782" font-size="32" fill="#111827" text-anchor="start">service kiosk prints the label.</text>
+<rect x="40" y="858" width="720" height="296" rx="14" fill="#fef3c7" stroke="#92400e" stroke-width="4"/>
+<text x="70" y="916" font-size="38" font-weight="bold" fill="#111827" text-anchor="start">3. Limits (from the FAQ)</text>
+<text x="70" y="970" font-size="32" fill="#111827" text-anchor="start">Printed at the Post Office; cannot be</text>
+<text x="70" y="1016" font-size="32" fill="#111827" text-anchor="start">taken home. No extra services. No labels</text>
+<text x="70" y="1062" font-size="32" fill="#111827" text-anchor="start">that need a customs form or First-Class</text>
+<text x="70" y="1108" font-size="32" fill="#111827" text-anchor="start">Mail letters. Up to 11 labels per QR code.</text>
+<rect x="40" y="1184" width="720" height="296" rx="14" fill="#f3f4f6" stroke="#4b5563" stroke-width="4" stroke-dasharray="10 8"/>
+<text x="70" y="1242" font-size="38" font-weight="bold" fill="#111827" text-anchor="start">Where the pages differ</text>
+<text x="70" y="1296" font-size="32" fill="#111827" text-anchor="start">How many Post Offices: most (FAQ) vs</text>
+<text x="70" y="1342" font-size="32" fill="#111827" text-anchor="start">those with a counter or kiosk (page).</text>
+<text x="70" y="1388" font-size="32" fill="#111827" text-anchor="start">Who attaches the label: the Retail Window</text>
+<text x="70" y="1434" font-size="32" fill="#111827" text-anchor="start">(FAQ) vs you at the kiosk (page).</text>
+<text x="40" y="1538" font-size="28" fill="#374151" text-anchor="start">Sources: USPS FAQ 000006815; USPS.com</text>
+<text x="40" y="1572" font-size="28" fill="#374151" text-anchor="start">Label Broker page; read Nov. 30, 2026</text>
+</svg>
