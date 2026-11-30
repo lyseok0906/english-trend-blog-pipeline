@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1524" viewBox="0 0 800 1524" font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<title>Diagram of what USPS pages say about mail theft. Protect your mail: pick up mail promptly; if you cannot be home, use Delivery Instructions, Hold for Pickup, USPS Smart Lockers or Hold Mail (3 to 30 days); do not send cash; consider Signature Confirmation. If a check was stolen: contact your bank, file a report with local police and the Postal Inspection Service at mailtheft.uspis.gov or 1-877-876-2455; Treasury checks are reported to the issuing agency. Where to report: a package with a tracking number uses the form &#x27;Where is my package?&#x27;, letter mail or a package without tracking uses &#x27;Where is my mail?&#x27;, an active crime is a 911 call, and a suspected USPS employee goes to the USPS Office of Inspector General. The pages differ in how much detail they give on tips and on where to report.</title>
+<rect width="800" height="1524" fill="#ffffff"/>
+<text x="40" y="70" font-size="46" font-weight="bold" fill="#111827" text-anchor="start">USPS Mail Theft</text>
+<text x="40" y="120" font-size="32" fill="#374151" text-anchor="start">What the USPS pages say</text>
+<rect x="40" y="160" width="720" height="296" rx="14" fill="#dbeafe" stroke="#1e40af" stroke-width="4"/>
+<text x="70" y="218" font-size="38" font-weight="bold" fill="#111827" text-anchor="start">1. Protect your mail</text>
+<text x="70" y="272" font-size="32" fill="#111827" text-anchor="start">Pick up mail promptly. If away: Delivery</text>
+<text x="70" y="318" font-size="32" fill="#111827" text-anchor="start">Instructions, Hold for Pickup, Smart</text>
+<text x="70" y="364" font-size="32" fill="#111827" text-anchor="start">Lockers or Hold Mail (3 to 30 days).</text>
+<text x="70" y="410" font-size="32" fill="#111827" text-anchor="start">Do not send cash.</text>
+<rect x="40" y="486" width="720" height="296" rx="14" fill="#dcfce7" stroke="#166534" stroke-width="4"/>
+<text x="70" y="544" font-size="38" font-weight="bold" fill="#111827" text-anchor="start">2. If a check was stolen</text>
+<text x="70" y="598" font-size="32" fill="#111827" text-anchor="start">Call your bank. Report to local police and</text>
+<text x="70" y="644" font-size="32" fill="#111827" text-anchor="start">USPIS: mailtheft.uspis.gov or</text>
+<text x="70" y="690" font-size="32" fill="#111827" text-anchor="start">1-877-876-2455. Treasury checks go to</text>
+<text x="70" y="736" font-size="32" fill="#111827" text-anchor="start">the agency that issued the check.</text>
+<rect x="40" y="812" width="720" height="296" rx="14" fill="#fef3c7" stroke="#92400e" stroke-width="4"/>
+<text x="70" y="870" font-size="38" font-weight="bold" fill="#111827" text-anchor="start">3. Where to report</text>
+<text x="70" y="924" font-size="32" fill="#111827" text-anchor="start">Tracking number: &quot;Where is my package?&quot;</text>
+<text x="70" y="970" font-size="32" fill="#111827" text-anchor="start">No tracking: &quot;Where is my mail?&quot;</text>
+<text x="70" y="1016" font-size="32" fill="#111827" text-anchor="start">Active crime: call 911. Suspected USPS</text>
+<text x="70" y="1062" font-size="32" fill="#111827" text-anchor="start">employee: USPS Office of Inspector General.</text>
+<rect x="40" y="1138" width="720" height="250" rx="14" fill="#f3f4f6" stroke="#4b5563" stroke-width="4" stroke-dasharray="10 8"/>
+<text x="70" y="1196" font-size="38" font-weight="bold" fill="#111827" text-anchor="start">Where the pages differ</text>
+<text x="70" y="1250" font-size="32" fill="#111827" text-anchor="start">Tips: the FAQ is more detailed. Check and</text>
+<text x="70" y="1296" font-size="32" fill="#111827" text-anchor="start">vandalism steps: FAQ only. Reporting paths</text>
+<text x="70" y="1342" font-size="32" fill="#111827" text-anchor="start">are worded differently on each page.</text>
+<text x="40" y="1446" font-size="28" fill="#374151" text-anchor="start">Sources: USPS FAQ 000007940; USPIS pages</text>
+<text x="40" y="1480" font-size="28" fill="#374151" text-anchor="start">Mail &amp; Package Theft and Report; read Nov. 30, 2026</text>
+</svg>
