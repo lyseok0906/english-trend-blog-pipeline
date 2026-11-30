@@ -4,7 +4,7 @@ slug: usps-self-service-kiosk-how-it-works
 meta_description: "What USPS self-service kiosks can do, where to find one, and how a Label Broker kiosk can print a prepaid shipping label."
 category: Postal service and stamps
 focus_keyword: usps self service kiosk
-status: draft
+status: ready
 date: 2026-12-03
 internal_link_candidates: usps-label-broker-how-it-works (scheduled; verify public before publishing), usps-tracking-status-what-it-means
 image: assets/optimized/usps-self-service-kiosk-how-it-works.png

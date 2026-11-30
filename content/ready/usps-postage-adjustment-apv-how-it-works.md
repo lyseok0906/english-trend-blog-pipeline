@@ -4,7 +4,7 @@ slug: usps-postage-adjustment-apv-how-it-works
 meta_description: "Why USPS adjusts some online shipping labels, where shippers are notified, and how to dispute an Automated Package Verification adjustment."
 category: Postal service and stamps
 focus_keyword: usps postage adjustment
-status: draft
+status: ready
 date: 2026-12-03
 internal_link_candidates: usps-click-n-ship-domestic-label, usps-free-shipping-supplies-how-it-works
 image: assets/optimized/usps-postage-adjustment-apv-how-it-works.png
