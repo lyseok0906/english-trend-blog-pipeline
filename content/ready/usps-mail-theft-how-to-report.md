@@ -4,7 +4,7 @@ slug: usps-mail-theft-how-to-report
 meta_description: "What USPS pages say about mail theft: how to protect your mail, what to do if a check is stolen, and where to report it. Three pages compared."
 category: Postal service and stamps
 focus_keyword: usps mail theft
-status: draft
+status: ready
 date: 2026-11-30
 internal_link_candidates: usps-hold-mail-how-it-works, usps-smart-locker-vs-parcel-locker, usps-change-of-address-how-it-works (all published); each appears once in the body with link text matching the title.
 image: assets/optimized/usps-mail-theft-how-to-report.png

@@ -1784,3 +1784,7 @@ Slot: because the 2026-11-30 9 AM KST slot had already passed, the user decided 
 ## 2026-11-30 (KST) — Mail theft Gate 2 round 2 FIX applied
 
 Gate 2 (user relay, `eb0a078`) found the same tracking-number scope issue once more in the body bullet "Where to report" (it said the two forms depend on whether the item has a tracking number) and the front matter date still 2026-12-03. The bullet now names the two FAQ forms by what they are for (package with a tracking number; letter mail or package without one) and the date is 2026-11-30 for the 9 PM KST slot. No other change.
+
+## 2026-11-30 (KST) — Mail theft scheduled for 9 PM KST
+
+After Gate 2 PASS on `25d2140`, the three source pages were re-read (FAQ 000007940 dated Oct 5, 2026 and the two USPIS pages; unchanged). Built from the pushed `25d2140` files: media 203 (SHA-256 prefix `7fa8543bee8a370c` matched), post 204 in Postal service and stamps, Rank Math description (142 characters) and keyword set, editor 0 invalid blocks, 375 and 320 px previews without overflow, the three internal links public. Scheduled for 2026-11-30 21:00 KST (12:00 UTC, status `future` read back). Live QA reminder set for 21:20 KST. Moved to `content/ready/`.
