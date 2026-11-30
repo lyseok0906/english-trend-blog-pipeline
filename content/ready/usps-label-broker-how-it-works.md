@@ -4,7 +4,7 @@ slug: usps-label-broker-how-it-works
 meta_description: "How USPS Label Broker works: bring a QR code or 8-10 character ID and your package to a Post Office or kiosk to print a prepaid label."
 category: Postal service and stamps
 focus_keyword: usps label broker
-status: draft
+status: ready
 date: 2026-12-01
 internal_link_candidates: usps-package-pickup-how-it-works (published), usps-click-n-ship-domestic-label (draft; its slot must come first, otherwise remove this link before publishing); each appears once in the body with link text matching the title.
 image: assets/optimized/usps-label-broker-how-it-works.png
