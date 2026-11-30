@@ -4,7 +4,7 @@ slug: usps-click-n-ship-domestic-label
 meta_description: "How USPS Click-N-Ship works: creating a domestic label, paying, printing at home or through Label Broker, the shipping date and refunds."
 category: Postal service and stamps
 focus_keyword: usps click n ship
-status: draft
+status: ready
 date: 2026-11-30
 internal_link_candidates: usps-refund-how-it-works, usps-package-pickup-how-it-works, usps-free-shipping-supplies-how-it-works (all published before this slot); each appears once in the body with link text matching the title.
 image: assets/optimized/usps-click-n-ship-domestic-label.png

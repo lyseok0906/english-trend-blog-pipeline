@@ -1756,3 +1756,7 @@ Gate 2 (user relay, checked at `55a3a91`) returned FIX on the Click-N-Ship artic
 ## 2026-11-30 (KST) — FAQ dates added to three USPS drafts before publishing
 
 While re-reading sources before publishing Click-N-Ship, the FAQ article view (faq.usps.com/s/article/...) turned out to show update dates that the older /articles/Knowledge/ URLs used for Gate 1 do not: 000007274 May 19, 2026; 000007500 Nov 19, 2026; 000006815 May 28, 2026; 000007319 Oct 17, 2024; 000007102 Jul 12, 2023. The statements "no update date shown" in the Click-N-Ship, Label Broker and Signature Confirmation drafts were corrected (intro and Sources only; no claim text changed). The mail theft draft already used the dated article view (Oct 5, 2026). Needs a quick Gate 2 check with the next push.
+
+## 2026-11-30 (KST) — Click-N-Ship scheduled
+
+After Gate 2 PASS on `00aff33` and on the FAQ date edits in `e982c45`, the three source pages were re-read right before publishing (FAQ 000007274 and 000007500 key passages incl. the refund timeframe, USPS.com page return-label and pickup lines; no content changes). The post was built from the pushed `e982c45` files: media 195 (SHA-256 prefix `5fbc139e26590d13` matched), post 196 in Postal service and stamps, Rank Math description and focus keyword set, editor 0 invalid blocks, 375 and 320 px previews without horizontal overflow, three internal links public. Scheduled for 2026-11-30 15:00 KST (06:00 UTC, status `future` read back). Live QA reminder set for 15:20 KST. Moved to `content/ready/`.
