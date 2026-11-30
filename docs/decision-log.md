@@ -1748,3 +1748,7 @@ Drafted from two USPS FAQ articles (Signature Confirmation 000007319, Proof of D
 ## 2026-11-30 (KST) — USPS Mail Theft article drafted (sixth of six)
 
 Drafted from the USPS FAQ "Mail Theft" (000007940) and two Postal Inspection Service pages (Mail & Package Theft, Report); Gate 1 done (71 of 71 phrase checks, absence checks for the tip-detail, tracking-number and "do not say" items). Demand is low by the relative Trends index; kept because the three official pages are clear and the topic is distinct from the other USPS posts. The article gives no amounts and does not repeat the arrest figures on the USPIS page. Planned slot 2026-12-03 9 AM KST is outside the requested range and needs the user's approval; if the user declines, it waits for the next free slot. Backlog row 56.
+
+## 2026-11-30 (KST) — Click-N-Ship Gate 2 round 1 = FIX applied
+
+Gate 2 (user relay, checked at `55a3a91`) returned FIX on the Click-N-Ship article: (1) refund timeframe boundaries, (2) source differences read as conflicts, (3) print-after-ship-date sentence. Re-read the live FAQ 000007500 refund section and fixed only those parts: the three refund conditions are stated as the page words them, the differences section is retitled and framed as detail or scope (diagram gray card and alt updated), and the Shipping History print deadline is stated without extending it to Label Broker. Nothing else changed. The other five drafts have no Gate 2 verdict yet.

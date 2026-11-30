@@ -8,7 +8,7 @@ status: draft
 date: 2026-11-30
 internal_link_candidates: usps-refund-how-it-works, usps-package-pickup-how-it-works, usps-free-shipping-supplies-how-it-works (all published before this slot); each appears once in the body with link text matching the title.
 image: assets/optimized/usps-click-n-ship-domestic-label.png
-image_alt: "Diagram of what USPS pages say about creating a domestic Click-N-Ship label. Step 1, create: sign in to a free USPS.com account, enter the return and delivery addresses, package details and shipping date, choose a service and extra services, review the cart and pay. Step 2, print: at home on a laser or high-quality inkjet printer, save as a PDF, or use Label Broker, which emails a QR code to take with the package to a Post Office. Step 3, rules: mail the package on the shipping date on the label, a label cannot be altered and has a unique label number that works once, so print a new label and request a refund if there is an error. The pages differ on paper type, how long Shipping History goes back and who can create return labels."
+image_alt: "Diagram of what USPS pages say about creating a domestic Click-N-Ship label. Step 1, create: sign in to a free USPS.com account, enter the return and delivery addresses, package details and shipping date, choose a service and extra services, review the cart and pay. Step 2, print: at home on a laser or high-quality inkjet printer, save as a PDF, or use Label Broker, which emails a QR code to take with the package to a Post Office. Step 3, rules: mail the package on the shipping date on the label, a label cannot be altered and has a unique label number that works once, so print a new label and request a refund if there is an error. The pages word paper type, Shipping History and return labels with different detail."
 ---
 
 # USPS Click-N-Ship: How to Create and Print a Domestic Shipping Label
@@ -17,7 +17,7 @@ image_alt: "Diagram of what USPS pages say about creating a domestic Click-N-Shi
 
 This article uses the USPS FAQ "How do I print a Click-N-Ship label?" (Article 000007274), the USPS FAQ "Click-N-Ship: The Basics" (Article 000007500, which refers to user guides dated November 2026) and the USPS.com page "Online Shipping with Click-N-Ship," all read on November 30, 2026. None of the three pages shows an update date. The pages mention prices and fees for some services; this article gives no amounts. It covers one domestic package. International, military and business-only features follow different steps.
 
-![Diagram of what USPS pages say about creating a domestic Click-N-Ship label. Step 1, create: sign in to a free USPS.com account, enter the return and delivery addresses, package details and shipping date, choose a service and extra services, review the cart and pay. Step 2, print: at home on a laser or high-quality inkjet printer, save as a PDF, or use Label Broker, which emails a QR code to take with the package to a Post Office. Step 3, rules: mail the package on the shipping date on the label, a label cannot be altered and has a unique label number that works once, so print a new label and request a refund if there is an error. The pages differ on paper type, how long Shipping History goes back and who can create return labels.](assets/optimized/usps-click-n-ship-domestic-label.png)
+![Diagram of what USPS pages say about creating a domestic Click-N-Ship label. Step 1, create: sign in to a free USPS.com account, enter the return and delivery addresses, package details and shipping date, choose a service and extra services, review the cart and pay. Step 2, print: at home on a laser or high-quality inkjet printer, save as a PDF, or use Label Broker, which emails a QR code to take with the package to a Post Office. Step 3, rules: mail the package on the shipping date on the label, a label cannot be altered and has a unique label number that works once, so print a new label and request a refund if there is an error. The pages word paper type, Shipping History and return labels with different detail.](assets/optimized/usps-click-n-ship-domestic-label.png)
 
 ## What you need to start
 
@@ -51,7 +51,7 @@ The first FAQ says that if you print a second copy by accident, you should disca
 
 ## Refunds on unused labels
 
-"The Basics" gives three example reasons to request a refund: you decide not to ship, you could not print the label before 11:59 pm on the ship date, or you find an error after printing, such as a missing barcode or the wrong ship date. Labels are eligible within 30 days of the label creation date if no barcode scan event appears in USPS's system and no refund was requested before. Between 30 and 60 days, the page says you can start a refund by emailing the Click-N-Ship Help Desk, and it says refunds are not granted after 60 calendar days. Click-N-Ship cannot refund First-Class Mail letters or large envelopes online; the page says to submit those through its email form. Our article [USPS Refunds: What Can Be Refunded, When to Ask and What You Need](https://statesideexplained.com/usps-refund-how-it-works/) covers refunds across USPS services.
+"The Basics" gives three example reasons to request a refund: you decide not to ship, you could not print the label before 11:59 pm on the ship date, or you find an error after printing, such as a missing barcode or the wrong ship date. The page says labels are eligible for refunds within 30 days of the label creation date if no barcode scan event shows up in USPS's system and no refund was previously requested or processed. If it has been more than 30 days but less than 60 days since the label was created, it says you can start a refund by emailing the Click-N-Ship Help Desk. It also says refund requests will not be granted after sixty (60) calendar days have elapsed from the date the label was created. Click-N-Ship cannot refund First-Class Mail letters or large envelopes online; the page says to submit those through its email form. Our article [USPS Refunds: What Can Be Refunded, When to Ask and What You Need](https://statesideexplained.com/usps-refund-how-it-works/) covers refunds across USPS services.
 
 ## After the label is ready
 
@@ -59,16 +59,18 @@ The USPS.com page says you can drop packages off at a Post Office or schedule a 
 
 Shipping History keeps a record of the labels you bought. "The Basics" says its actions include tracking a shipment, printing or reprinting a label, saving a PDF, shipping again, requesting a refund and creating a return label, with print, reprint and PDF available only until midnight CST of the ship date. For orders with two or more labels, it says Click-N-Ship automatically provides a SCAN Form, which must be printed by 11:59 pm CST on the ship date.
 
-## Where the pages differ
+## What each page words differently
 
-- **Paper.** The first FAQ says only white paper should be used for labels, or you can buy self-adhesive labels. "The Basics" recommends self-adhesive labels and says plain white paper is acceptable.
-- **Shipping History.** The first FAQ says the Shipping History tab shows shipments going back as far as six months. "The Basics" says Shipping History keeps a record of all labels purchased, and does not give that limit.
-- **Return labels.** The USPS.com page says return labels can be printed for free and you are only charged once they are used. "The Basics" says business shippers can generate return labels, and the page read does not say that personal accounts can.
-- **Services.** The USPS.com page names three services. "The Basics" lists more products as available with Click-N-Ship.
+These are differences in detail or scope, not rules that contradict each other.
+
+- **Paper.** Both FAQs allow plain white paper and self-adhesive labels. The first FAQ says only white paper should be used for labels, or you can buy self-adhesive labels. "The Basics" recommends self-adhesive labels and says plain white paper is acceptable.
+- **Shipping History.** The first FAQ says the Shipping History tab shows shipments going back as far as six months. "The Basics" describes Shipping History as a record of the labels you bought and does not give a time limit, so the two pages cover different things.
+- **Return labels.** The USPS.com page says return labels can be printed for free and you are only charged once they are used. "The Basics" describes return labels for business shippers. The pages read do not say whether personal accounts can create them, and this article cannot tell whether the pages cover different account types.
+- **Services.** The USPS.com page names three services as the easiest ways to buy postage. "The Basics" gives a longer list of products available with Click-N-Ship.
 
 ## What the pages do not say
 
-They do not say how long printing a Label Broker label takes at the counter, or which Post Offices support it beyond the emailed list. They do not say whether a label can be printed after the ship date has passed; the pages only say the print, reprint and PDF options end with that date. This article does not cover international, military or customs labels, or the business-only features.
+They do not say how long printing a Label Broker label takes at the counter, or which Post Offices support it beyond the emailed list. The first FAQ gives the Shipping History deadline for printing as 11:59 PM CST of the shipping date, and "The Basics" says the print, reprint and PDF actions in Shipping History end at midnight CST of the ship date. The pages read do not say whether that deadline also applies to the Label Broker routes, which instead say the label must be used on or before the shipping date on it. This article does not cover international, military or customs labels, or the business-only features.
 
 ## Sources
 

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="1616" viewBox="0 0 800 1616" font-family="Liberation Sans, Arial, Helvetica, sans-serif">
-<title>Diagram of what USPS pages say about creating a domestic Click-N-Ship label. Step 1, create: sign in to a free USPS.com account, enter the return and delivery addresses, package details and shipping date, choose a service and extra services, review the cart and pay. Step 2, print: at home on a laser or high-quality inkjet printer, save as a PDF, or use Label Broker, which emails a QR code to take with the package to a Post Office. Step 3, rules: mail the package on the shipping date on the label, a label cannot be altered and has a unique label number that works once, so print a new label and request a refund if there is an error. The pages differ on paper type, how long Shipping History goes back and who can create return labels.</title>
+<title>Diagram of what USPS pages say about creating a domestic Click-N-Ship label. Step 1, create: sign in to a free USPS.com account, enter the return and delivery addresses, package details and shipping date, choose a service and extra services, review the cart and pay. Step 2, print: at home on a laser or high-quality inkjet printer, save as a PDF, or use Label Broker, which emails a QR code to take with the package to a Post Office. Step 3, rules: mail the package on the shipping date on the label, a label cannot be altered and has a unique label number that works once, so print a new label and request a refund if there is an error. The pages word paper type, Shipping History and return labels with different detail.</title>
 <rect width="800" height="1616" fill="#ffffff"/>
 <text x="40" y="70" font-size="46" font-weight="bold" fill="#111827" text-anchor="start">USPS Click-N-Ship</text>
 <text x="40" y="120" font-size="32" fill="#374151" text-anchor="start">How a domestic label works</text>
@@ -23,11 +23,11 @@
 <text x="70" y="1062" font-size="32" fill="#111827" text-anchor="start">error, print a new label and request</text>
 <text x="70" y="1108" font-size="32" fill="#111827" text-anchor="start">a refund.</text>
 <rect x="40" y="1184" width="720" height="296" rx="14" fill="#f3f4f6" stroke="#4b5563" stroke-width="4" stroke-dasharray="10 8"/>
-<text x="70" y="1242" font-size="38" font-weight="bold" fill="#111827" text-anchor="start">Where the pages differ</text>
-<text x="70" y="1296" font-size="32" fill="#111827" text-anchor="start">Paper: white only, or self-adhesive, vs</text>
-<text x="70" y="1342" font-size="32" fill="#111827" text-anchor="start">self-adhesive recommended. History: six</text>
-<text x="70" y="1388" font-size="32" fill="#111827" text-anchor="start">months vs all labels. Return labels: free</text>
-<text x="70" y="1434" font-size="32" fill="#111827" text-anchor="start">(USPS.com) vs business shippers.</text>
+<text x="70" y="1242" font-size="38" font-weight="bold" fill="#111827" text-anchor="start">How the pages word things</text>
+<text x="70" y="1296" font-size="32" fill="#111827" text-anchor="start">Paper, Shipping History and return labels</text>
+<text x="70" y="1342" font-size="32" fill="#111827" text-anchor="start">get different detail on each page, and</text>
+<text x="70" y="1388" font-size="32" fill="#111827" text-anchor="start">the Basics lists more services than the</text>
+<text x="70" y="1434" font-size="32" fill="#111827" text-anchor="start">USPS.com page. These are not conflicts.</text>
 <text x="40" y="1538" font-size="28" fill="#374151" text-anchor="start">Sources: USPS FAQ 000007274 and 000007500;</text>
 <text x="40" y="1572" font-size="28" fill="#374151" text-anchor="start">USPS.com online shipping page; read Nov. 30, 2026</text>
 </svg>
