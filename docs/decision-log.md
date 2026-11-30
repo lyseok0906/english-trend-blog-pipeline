@@ -1764,3 +1764,7 @@ After Gate 2 PASS on `00aff33` and on the FAQ date edits in `e982c45`, the three
 ## 2026-11-30 (KST) — Scissors article: sewing-tools scope aligned with TSA wording
 
 A pre-review comment (user relay, `e982c45`) found that the diagram, alt text and table said "other tools with blades" while the body and the TSA Sewing Needles page limit the checked-bag rule to circular thread cutters and "any other cutter or needlepoint tools that contain blades". Re-read the TSA page (updated April 25, 2017) and aligned the table, alt text and diagram to that wording; no other claim changed.
+
+## 2026-12-01 slot — Scissors article scheduled (recorded 2026-11-30 KST)
+
+After Gate 2 PASS on the scope fix in `36741ba`, the three TSA pages were re-read right before publishing (Scissors May 11, 2017; Multi-tools April 17, 2018; Sewing Needles April 25, 2017; wording unchanged). Built from the pushed `36741ba` files: media 198 (SHA-256 prefix `810c120f5c4bded0` matched), post 199 in Airport security rules, Rank Math description (147 characters) and focus keyword set, editor 0 invalid blocks, 375 and 320 px previews without page-level overflow (the table scrolls inside its figure, as the other TSA table posts do), razor link public. Scheduled for 2026-12-01 09:00 KST (00:00 UTC, status `future` read back). Live QA reminder set for 09:20 KST. The knife article may link to this post only after it is public.

@@ -4,7 +4,7 @@ slug: scissors-on-a-plane-tsa
 meta_description: "TSA allows scissors in carry-on if less than 4 inches from the pivot point, and in checked bags. Multi-tools and sewing tools have their own rules."
 category: Airport security rules
 focus_keyword: can you bring scissors on a plane
-status: draft
+status: ready
 date: 2026-12-01
 internal_link_candidates: razor-on-a-plane-tsa (published; one link in the checked-bag section); no link to the knife article until it is public.
 image: assets/optimized/scissors-on-a-plane-tsa.png
