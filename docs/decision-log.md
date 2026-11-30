@@ -1780,3 +1780,7 @@ Gate 2 (user relay, `3229b6a`) found one remaining issue: the diagram card "Clic
 ## 2026-11-30 (KST) — Mail theft: slot decision and Gate 2 round 1 FIX applied
 
 Slot: because the 2026-11-30 9 AM KST slot had already passed, the user decided to add an evening slot: mail theft at 2026-11-30 9 PM KST, so six posts run from 11/30 to 12/2 (Click-N-Ship 3 PM, mail theft 9 PM, scissors 12/1 9 AM, Label Broker 12/1 3 PM, knife 12/2 9 AM, Signature Confirmation 12/2 3 PM). Gate 2 round 1 on `55a3a91` = FIX: (1) the vandalism table columns were merged; the live FAQ table was re-read and each column is now stated separately; (2) diagram card 3 said "Tracking number" for every item; it now says "Package with tracking number" and "Letter mail or package without tracking". Nothing else changed.
+
+## 2026-11-30 (KST) — Mail theft Gate 2 round 2 FIX applied
+
+Gate 2 (user relay, `eb0a078`) found the same tracking-number scope issue once more in the body bullet "Where to report" (it said the two forms depend on whether the item has a tracking number) and the front matter date still 2026-12-03. The bullet now names the two FAQ forms by what they are for (package with a tracking number; letter mail or package without one) and the date is 2026-11-30 for the 9 PM KST slot. No other change.

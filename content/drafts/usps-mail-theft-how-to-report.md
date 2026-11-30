@@ -5,7 +5,7 @@ meta_description: "What USPS pages say about mail theft: how to protect your mai
 category: Postal service and stamps
 focus_keyword: usps mail theft
 status: draft
-date: 2026-12-03
+date: 2026-11-30
 internal_link_candidates: usps-hold-mail-how-it-works, usps-smart-locker-vs-parcel-locker, usps-change-of-address-how-it-works (all published); each appears once in the body with link text matching the title.
 image: assets/optimized/usps-mail-theft-how-to-report.png
 image_alt: "Diagram of what USPS pages say about mail theft. Protect your mail: pick up mail promptly; if you cannot be home, use Delivery Instructions, Hold for Pickup, USPS Smart Lockers or Hold Mail (3 to 30 days); do not send cash; consider Signature Confirmation. If a check was stolen: contact your bank, file a report with local police and the Postal Inspection Service at mailtheft.uspis.gov or 1-877-876-2455; Treasury checks are reported to the issuing agency. Where to report: a package with a tracking number uses the form 'Where is my package?', letter mail or a package without tracking uses 'Where is my mail?', an active crime is a 911 call, and a suspected USPS employee goes to the USPS Office of Inspector General. The pages differ in how much detail they give on tips and on where to report."
@@ -53,7 +53,7 @@ For a vandalized personal mailbox, the FAQ gives a short table with two columns.
 
 - **How much detail the tips have.** The FAQ names Delivery Instructions, Smart Lockers and the 3-to-30-day Hold Mail range. The USPIS page says only to arrange prompt pickup or use the USPS Hold Mail Service, and does not mention Delivery Instructions or Smart Lockers.
 - **Hold for Pickup.** The USPIS page says to use it when shipping packages so recipients can collect at their local Post Office. The FAQ also suggests requesting it when you order from merchants.
-- **Where to report.** The FAQ points to mailtheft.uspis.gov and to two forms chosen by whether the item had a tracking number. The USPIS Report page lists a Mail Theft option among other crime types, such as mail fraud and identity theft, and does not mention the tracking-number split.
+- **Where to report.** The FAQ points to mailtheft.uspis.gov and to two forms: "Where is my package?" for a package with a tracking number, and "Where is my mail?" for letter mail or a package without a tracking number. The USPIS Report page lists a Mail Theft option among other crime types, such as mail fraud and identity theft, and does not mention the two forms.
 - **Steps after a theft.** Only the FAQ gives the check, Treasury check and mailbox vandalism steps. The USPIS tips page has none.
 
 ## What the pages do not say

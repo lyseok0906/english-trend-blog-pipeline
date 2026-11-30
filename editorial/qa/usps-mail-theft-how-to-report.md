@@ -1,8 +1,8 @@
 # QA: USPS Mail Theft
 
-Article: `content/drafts/usps-mail-theft-how-to-report.md` (draft, 2026-12-03 slot; about 1,450 words including the image alt and sources; meta description 142 characters; alt text 799 characters; one H1; Sources included).
+Article: `content/drafts/usps-mail-theft-how-to-report.md` (draft, 2026-11-30 9 PM KST slot; about 1,450 words including the image alt and sources; meta description 142 characters; alt text 799 characters; one H1; Sources included).
 
-Stage: draft. Gate 1 (Claude) done 2026-11-30. Gate 2 round 1 = FIX on `55a3a91` (two points, applied 2026-11-30); round 2 pending. Backlog row 56.
+Stage: draft. Gate 1 (Claude) done 2026-11-30. Gate 2 round 1 = FIX on `55a3a91` (two points, applied 2026-11-30); round 2 = FIX on `eb0a078` (one more place: the "Where to report" bullet in the body said the forms depend on whether "the item" has a tracking number; now names the two forms by package with tracking vs letter mail or package without tracking; front matter date set to 2026-11-30), applied; round 3 pending. Backlog row 56.
 
 ## Gate 1 — claim groups (phrase checks in the pages, ®/™ and quotes normalized)
 - S1 FAQ 000007940: 53 of 53. S2 USPIS "Mail & Package Theft": 10 of 10 (including the arrest-figure sentence, which the article does not use). S3 USPIS "Report": 8 of 8. Total 71 of 71 (62 used by the article plus the unused figure and report-page type names).
