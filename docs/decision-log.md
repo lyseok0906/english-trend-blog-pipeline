@@ -1804,3 +1804,7 @@ After Gate 2 PASS (knife on `90996cc`, Signature Confirmation on `379c642`), bot
 ## 2026-11-30 (KST) — Label Broker scheduled for 12/1 3 PM KST
 
 Click-N-Ship (WP 196) published at 3 PM KST and a logged-out fetch returned 200 with the expected canonical, one H1, robots index and image (the full 3:20 PM live QA is still to be run). The Label Broker links (Click-N-Ship and package pickup) returned 200 logged out. Before scheduling, the FAQ (Article 000006815, dated May 28, 2026, same wording on the checked passages) and the USPS.com Label Broker page (free printing, 8-10 character ID, counter or kiosk, no update date) were re-read and match the article. Post 202 was set to `future` for 2026-12-01 06:00 UTC (15:00 KST), status and date re-read after saving, moved to `content/ready/`. Live QA reminder for 12/1 3:20 PM KST.
+
+## 2026-11-30 (KST) — Click-N-Ship live QA
+
+At 3:20 PM KST the published post (WP 196) was checked logged out: HTTP 200, canonical as expected, title, meta description 136 characters, og title and image, robots index, BlogPosting JSON-LD, one H1, no comment form or pingback, image with alt, no $ or %, three internal links 200, three external links with `_blank noopener`, present in the post sitemap (48 posts), feed, home and the Postal service and stamps category. No problems found.
