@@ -15,7 +15,7 @@ image_alt: "Diagram of what USPS pages say about Signature Confirmation. What yo
 
 **USPS Signature Confirmation is an extra service that gives you the recipient's signature and name and the date, time and location of delivery, and USPS's FAQ says it does not provide USPS Tracking, expedite the mailing or give a guaranteed delivery time.** To see the signature you request a Proof of Delivery from the tracking tool. This article goes through what the pages say about what you get, what you do not get, how it is bought and where the pages differ.
 
-This article uses the USPS FAQ "What is Signature Confirmation?" (Article 000007319), the USPS FAQ "What is Proof of Delivery?" (Article 000007102) and the USPS.com page "Shipping Insurance and Delivery Services," all read on November 30, 2026. None of the three pages shows an update date. The pages state fees for Signature Confirmation and related services; this article gives no amounts.
+This article uses the USPS FAQ "What is Signature Confirmation?" (Article 000007319), the USPS FAQ "What is Proof of Delivery?" (Article 000007102) and the USPS.com page "Shipping Insurance and Delivery Services," all read on November 30, 2026. USPS's article view dates the Signature Confirmation FAQ October 17, 2024 and the Proof of Delivery FAQ July 12, 2023; the USPS.com page shows no update date. The pages state fees for Signature Confirmation and related services; this article gives no amounts.
 
 ![Diagram of what USPS pages say about Signature Confirmation. What you get: the recipient's signature and name, and the date, time and location of delivery. What it does not do: it does not provide USPS Tracking, expedite the mailing or give a guaranteed delivery time, it must be bought at the time of mailing, and the recipient or a responsible person must be present to sign. How to get the signature: track the item on USPS.com, choose Proof of Delivery and receive an email; Proof of Delivery is available for items with Signature Confirmation or an included signature service, in the 50 states, Puerto Rico and the Virgin Islands. The pages differ on which mail classes qualify, on photo ID before delivery, and on whether a delivery attempt is recorded.](assets/optimized/usps-signature-confirmation-how-it-works.png)
 
@@ -53,6 +53,6 @@ They do not say what the carrier does when no one can sign, or how long USPS kee
 
 All pages were read on November 30, 2026.
 
-- USPS, "What is Signature Confirmation?," Article 000007319 (no update date shown). https://faq.usps.com/articles/Knowledge/What-is-Signature-Confirmation
-- USPS, "What is Proof of Delivery?," Article 000007102 (no update date shown). https://faq.usps.com/articles/Knowledge/What-is-Proof-of-Delivery/
+- USPS, "What is Signature Confirmation?," Article 000007319 (dated October 17, 2024 on the page). https://faq.usps.com/articles/Knowledge/What-is-Signature-Confirmation
+- USPS, "What is Proof of Delivery?," Article 000007102 (dated July 12, 2023 on the page). https://faq.usps.com/articles/Knowledge/What-is-Proof-of-Delivery/
 - USPS.com, "Shipping Insurance and Delivery Services" (no update date shown). https://www.usps.com/ship/insurance-extra-services.htm

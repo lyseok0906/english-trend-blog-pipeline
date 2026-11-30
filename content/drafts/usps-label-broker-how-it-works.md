@@ -15,7 +15,7 @@ image_alt: "Diagram of what USPS pages say about Label Broker. Step 1, get an ID
 
 **USPS Label Broker lets you print a prepaid shipping label without your own printer: you bring a QR code, or the 8 to 10 character Label Broker ID under it, and your packed package to a Post Office that supports Label Broker, and a retail associate or a self-service kiosk prints the label.** The pages also describe a route for people who do have a printer, and a set of limits on what a Label Broker label can be. This article goes through what the pages say and where they word things differently.
 
-This article uses the USPS.com page "Label Broker & Label Delivery Service" and the USPS FAQ "Label Broker Feature" (Article 000006815), both read on November 30, 2026; neither page shows an update date. The USPS.com page states a fee for Label Delivery Service, which is a separate service; this article gives no amounts.
+This article uses the USPS.com page "Label Broker & Label Delivery Service" and the USPS FAQ "Label Broker Feature" (Article 000006815), both read on November 30, 2026; the FAQ is dated May 28, 2026 on the page, and the USPS.com page shows no update date. The USPS.com page states a fee for Label Delivery Service, which is a separate service; this article gives no amounts.
 
 ![Diagram of what USPS pages say about Label Broker. Step 1, get an ID: Click-N-Ship (choose print later at the Post Office), or a store or ecommerce platform sending a returns label by email or text; you receive a QR code with an 8 to 10 character Label Broker ID. Step 2, print: with a printer, enter the ID and ZIP code in the Label Broker tool on USPS.com and download a PDF; without a printer, pack and seal the package and take it and the ID to a Post Office that supports Label Broker, where a retail associate or a self-service kiosk prints the label. Limits from the FAQ: the label is printed at the Post Office and cannot be taken home, no extra services can be added, labels needing a customs form or First-Class Mail letters are not eligible, and up to 11 labels fit in one QR code. The pages differ on how many Post Offices have Label Broker and on who attaches the label.](assets/optimized/usps-label-broker-how-it-works.png)
 
@@ -68,5 +68,5 @@ They do not say how long the Label Broker ID stays valid or how long printing ta
 
 All pages were read on November 30, 2026.
 
-- USPS, "Label Broker Feature," Article 000006815 (no update date shown). https://faq.usps.com/articles/Knowledge/Label-Broker
+- USPS, "Label Broker Feature," Article 000006815 (dated May 28, 2026 on the page). https://faq.usps.com/articles/Knowledge/Label-Broker
 - USPS.com, "Label Broker & Label Delivery Service" (no update date shown). https://www.usps.com/ship/label-broker.htm

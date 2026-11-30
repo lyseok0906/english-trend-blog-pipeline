@@ -15,7 +15,7 @@ image_alt: "Diagram of what USPS pages say about creating a domestic Click-N-Shi
 
 **USPS Click-N-Ship lets you enter the addresses and package details online, pay for a shipping label, and then print it at home, save it as a PDF or have a Post Office print it, and USPS's pages say the label is tied to the shipping date you choose.** This article goes through what the pages say about each step, the printing and reuse rules, how refunds for unused labels work, and where the pages word things differently.
 
-This article uses the USPS FAQ "How do I print a Click-N-Ship label?" (Article 000007274), the USPS FAQ "Click-N-Ship: The Basics" (Article 000007500, which refers to user guides dated November 2026) and the USPS.com page "Online Shipping with Click-N-Ship," all read on November 30, 2026. None of the three pages shows an update date. The pages mention prices and fees for some services; this article gives no amounts. It covers one domestic package. International, military and business-only features follow different steps.
+This article uses the USPS FAQ "How do I print a Click-N-Ship label?" (Article 000007274), the USPS FAQ "Click-N-Ship: The Basics" (Article 000007500, which refers to user guides dated November 2026) and the USPS.com page "Online Shipping with Click-N-Ship," all read on November 30, 2026. USPS's article view dates the first FAQ May 19, 2026 and "The Basics" November 19, 2026; the USPS.com page shows no update date. The pages mention prices and fees for some services; this article gives no amounts. It covers one domestic package. International, military and business-only features follow different steps.
 
 ![Diagram of what USPS pages say about creating a domestic Click-N-Ship label. Step 1, create: sign in to a free USPS.com account, enter the return and delivery addresses, package details and shipping date, choose a service and extra services, review the cart and pay. Step 2, print: at home on a laser or high-quality inkjet printer, save as a PDF, or use Label Broker, which emails a QR code to take with the package to a Post Office. Step 3, rules: mail the package on the shipping date on the label, a label cannot be altered and has a unique label number that works once, so print a new label and request a refund if there is an error. The pages word paper type, Shipping History and return labels with different detail.](assets/optimized/usps-click-n-ship-domestic-label.png)
 
@@ -76,6 +76,6 @@ They do not say how long printing a Label Broker label takes at the counter, or 
 
 All pages were read on November 30, 2026.
 
-- USPS, "How do I print a Click-N-Ship label?," Article 000007274 (no update date shown). https://faq.usps.com/articles/Knowledge/How-do-I-print-a-Click-N-Ship-label
-- USPS, "Click-N-Ship: The Basics," Article 000007500 (no update date shown). https://faq.usps.com/articles/Knowledge/Click-N-Ship-The-Basics
+- USPS, "How do I print a Click-N-Ship label?," Article 000007274 (dated May 19, 2026 on the page). https://faq.usps.com/articles/Knowledge/How-do-I-print-a-Click-N-Ship-label
+- USPS, "Click-N-Ship: The Basics," Article 000007500 (dated November 19, 2026 on the page). https://faq.usps.com/articles/Knowledge/Click-N-Ship-The-Basics
 - USPS.com, "Online Shipping with Click-N-Ship" (no update date shown). https://www.usps.com/ship/online-shipping.htm

@@ -1752,3 +1752,7 @@ Drafted from the USPS FAQ "Mail Theft" (000007940) and two Postal Inspection Ser
 ## 2026-11-30 (KST) — Click-N-Ship Gate 2 round 1 = FIX applied
 
 Gate 2 (user relay, checked at `55a3a91`) returned FIX on the Click-N-Ship article: (1) refund timeframe boundaries, (2) source differences read as conflicts, (3) print-after-ship-date sentence. Re-read the live FAQ 000007500 refund section and fixed only those parts: the three refund conditions are stated as the page words them, the differences section is retitled and framed as detail or scope (diagram gray card and alt updated), and the Shipping History print deadline is stated without extending it to Label Broker. Nothing else changed. The other five drafts have no Gate 2 verdict yet.
+
+## 2026-11-30 (KST) — FAQ dates added to three USPS drafts before publishing
+
+While re-reading sources before publishing Click-N-Ship, the FAQ article view (faq.usps.com/s/article/...) turned out to show update dates that the older /articles/Knowledge/ URLs used for Gate 1 do not: 000007274 May 19, 2026; 000007500 Nov 19, 2026; 000006815 May 28, 2026; 000007319 Oct 17, 2024; 000007102 Jul 12, 2023. The statements "no update date shown" in the Click-N-Ship, Label Broker and Signature Confirmation drafts were corrected (intro and Sources only; no claim text changed). The mail theft draft already used the dated article view (Oct 5, 2026). Needs a quick Gate 2 check with the next push.

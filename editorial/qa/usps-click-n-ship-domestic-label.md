@@ -7,7 +7,7 @@ Stage: draft. Gate 1 (Claude) done 2026-11-30. Gate 2 round 1 = FIX (three point
 ## Gate 1 — claim groups (phrase checks in the page, ®/™ and quotes normalized)
 - S1 (FAQ 000007274): 32 of 32 phrases found.
 - S2 (FAQ 000007500): 64 of 64 phrases found. Absence checks: "six (6) months" is not on S2 (so the Shipping History row is a real difference); S2 does not say personal accounts can create return labels (only "Business Shippers"); no "Last updated/modified" date on S1 or S2.
-- S3 (USPS.com page): 7 of 7 phrases found; no update date.
+- S3 (USPS.com page): 7 of 7 phrases found; no update date. S1 is dated May 19, 2026 and S2 November 19, 2026 in USPS's article view (added before publishing, see decision log).
 - Total 103 of 103.
 - Corrections against the bundle draft (2026-11-30): the old text said a stale label "may cause the package to be returned"; the sources say a label with a stale shipping date "may be returned to you", so the article now uses the sources' wording. Pickup was described as unconditional; it now says free pickup with restrictions (S3 footnote). The bundle draft's "Post Office printing ... check the location's capabilities" line was replaced by what the pages say (emailed list of suggested Post Offices). "Plain white paper is acceptable; self-adhesive labels are another option" was split into the real S1 vs S2 difference.
 - Amounts: none (no price, Label Delivery fee, discount claim or insurance amount). Time facts used: 30 days, 60 days, 11:59 pm CST ship-date deadline, 4 x 6 inches, 600 DPI, 8 to 10 characters (Label Broker ID).
