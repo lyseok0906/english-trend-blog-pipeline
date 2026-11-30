@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1540" viewBox="0 0 1000 1540" font-family="Liberation Sans, Arial, sans-serif">
+<title>USPS self-service kiosk guide: the USPS FAQ lists buying stamps, weighing packages, paying for labels, scanning prepaid labels and renewing PO Boxes. The USPS locator can help find a kiosk. A Label Broker self-service kiosk can print a prepaid label using a QR code or the eight- to ten-character ID; attach it and use the drop-off area. Check the location and available services before visiting.</title>
+<rect width="1000" height="1540" fill="white"/>
+<text x="48" y="70" font-size="42" font-weight="bold" fill="#111827">USPS Self-Service Kiosks</text>
+<text x="48" y="115" font-size="27" fill="#374151">What USPS pages say</text>
+<rect x="45" y="155" width="910" height="280" rx="14" fill="#dbeafe" stroke="#1e40af" stroke-width="4"/>
+<text x="75" y="210" font-size="34" font-weight="bold" fill="#111827">1. What a kiosk can do</text>
+<text x="75" y="263" font-size="30" fill="#111827">Buy stamps and weigh packages.</text>
+<text x="75" y="310" font-size="30" fill="#111827">Print and pay for shipping labels;</text>
+<text x="75" y="357" font-size="30" fill="#111827">scan a prepaid label. Renew a PO Box.</text>
+<rect x="45" y="465" width="910" height="280" rx="14" fill="#dcfce7" stroke="#166534" stroke-width="4"/>
+<text x="75" y="520" font-size="34" font-weight="bold" fill="#111827">2. Find a location</text>
+<text x="75" y="573" font-size="30" fill="#111827">Use the USPS Post Office Locator.</text>
+<text x="75" y="620" font-size="30" fill="#111827">Check the location and services</text>
+<text x="75" y="667" font-size="30" fill="#111827">before relying on a particular kiosk.</text>
+<rect x="45" y="775" width="910" height="280" rx="14" fill="#fef3c7" stroke="#92400e" stroke-width="4"/>
+<text x="75" y="830" font-size="34" font-weight="bold" fill="#111827">3. Print a Label Broker label</text>
+<text x="75" y="883" font-size="30" fill="#111827">At a participating kiosk, scan the</text>
+<text x="75" y="930" font-size="30" fill="#111827">QR code or enter the ID. Attach the</text>
+<text x="75" y="977" font-size="30" fill="#111827">printed label and use the drop-off area.</text>
+<rect x="45" y="1085" width="910" height="280" rx="14" fill="#f3f4f6" stroke="#4b5563" stroke-width="4"/>
+<text x="75" y="1140" font-size="34" font-weight="bold" fill="#111827">4. Keep the receipt</text>
+<text x="75" y="1193" font-size="30" fill="#111827">A printed kiosk receipt is one place</text>
+<text x="75" y="1240" font-size="30" fill="#111827">USPS lists for a tracking number.</text>
+<text x="75" y="1287" font-size="30" fill="#111827">Not every item has tracking.</text>
+<text x="48" y="1455" font-size="24" fill="#374151">Sources: USPS FAQs 000007104, 000007829 and Label Broker page</text>
+<text x="48" y="1492" font-size="24" fill="#374151">Read November 30, 2026; verify before publication.</text></svg>

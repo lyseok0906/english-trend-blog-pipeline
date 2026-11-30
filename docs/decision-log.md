@@ -1812,3 +1812,7 @@ At 3:20 PM KST the published post (WP 196) was checked logged out: HTTP 200, can
 ## 2026-11-30 (KST) — Mail theft live QA
 
 At 9:20 PM KST the published post (WP 204) was checked logged out: HTTP 200, canonical as expected, title, meta description 142 characters, og title and image, robots index, BlogPosting JSON-LD, one H1, no comment form or pingback, image with alt, no $ or %, the three internal links 200, three external links with `_blank noopener`, key reporting phrases present, present in the post sitemap (49 posts), feed, home and the Postal service and stamps category. No problems found. The scissors post returns 404 logged out until its 12/1 9 AM KST slot, as expected.
+
+## 2026-11-30 — December 3 two-post authorship exception
+
+At the user’s explicit request, ChatGPT authors the two December 3 drafts and associated source, QA and diagram files; Claude is the independent final reviewer for these two articles. This exception applies to December 3 posts only. Neither draft is approved or scheduled. Search demand has not been measured.

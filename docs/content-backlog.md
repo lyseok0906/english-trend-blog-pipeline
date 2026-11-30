@@ -96,3 +96,9 @@ Pilot 12 plan: 12 published + 0 ready + 0 draft + 0 briefs = 12 slots, 4 per lan
 | Slug | Reason |
 |---|---|
 | `what-is-a-zip-plus-4-code` | 2026-10-13: no clear consumer-facing official explainer. USPS Postal Facts "Decoding the ZIP Code" is a fun-facts page with a changing count; Postal Explorer Pub 28 section 246 covers rural-route addresses for mailers; the Pub 100 page returned "not found". Weak sourcing |
+
+
+## December 3, 2026: independent drafts awaiting Claude review
+
+- `usps-self-service-kiosk-how-it-works` — draft; planned 09:00 KST; author factual/English check complete; independent Claude review pending; search demand unmeasured.
+- `usps-postage-adjustment-apv-how-it-works` — draft; planned 15:00 KST; author factual/English check complete; independent Claude review pending; search demand unmeasured.

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1540" viewBox="0 0 1000 1540" font-family="Liberation Sans, Arial, sans-serif">
+<title>USPS Automated Package Verification guide for certain domestic Click-N-Ship and PC Postage labels. A mismatch in package weight, dimensions or packaging can produce an adjustment through the shipping platform. Check the notice and file a dispute using the USPS webform within 60 days of notification, according to USPS.com. Manual postage due is a separate process; not all underpaid mail is handled by APV.</title>
+<rect width="1000" height="1540" fill="white"/>
+<text x="48" y="70" font-size="42" font-weight="bold" fill="#111827">USPS Postage Adjustments</text>
+<text x="48" y="115" font-size="27" fill="#374151">What USPS pages say</text>
+<rect x="45" y="155" width="910" height="280" rx="14" fill="#dbeafe" stroke="#1e40af" stroke-width="4"/>
+<text x="75" y="210" font-size="34" font-weight="bold" fill="#111827">1. Which labels?</text>
+<text x="75" y="263" font-size="30" fill="#111827">USPS describes APV for certain</text>
+<text x="75" y="310" font-size="30" fill="#111827">Click-N-Ship and PC Postage labels.</text>
+<text x="75" y="357" font-size="30" fill="#111827">It is not a rule for every mailpiece.</text>
+<rect x="45" y="465" width="910" height="280" rx="14" fill="#dcfce7" stroke="#166534" stroke-width="4"/>
+<text x="75" y="520" font-size="34" font-weight="bold" fill="#111827">2. Why an adjustment?</text>
+<text x="75" y="573" font-size="30" fill="#111827">Weight, dimensions or packaging</text>
+<text x="75" y="620" font-size="30" fill="#111827">may differ from the details entered</text>
+<text x="75" y="667" font-size="30" fill="#111827">when the shipping label was created.</text>
+<rect x="45" y="775" width="910" height="280" rx="14" fill="#fef3c7" stroke="#92400e" stroke-width="4"/>
+<text x="75" y="830" font-size="34" font-weight="bold" fill="#111827">3. Notice and dispute</text>
+<text x="75" y="883" font-size="30" fill="#111827">Check your platform notice. USPS.com</text>
+<text x="75" y="930" font-size="30" fill="#111827">says a dispute must be filed within</text>
+<text x="75" y="977" font-size="30" fill="#111827">60 days of the notification.</text>
+<rect x="45" y="1085" width="910" height="280" rx="14" fill="#f3f4f6" stroke="#4b5563" stroke-width="4"/>
+<text x="75" y="1140" font-size="34" font-weight="bold" fill="#111827">4. A separate process</text>
+<text x="75" y="1193" font-size="30" fill="#111827">Manual postage due can still apply</text>
+<text x="75" y="1240" font-size="30" fill="#111827">to improperly paid mail not detected</text>
+<text x="75" y="1287" font-size="30" fill="#111827">by APV. The processes are different.</text>
+<text x="48" y="1455" font-size="24" fill="#374151">Sources: USPS APV FAQ 000007268 and USPS Postage Verification</text>
+<text x="48" y="1492" font-size="24" fill="#374151">Read November 30, 2026; verify before publication.</text></svg>
