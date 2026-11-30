@@ -47,7 +47,7 @@ The FAQ says that if your package was shipped by another delivery service, for e
 
 The FAQ gives two online forms. For theft of a package with a tracking number, you select "Where is my package?" For theft of letter mail, or a package without a tracking number, you select "Where is my mail?" The USPIS Report page lists a Mail Theft option for suspected mail theft and other mail-related crimes, tips or incidents, and gives the same USPIS phone number. It says to call 911 to report an active crime in progress and sends delivery delays or service issues to the USPS help page. For USPS employees suspected of tampering with or stealing mail, it points to the Office of Inspector General.
 
-For a vandalized personal mailbox, the FAQ gives a short table. With no evidence of mail theft, you notify your local police, place your mail on hold if needed until you repair or replace the box, and contact your local Post Office if you need more help. With evidence of mail theft, you do the same and also report the theft by the steps above. If vandalism or a fire is in progress, it says to call your local police department or 911.
+For a vandalized personal mailbox, the FAQ gives a short table with two columns. In the "No evidence of Mail Theft" column, you notify your local police, place your mail on hold if needed until you repair or replace your box, and contact your local Post Office if you need further assistance. In the "Evidence of Mail Theft" column, you notify your local police, place your mail on hold if needed until you repair or replace your box, and report the mail theft by following the "Report Mail Theft" instructions above. If vandalism or a fire is in progress, the FAQ says to call your local police department or 911.
 
 ## Where the pages differ
 

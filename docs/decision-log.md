@@ -1776,3 +1776,7 @@ Gate 2 (user relay, `36741ba`) returned FIX on the Label Broker article: (1) the
 ## 2026-11-30 (KST) — Label Broker Gate 2 round 2 = FIX applied
 
 Gate 2 (user relay, `3229b6a`) found one remaining issue: the diagram card "Click-N-Ship labels only: ..." could be read as Label Broker being limited to Click-N-Ship labels, although the USPS.com page also describes IDs from stores and ecommerce platforms. The card now reads "For Click-N-Ship labels: ..." (text and alt already scoped). No other change.
+
+## 2026-11-30 (KST) — Mail theft: slot decision and Gate 2 round 1 FIX applied
+
+Slot: because the 2026-11-30 9 AM KST slot had already passed, the user decided to add an evening slot: mail theft at 2026-11-30 9 PM KST, so six posts run from 11/30 to 12/2 (Click-N-Ship 3 PM, mail theft 9 PM, scissors 12/1 9 AM, Label Broker 12/1 3 PM, knife 12/2 9 AM, Signature Confirmation 12/2 3 PM). Gate 2 round 1 on `55a3a91` = FIX: (1) the vandalism table columns were merged; the live FAQ table was re-read and each column is now stated separately; (2) diagram card 3 said "Tracking number" for every item; it now says "Package with tracking number" and "Letter mail or package without tracking". Nothing else changed.
