@@ -1760,3 +1760,7 @@ While re-reading sources before publishing Click-N-Ship, the FAQ article view (f
 ## 2026-11-30 (KST) — Click-N-Ship scheduled
 
 After Gate 2 PASS on `00aff33` and on the FAQ date edits in `e982c45`, the three source pages were re-read right before publishing (FAQ 000007274 and 000007500 key passages incl. the refund timeframe, USPS.com page return-label and pickup lines; no content changes). The post was built from the pushed `e982c45` files: media 195 (SHA-256 prefix `5fbc139e26590d13` matched), post 196 in Postal service and stamps, Rank Math description and focus keyword set, editor 0 invalid blocks, 375 and 320 px previews without horizontal overflow, three internal links public. Scheduled for 2026-11-30 15:00 KST (06:00 UTC, status `future` read back). Live QA reminder set for 15:20 KST. Moved to `content/ready/`.
+
+## 2026-11-30 (KST) — Scissors article: sewing-tools scope aligned with TSA wording
+
+A pre-review comment (user relay, `e982c45`) found that the diagram, alt text and table said "other tools with blades" while the body and the TSA Sewing Needles page limit the checked-bag rule to circular thread cutters and "any other cutter or needlepoint tools that contain blades". Re-read the TSA page (updated April 25, 2017) and aligned the table, alt text and diagram to that wording; no other claim changed.

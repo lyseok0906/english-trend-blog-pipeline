@@ -8,7 +8,7 @@ status: draft
 date: 2026-12-01
 internal_link_candidates: razor-on-a-plane-tsa (published; one link in the checked-bag section); no link to the knife article until it is public.
 image: assets/optimized/scissors-on-a-plane-tsa.png
-image_alt: "Diagram of what TSA says about scissors on a plane, from three TSA pages. Scissors: carry-on yes with special instructions, checked yes; in a carry-on they must be less than 4 inches from the pivot point. Multi-tools: a multi-tool with a knife of any length is prohibited in carry-on bags; a multi-tool with scissors less than 4 inches may be placed in carry-on bags. Sewing needles: knitting needles and needlepoint tools may go in carry-on or checked bags; circular thread cutters and other tools with blades must go in checked bags. Checked bags: sharp objects should be sheathed or securely wrapped. The pages differ on how the 4-inch limit is worded, and the final decision rests with the TSA officer."
+image_alt: "Diagram of what TSA says about scissors on a plane, from three TSA pages. Scissors: carry-on yes with special instructions, checked yes; in a carry-on they must be less than 4 inches from the pivot point. Multi-tools: a multi-tool with a knife of any length is prohibited in carry-on bags; a multi-tool with scissors less than 4 inches may be placed in carry-on bags. Sewing needles: knitting needles and needlepoint tools may go in carry-on or checked bags; circular thread cutters and any other cutter or needlepoint tools that contain blades must go in checked bags. Checked bags: sharp objects should be sheathed or securely wrapped. The pages differ on how the 4-inch limit is worded, and the final decision rests with the TSA officer."
 ---
 
 # Can You Bring Scissors on a Plane? What TSA Says About Scissors, Multi-Tools and Sewing Tools
@@ -17,7 +17,7 @@ image_alt: "Diagram of what TSA says about scissors on a plane, from three TSA p
 
 This article uses three TSA "What Can I Bring?" pages: Scissors (last updated May 11, 2017), Multi-tools (last updated April 17, 2018) and Sewing Needles (last updated April 25, 2017), all read on November 30, 2026. Each page ends with the statement that the final decision rests with the TSA officer on whether an item is allowed through the checkpoint. The article does not cover airline rules, other countries or other tools, and it gives no prices.
 
-![Diagram of what TSA says about scissors on a plane, from three TSA pages. Scissors: carry-on yes with special instructions, checked yes; in a carry-on they must be less than 4 inches from the pivot point. Multi-tools: a multi-tool with a knife of any length is prohibited in carry-on bags; a multi-tool with scissors less than 4 inches may be placed in carry-on bags. Sewing needles: knitting needles and needlepoint tools may go in carry-on or checked bags; circular thread cutters and other tools with blades must go in checked bags. Checked bags: sharp objects should be sheathed or securely wrapped. The pages differ on how the 4-inch limit is worded, and the final decision rests with the TSA officer.](assets/optimized/scissors-on-a-plane-tsa.png)
+![Diagram of what TSA says about scissors on a plane, from three TSA pages. Scissors: carry-on yes with special instructions, checked yes; in a carry-on they must be less than 4 inches from the pivot point. Multi-tools: a multi-tool with a knife of any length is prohibited in carry-on bags; a multi-tool with scissors less than 4 inches may be placed in carry-on bags. Sewing needles: knitting needles and needlepoint tools may go in carry-on or checked bags; circular thread cutters and any other cutter or needlepoint tools that contain blades must go in checked bags. Checked bags: sharp objects should be sheathed or securely wrapped. The pages differ on how the 4-inch limit is worded, and the final decision rests with the TSA officer.](assets/optimized/scissors-on-a-plane-tsa.png)
 
 ## The three pages in one table
 
@@ -25,7 +25,7 @@ This article uses three TSA "What Can I Bring?" pages: Scissors (last updated Ma
 |---|---|---|---|---|
 | Scissors | Yes (Special Instructions) | Yes | In a carry-on they must be less than 4 inches from the pivot point; sharp objects in checked bags should be sheathed or securely wrapped | May 11, 2017 |
 | Multi-tools | Yes (Special Instructions) | Yes | Multi-tools with knives of any length are prohibited in carry-on bags; multi-tools with scissors less than 4 inches may be placed in carry-on bags | April 17, 2018 |
-| Sewing Needles | Yes | Yes | Knitting needles and needlepoint tools may go in either bag; circular thread cutters and other tools with blades must go in checked bags; scissors smaller than 4 inches are permitted in carry-on | April 25, 2017 |
+| Sewing Needles | Yes | Yes | Knitting needles and needlepoint tools may go in either bag; circular thread cutters and any other cutter or needlepoint tools that contain blades must go in checked bags; scissors smaller than 4 inches are permitted in carry-on | April 25, 2017 |
 
 ## Scissors
 

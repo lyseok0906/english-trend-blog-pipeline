@@ -2,7 +2,7 @@
 
 Article: `content/drafts/scissors-on-a-plane-tsa.md` (draft, 2026-11-30; 951 words in the body including sources and the table; meta description 147 characters; alt text 706 characters; one H1; Sources included).
 
-Stage: draft. Gate 1 (Claude) done 2026-11-30. Gate 2 pending. Backlog row 52.
+Stage: draft. Gate 1 (Claude) done 2026-11-30. Gate 2 round 1 pending (a scope fix was made before review, see below). Backlog row 52.
 
 ## Gate 1 — claim groups (phrase checks in the page)
 - S1 Scissors page: 6 of 6 phrases found. Absence checks: only this page contains "pivot"; no mention of blunt-tip, safety scissors, shears or rotary cutters.
@@ -19,7 +19,10 @@ Stage: draft. Gate 1 (Claude) done 2026-11-30. Gate 2 pending. Backlog row 52.
 - Page dates 2017 and 2018.
 
 ## Image checks
-PNG 800 x 1696 px, 280339 bytes, SHA-256 prefix `609f1c1a153c6501` (C2PA chunk removed on the device); SVG built from `mk_sc.py` with the alt text as `<title>`. The overflow script printed `[]`; the PNG was viewed. Diagram text repeats only claims in the article. Alt text equals the front matter and the body image alt.
+PNG 800 x 1742 px, 290282 bytes, SHA-256 prefix `810c120f5c4bded0` (C2PA chunk removed on the device); SVG built from `mk_sc.py` with the alt text as `<title>`. The overflow script printed `[]`; the PNG was viewed. Diagram text repeats only claims in the article. Alt text equals the front matter and the body image alt.
 
 ## Not checked
 Search volume; airline policies; actual checkpoint practice; changes to the three TSA pages between 2026-11-30 and publication (re-read all three right before publishing); mobile/editor checks (after Gate 2).
+
+## Scope fix before Gate 2 (2026-11-30)
+The user-relayed pre-review (checked at `e982c45`) noted that the body limits the checked-bag rule to circular thread cutters and "any other cutter or needlepoint tools that contain blades", while the diagram, alt text and table said "other tools with blades", which reads wider. TSA's Sewing Needles page (re-read 2026-11-30, last updated April 25, 2017): "Circular thread cutters or any other cutter or needlepoint tools that contain blades must be placed in checked baggage." The table, alt text (front matter and body, 740 characters, unchanged length) and the diagram card now use that scope; the diagram is 800 x 1742 px.

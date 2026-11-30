@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1696" viewBox="0 0 800 1696" font-family="Liberation Sans, Arial, Helvetica, sans-serif">
-<title>Diagram of what TSA says about scissors on a plane, from three TSA pages. Scissors: carry-on yes with special instructions, checked yes; in a carry-on they must be less than 4 inches from the pivot point. Multi-tools: a multi-tool with a knife of any length is prohibited in carry-on bags; a multi-tool with scissors less than 4 inches may be placed in carry-on bags. Sewing needles: knitting needles and needlepoint tools may go in carry-on or checked bags; circular thread cutters and other tools with blades must go in checked bags. Checked bags: sharp objects should be sheathed or securely wrapped. The pages differ on how the 4-inch limit is worded, and the final decision rests with the TSA officer.</title>
-<rect width="800" height="1696" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1742" viewBox="0 0 800 1742" font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<title>Diagram of what TSA says about scissors on a plane, from three TSA pages. Scissors: carry-on yes with special instructions, checked yes; in a carry-on they must be less than 4 inches from the pivot point. Multi-tools: a multi-tool with a knife of any length is prohibited in carry-on bags; a multi-tool with scissors less than 4 inches may be placed in carry-on bags. Sewing needles: knitting needles and needlepoint tools may go in carry-on or checked bags; circular thread cutters and any other cutter or needlepoint tools that contain blades must go in checked bags. Checked bags: sharp objects should be sheathed or securely wrapped. The pages differ on how the 4-inch limit is worded, and the final decision rests with the TSA officer.</title>
+<rect width="800" height="1742" fill="#ffffff"/>
 <text x="40" y="70" font-size="46" font-weight="bold" fill="#111827" text-anchor="start">Scissors on a Plane</text>
 <text x="40" y="120" font-size="32" fill="#374151" text-anchor="start">What three TSA pages say</text>
 <rect x="40" y="160" width="720" height="296" rx="14" fill="#dbeafe" stroke="#1e40af" stroke-width="4"/>
@@ -9,27 +9,28 @@
 <text x="70" y="318" font-size="32" fill="#111827" text-anchor="start">Checked bags: yes.</text>
 <text x="70" y="364" font-size="32" fill="#111827" text-anchor="start">In a carry-on, they must be less than</text>
 <text x="70" y="410" font-size="32" fill="#111827" text-anchor="start">4 inches from the pivot point.</text>
-<rect x="40" y="486" width="720" height="434" rx="14" fill="#dcfce7" stroke="#166534" stroke-width="4"/>
+<rect x="40" y="486" width="720" height="480" rx="14" fill="#dcfce7" stroke="#166534" stroke-width="4"/>
 <text x="70" y="544" font-size="38" font-weight="bold" fill="#111827" text-anchor="start">2. Multi-tools and sewing tools</text>
 <text x="70" y="598" font-size="32" fill="#111827" text-anchor="start">Multi-tool with a knife of any length:</text>
 <text x="70" y="644" font-size="32" fill="#111827" text-anchor="start">prohibited in carry-on bags.</text>
 <text x="70" y="690" font-size="32" fill="#111827" text-anchor="start">Multi-tool with scissors less than</text>
 <text x="70" y="736" font-size="32" fill="#111827" text-anchor="start">4 inches: may go in carry-on bags.</text>
 <text x="70" y="782" font-size="32" fill="#111827" text-anchor="start">Knitting needles: carry-on or checked.</text>
-<text x="70" y="828" font-size="32" fill="#111827" text-anchor="start">Circular thread cutters and other tools</text>
-<text x="70" y="874" font-size="32" fill="#111827" text-anchor="start">with blades: checked bags.</text>
-<rect x="40" y="950" width="720" height="204" rx="14" fill="#fef3c7" stroke="#92400e" stroke-width="4"/>
-<text x="70" y="1008" font-size="38" font-weight="bold" fill="#111827" text-anchor="start">3. In checked bags</text>
-<text x="70" y="1062" font-size="32" fill="#111827" text-anchor="start">Sharp objects should be sheathed or</text>
-<text x="70" y="1108" font-size="32" fill="#111827" text-anchor="start">securely wrapped.</text>
-<rect x="40" y="1184" width="720" height="342" rx="14" fill="#f3f4f6" stroke="#4b5563" stroke-width="4" stroke-dasharray="10 8"/>
-<text x="70" y="1242" font-size="38" font-weight="bold" fill="#111827" text-anchor="start">Where the pages differ</text>
-<text x="70" y="1296" font-size="32" fill="#111827" text-anchor="start">The 4-inch limit: from the pivot point</text>
-<text x="70" y="1342" font-size="32" fill="#111827" text-anchor="start">(Scissors), smaller than 4 inches</text>
-<text x="70" y="1388" font-size="32" fill="#111827" text-anchor="start">(Sewing Needles), less than 4 inches</text>
-<text x="70" y="1434" font-size="32" fill="#111827" text-anchor="start">(Multi-tools). Pages last updated in</text>
-<text x="70" y="1480" font-size="32" fill="#111827" text-anchor="start">2017 and 2018. The TSA officer decides.</text>
-<text x="40" y="1584" font-size="28" fill="#374151" text-anchor="start">Sources: TSA What Can I Bring pages for</text>
-<text x="40" y="1618" font-size="28" fill="#374151" text-anchor="start">Scissors, Multi-tools, Sewing Needles;</text>
-<text x="40" y="1652" font-size="28" fill="#374151" text-anchor="start">read Nov. 30, 2026</text>
+<text x="70" y="828" font-size="32" fill="#111827" text-anchor="start">Circular thread cutters and any other</text>
+<text x="70" y="874" font-size="32" fill="#111827" text-anchor="start">cutter or needlepoint tools that</text>
+<text x="70" y="920" font-size="32" fill="#111827" text-anchor="start">contain blades: checked bags.</text>
+<rect x="40" y="996" width="720" height="204" rx="14" fill="#fef3c7" stroke="#92400e" stroke-width="4"/>
+<text x="70" y="1054" font-size="38" font-weight="bold" fill="#111827" text-anchor="start">3. In checked bags</text>
+<text x="70" y="1108" font-size="32" fill="#111827" text-anchor="start">Sharp objects should be sheathed or</text>
+<text x="70" y="1154" font-size="32" fill="#111827" text-anchor="start">securely wrapped.</text>
+<rect x="40" y="1230" width="720" height="342" rx="14" fill="#f3f4f6" stroke="#4b5563" stroke-width="4" stroke-dasharray="10 8"/>
+<text x="70" y="1288" font-size="38" font-weight="bold" fill="#111827" text-anchor="start">Where the pages differ</text>
+<text x="70" y="1342" font-size="32" fill="#111827" text-anchor="start">The 4-inch limit: from the pivot point</text>
+<text x="70" y="1388" font-size="32" fill="#111827" text-anchor="start">(Scissors), smaller than 4 inches</text>
+<text x="70" y="1434" font-size="32" fill="#111827" text-anchor="start">(Sewing Needles), less than 4 inches</text>
+<text x="70" y="1480" font-size="32" fill="#111827" text-anchor="start">(Multi-tools). Pages last updated in</text>
+<text x="70" y="1526" font-size="32" fill="#111827" text-anchor="start">2017 and 2018. The TSA officer decides.</text>
+<text x="40" y="1630" font-size="28" fill="#374151" text-anchor="start">Sources: TSA What Can I Bring pages for</text>
+<text x="40" y="1664" font-size="28" fill="#374151" text-anchor="start">Scissors, Multi-tools, Sewing Needles;</text>
+<text x="40" y="1698" font-size="28" fill="#374151" text-anchor="start">read Nov. 30, 2026</text>
 </svg>
