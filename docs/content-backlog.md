@@ -100,5 +100,5 @@ Pilot 12 plan: 12 published + 0 ready + 0 draft + 0 briefs = 12 slots, 4 per lan
 
 ## December 3, 2026: independent drafts awaiting Claude review
 
-- `usps-self-service-kiosk-how-it-works` — draft; planned 09:00 KST; author factual/English check complete; independent Claude review pending; search demand unmeasured.
-- `usps-postage-adjustment-apv-how-it-works` — draft; planned 15:00 KST; author factual/English check complete; independent Claude review pending; search demand unmeasured.
+- `usps-self-service-kiosk-how-it-works` — draft; planned 12/3 09:00 KST; independent Claude review done 2026-11-30 on `de05919`, fixes applied (locator link, source dates and Sources form, diagram footer/size); re-review pending; search demand unmeasured.
+- `usps-postage-adjustment-apv-how-it-works` — draft; planned 12/3 15:00 KST; independent Claude review done 2026-11-30 on `de05919`, fixes applied (lead sentence, source dates and Sources form, ID leading zeroes, diagram footer/size); re-review pending; search demand unmeasured.

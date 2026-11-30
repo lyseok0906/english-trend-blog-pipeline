@@ -1816,3 +1816,7 @@ At 9:20 PM KST the published post (WP 204) was checked logged out: HTTP 200, can
 ## 2026-11-30 — December 3 two-post authorship exception
 
 At the user’s explicit request, ChatGPT authors the two December 3 drafts and associated source, QA and diagram files; Claude is the independent final reviewer for these two articles. This exception applies to December 3 posts only. Neither draft is approved or scheduled. Search demand has not been measured.
+
+## 2026-11-30 (KST) — Independent review of the December 3 kiosk and APV drafts
+
+Claude reviewed both ChatGPT-authored drafts (`de05919`) against the USPS pages re-read in the browser. The factual claims matched the sources. Fixes applied in the repository: kiosk article (Label Broker kiosk locator link, source dates, Sources list in house form, PO Box wording) and APV article (unclear lead sentence, source dates, Sources list in house form, leading-zero rule for the adjustment ID, postage-due wording); both diagrams rebuilt at 800 px without the internal "verify before publication" footer. Neither article is scheduled; each needs the user's relay of Gate 2, then the pre-publication source re-read, WP draft, editor and mobile checks. The kiosk article links the Label Broker article (scheduled 12/1 3 PM KST), which must be public first.
