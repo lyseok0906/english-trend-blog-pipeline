@@ -4,7 +4,7 @@ slug: usps-signature-confirmation-how-it-works
 meta_description: "What USPS Signature Confirmation gives you (signature, name, delivery details), what it does not do, and how to request a Proof of Delivery."
 category: Postal service and stamps
 focus_keyword: usps signature confirmation
-status: draft
+status: ready
 date: 2026-12-02
 internal_link_candidates: usps-tracking-status-what-it-means, usps-registered-mail-how-it-works, usps-return-receipt-how-it-works (all published); each appears once in the body with link text matching the title.
 image: assets/optimized/usps-signature-confirmation-how-it-works.png

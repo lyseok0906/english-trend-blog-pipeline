@@ -4,7 +4,7 @@ slug: knife-on-a-plane-tsa
 meta_description: "TSA lists knives as not allowed in carry-on and allowed in checked bags, with exceptions for plastic cutlery and butter knives. Six pages compared."
 category: Airport security rules
 focus_keyword: can you bring a knife on a plane
-status: draft
+status: ready
 date: 2026-12-02
 internal_link_candidates: scissors-on-a-plane-tsa (its slot 2026-12-01 9 AM KST comes first; one link in the related-items section; if it is not public, remove the link before publishing).
 image: assets/optimized/knife-on-a-plane-tsa.png
