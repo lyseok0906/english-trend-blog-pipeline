@@ -8,7 +8,7 @@ status: draft
 date: 2026-12-01
 internal_link_candidates: usps-package-pickup-how-it-works (published), usps-click-n-ship-domestic-label (draft; its slot must come first, otherwise remove this link before publishing); each appears once in the body with link text matching the title.
 image: assets/optimized/usps-label-broker-how-it-works.png
-image_alt: "Diagram of what USPS pages say about Label Broker. Step 1, get an ID: Click-N-Ship (choose print later at the Post Office), or a store or ecommerce platform sending a returns label by email or text; you receive a QR code with an 8 to 10 character Label Broker ID. Step 2, print: with a printer, enter the ID and ZIP code in the Label Broker tool on USPS.com and download a PDF; without a printer, pack and seal the package and take it and the ID to a Post Office that supports Label Broker, where a retail associate or a self-service kiosk prints the label. Limits from the FAQ: the label is printed at the Post Office and cannot be taken home, no extra services can be added, labels needing a customs form or First-Class Mail letters are not eligible, and up to 11 labels fit in one QR code. The pages differ on how many Post Offices have Label Broker and on who attaches the label."
+image_alt: "Diagram of what USPS pages say about Label Broker. Step 1, get an ID: Click-N-Ship (choose print later at the Post Office), or a store or ecommerce platform sending a returns label by email or text; you receive a QR code with an 8 to 10 character Label Broker ID. Step 2, print: with a printer, enter the ID and ZIP code in the Label Broker tool on USPS.com and download a PDF; without a printer, pack and seal the package and take it and the ID to a Post Office that supports Label Broker, where a retail associate or a self-service kiosk prints the label. Limits from the FAQ: the label cannot be taken home from the Post Office and no extra services can be added; for Click-N-Ship labels, a customs form or a First-Class Mail letter or envelope makes a label ineligible and up to 11 labels fit in one QR code. The FAQ says most automated Post Offices have Label Broker printers; a retail associate attaches the label at the counter, and you stick it on yourself at a kiosk."
 ---
 
 # USPS Label Broker: How to Print a Shipping Label With a QR Code at a Post Office
@@ -17,7 +17,7 @@ image_alt: "Diagram of what USPS pages say about Label Broker. Step 1, get an ID
 
 This article uses the USPS.com page "Label Broker & Label Delivery Service" and the USPS FAQ "Label Broker Feature" (Article 000006815), both read on November 30, 2026; the FAQ is dated May 28, 2026 on the page, and the USPS.com page shows no update date. The USPS.com page states a fee for Label Delivery Service, which is a separate service; this article gives no amounts.
 
-![Diagram of what USPS pages say about Label Broker. Step 1, get an ID: Click-N-Ship (choose print later at the Post Office), or a store or ecommerce platform sending a returns label by email or text; you receive a QR code with an 8 to 10 character Label Broker ID. Step 2, print: with a printer, enter the ID and ZIP code in the Label Broker tool on USPS.com and download a PDF; without a printer, pack and seal the package and take it and the ID to a Post Office that supports Label Broker, where a retail associate or a self-service kiosk prints the label. Limits from the FAQ: the label is printed at the Post Office and cannot be taken home, no extra services can be added, labels needing a customs form or First-Class Mail letters are not eligible, and up to 11 labels fit in one QR code. The pages differ on how many Post Offices have Label Broker and on who attaches the label.](assets/optimized/usps-label-broker-how-it-works.png)
+![Diagram of what USPS pages say about Label Broker. Step 1, get an ID: Click-N-Ship (choose print later at the Post Office), or a store or ecommerce platform sending a returns label by email or text; you receive a QR code with an 8 to 10 character Label Broker ID. Step 2, print: with a printer, enter the ID and ZIP code in the Label Broker tool on USPS.com and download a PDF; without a printer, pack and seal the package and take it and the ID to a Post Office that supports Label Broker, where a retail associate or a self-service kiosk prints the label. Limits from the FAQ: the label cannot be taken home from the Post Office and no extra services can be added; for Click-N-Ship labels, a customs form or a First-Class Mail letter or envelope makes a label ineligible and up to 11 labels fit in one QR code. The FAQ says most automated Post Offices have Label Broker printers; a retail associate attaches the label at the counter, and you stick it on yourself at a kiosk.](assets/optimized/usps-label-broker-how-it-works.png)
 
 ## What Label Broker is
 
@@ -39,12 +39,12 @@ The page's steps are to save the Label Broker ID on your phone, pack and seal th
 
 ## Rules and limits in the FAQ
 
-The FAQ answers several questions with short rules:
+The FAQ answers several questions with short rules. The first two are general; the other three are in its Click-N-Ship section and apply to labels made in Click-N-Ship:
 
-- **Taking the label home.** It says you cannot print a Label Broker label at a Post Office and take it home, because the label is designed to be affixed to the package at the Retail Window.
+- **Taking the label home.** It says you cannot print a Label Broker label at a Post Office and take it home, because the label is designed to be affixed to the package at the Retail Window. The kiosk steps on the USPS.com page, described above, are a separate route in which you stick the label on the package yourself.
 - **Extra services.** It says you cannot add additional services to a Label Broker label.
 - **Which Click-N-Ship labels qualify.** The FAQ says the Label Broker option will not appear in Click-N-Ship at checkout if any label in the cart needs a customs form or is for a "First-Class Mail Letter or Envelope." It gives military packages that need customs forms as an example of ineligible labels.
-- **Several labels at once.** It says you can store up to 11 labels in a single QR code, and that if a single transaction has more than 11 labels, the Label Broker feature is not shown as an option.
+- **Several labels at once.** In its Click-N-Ship section, it says you can store up to 11 labels in a single QR code, and that if a single transaction has more than 11 labels, the Label Broker feature is not shown as an option.
 - **Changing your mind.** If you chose to print the label yourself during Click-N-Ship checkout and change your mind, the FAQ says you can request a Label Broker code from the Click-N-Ship Shipping History label details. If you chose Label Broker and change your mind after checkout, it says to select Print/Reprint under More Actions in the Shipping History details.
 
 ## Finding a Post Office that has it
@@ -55,14 +55,16 @@ The FAQ says most automated Post Office locations have Label Broker printers. To
 
 The FAQ says to check your spam or junk folders for the email with the QR code. If you cannot find it, ask the label provider to resend it or to give you the 8 to 10 character ID. If the provider is Click-N-Ship, the FAQ says the ID is on the Label Details page.
 
-## Where the pages differ
+## What each page words differently
+
+These are differences in detail or route, not rules that contradict each other.
 
 - **How many Post Offices have it.** The FAQ says most automated Post Office locations have Label Broker printers and tells you to use the locator to be certain. The USPS.com page says to go to a location that has Label Broker at the counter or a self-service kiosk, and does not say how many locations have it.
-- **Who attaches the label.** The FAQ says a Label Broker label is designed to be affixed to the package at the Retail Window. The USPS.com page's kiosk steps tell you to stick the label to your package yourself. The pages do not reconcile the two.
+- **Counter and kiosk.** The pages describe two routes. At the counter, the USPS.com page says the retail associate does the rest, and the FAQ says the label is designed to be affixed at the Retail Window. At a self-service kiosk, the USPS.com page tells you to stick the label to your package yourself. Neither page says a label can be printed at a Post Office and taken away.
 
 ## What the pages do not say
 
-They do not say how long the Label Broker ID stays valid or how long printing takes at the counter. The USPS.com page does not mention the eligibility limits or the 11-label limit that the FAQ gives.
+The FAQ's text does not say how long a Label Broker ID stays valid, and neither page says how long printing takes at the counter. A screenshot of the Click-N-Ship Payment Confirmation page in the FAQ carries a caution, given in the image description, that customers have until 11:59 PM Central Time of the ship date to print the label. The article does not say whether that deadline is the validity period of the Label Broker ID. The USPS.com page does not mention the Click-N-Ship eligibility limits or the 11-label limit that the FAQ gives.
 
 ## Sources
 

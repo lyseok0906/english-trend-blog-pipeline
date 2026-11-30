@@ -1768,3 +1768,7 @@ A pre-review comment (user relay, `e982c45`) found that the diagram, alt text an
 ## 2026-12-01 slot — Scissors article scheduled (recorded 2026-11-30 KST)
 
 After Gate 2 PASS on the scope fix in `36741ba`, the three TSA pages were re-read right before publishing (Scissors May 11, 2017; Multi-tools April 17, 2018; Sewing Needles April 25, 2017; wording unchanged). Built from the pushed `36741ba` files: media 198 (SHA-256 prefix `810c120f5c4bded0` matched), post 199 in Airport security rules, Rank Math description (147 characters) and focus keyword set, editor 0 invalid blocks, 375 and 320 px previews without page-level overflow (the table scrolls inside its figure, as the other TSA table posts do), razor link public. Scheduled for 2026-12-01 09:00 KST (00:00 UTC, status `future` read back). Live QA reminder set for 09:20 KST. The knife article may link to this post only after it is public.
+
+## 2026-11-30 (KST) — Label Broker Gate 2 round 1 = FIX applied
+
+Gate 2 (user relay, `36741ba`) returned FIX on the Label Broker article: (1) the customs/First-Class Mail/11-label limits are Click-N-Ship rules, not rules for every Label Broker label; (2) "most" must stay "most automated Post Office locations"; (3) counter and kiosk are two routes, not an unresolved conflict; plus a note on the 11:59 PM Central Time print deadline in the FAQ screenshot. Re-read the live FAQ (including the screenshot image descriptions) and fixed those parts in the article, the diagram and the alt text. Nothing else changed.
