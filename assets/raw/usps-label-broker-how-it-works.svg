@@ -19,7 +19,7 @@
 <rect x="40" y="858" width="720" height="296" rx="14" fill="#fef3c7" stroke="#92400e" stroke-width="4"/>
 <text x="70" y="916" font-size="38" font-weight="bold" fill="#111827" text-anchor="start">3. Limits (from the FAQ)</text>
 <text x="70" y="970" font-size="32" fill="#111827" text-anchor="start">No taking the label home; no extra services.</text>
-<text x="70" y="1016" font-size="32" fill="#111827" text-anchor="start">Click-N-Ship labels only: no customs form,</text>
+<text x="70" y="1016" font-size="32" fill="#111827" text-anchor="start">For Click-N-Ship labels: no customs form,</text>
 <text x="70" y="1062" font-size="32" fill="#111827" text-anchor="start">no First-Class Mail letter or envelope, and</text>
 <text x="70" y="1108" font-size="32" fill="#111827" text-anchor="start">up to 11 labels per QR code.</text>
 <rect x="40" y="1184" width="720" height="296" rx="14" fill="#f3f4f6" stroke="#4b5563" stroke-width="4" stroke-dasharray="10 8"/>

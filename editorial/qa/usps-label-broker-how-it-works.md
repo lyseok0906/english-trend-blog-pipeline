@@ -2,7 +2,7 @@
 
 Article: `content/drafts/usps-label-broker-how-it-works.md` (draft, 2026-11-30; about 1,450 words in the body including sources; meta description 134 characters; alt text 976 characters; one H1; Sources included).
 
-Stage: draft. Gate 1 (Claude) done 2026-11-30. Gate 2 round 1 = FIX on `36741ba` (three scope points, applied 2026-11-30); round 2 pending. Backlog row 53.
+Stage: draft. Gate 1 (Claude) done 2026-11-30. Gate 2 round 1 = FIX on `36741ba` (three scope points, applied 2026-11-30); round 2 = FIX on `3229b6a` (diagram card read as "Label Broker for Click-N-Ship labels only"; now "For Click-N-Ship labels: ...", applied); round 3 pending. Backlog row 53.
 
 ## Gate 1 — claim groups (phrase checks in the page, ®/™ and quotes normalized)
 - S2 USPS.com page: 28 of 28 phrases found. S1 FAQ: 26 of 26. Total 54 of 54.
@@ -23,7 +23,7 @@ Stage: draft. Gate 1 (Claude) done 2026-11-30. Gate 2 round 1 = FIX on `36741ba`
 - Counter and kiosk routes, as above (framed as two routes, not a conflict).
 
 ## Image checks
-PNG 800 x 1616 px; 274968 bytes, SHA-256 prefix `1f2ba50a395b4466` (C2PA chunk removed on the device); SVG built from `mk_lb.py`, alt text as `<title>`. The overflow script printed `[]`; the PNG was viewed. Diagram text repeats only claims in the article. Alt text equals the front matter and the body image alt.
+PNG 800 x 1616 px; 274132 bytes, SHA-256 prefix `2bb77a76ae794cf7` (C2PA chunk removed on the device); SVG built from `mk_lb.py`, alt text as `<title>`. The overflow script printed `[]`; the PNG was viewed. Diagram text repeats only claims in the article. Alt text equals the front matter and the body image alt.
 
 ## Not checked
 Search volume; the Find USPS Locations tool itself; whether any given Post Office has Label Broker; changes to the two pages between 2026-11-30 and publication (re-read both right before publishing); the Click-N-Ship link target (check it is public); mobile/editor checks (after Gate 2).

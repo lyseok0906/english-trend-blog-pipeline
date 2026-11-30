@@ -1772,3 +1772,7 @@ After Gate 2 PASS on the scope fix in `36741ba`, the three TSA pages were re-rea
 ## 2026-11-30 (KST) — Label Broker Gate 2 round 1 = FIX applied
 
 Gate 2 (user relay, `36741ba`) returned FIX on the Label Broker article: (1) the customs/First-Class Mail/11-label limits are Click-N-Ship rules, not rules for every Label Broker label; (2) "most" must stay "most automated Post Office locations"; (3) counter and kiosk are two routes, not an unresolved conflict; plus a note on the 11:59 PM Central Time print deadline in the FAQ screenshot. Re-read the live FAQ (including the screenshot image descriptions) and fixed those parts in the article, the diagram and the alt text. Nothing else changed.
+
+## 2026-11-30 (KST) — Label Broker Gate 2 round 2 = FIX applied
+
+Gate 2 (user relay, `3229b6a`) found one remaining issue: the diagram card "Click-N-Ship labels only: ..." could be read as Label Broker being limited to Click-N-Ship labels, although the USPS.com page also describes IDs from stores and ecommerce platforms. The card now reads "For Click-N-Ship labels: ..." (text and alt already scoped). No other change.
