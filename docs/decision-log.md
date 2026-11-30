@@ -1808,3 +1808,7 @@ Click-N-Ship (WP 196) published at 3 PM KST and a logged-out fetch returned 200 
 ## 2026-11-30 (KST) — Click-N-Ship live QA
 
 At 3:20 PM KST the published post (WP 196) was checked logged out: HTTP 200, canonical as expected, title, meta description 136 characters, og title and image, robots index, BlogPosting JSON-LD, one H1, no comment form or pingback, image with alt, no $ or %, three internal links 200, three external links with `_blank noopener`, present in the post sitemap (48 posts), feed, home and the Postal service and stamps category. No problems found.
+
+## 2026-11-30 (KST) — Mail theft live QA
+
+At 9:20 PM KST the published post (WP 204) was checked logged out: HTTP 200, canonical as expected, title, meta description 142 characters, og title and image, robots index, BlogPosting JSON-LD, one H1, no comment form or pingback, image with alt, no $ or %, the three internal links 200, three external links with `_blank noopener`, key reporting phrases present, present in the post sitemap (49 posts), feed, home and the Postal service and stamps category. No problems found. The scissors post returns 404 logged out until its 12/1 9 AM KST slot, as expected.
