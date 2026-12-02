@@ -25,3 +25,6 @@ PNG 800 x 1386 px, 215226 bytes, SHA-256 prefix `749a495dc9498367` (C2PA chunk `
 
 ## Not checked
 Search volume (no Trends check); airline policies; actual checkpoint practice; changes to the four TSA pages between 2026-12-02 and publication (re-read all four right before publishing); mobile/editor checks (after Gate 2).
+
+## Gate 2 (ChatGPT, on da017ba): HOLD — source re-read done 2026-12-02
+ChatGPT's environment got 403 on the TSA pages. Claude re-opened all four pages in the built-in browser and re-checked each claim group; no change to the article was needed (details and page dates in `research/sources/baby-formula-breast-milk-tsa.md`). Status: awaiting Gate 2 re-check; no article edit, so da017ba stays the build commit if it passes.

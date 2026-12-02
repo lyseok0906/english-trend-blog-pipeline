@@ -23,3 +23,8 @@ PNG 800 x 1386 px, 207357 bytes, SHA-256 prefix `3ac1d26661f38285` (C2PA chunk `
 
 ## Not checked
 Search volume (no Trends check); DMM sections 503.3 (Registered Mail), 609 (claims) and Notice 123 (fees); international insurance; changes to the two sources between 2026-12-02 and publication (re-read both right before publishing); mobile/editor checks (after Gate 2).
+
+## Gate 2 (ChatGPT, on da017ba): FIX — applied 2026-12-02
+Finding: the $500 signature record has a returns-products exclusion (DMM 503 4.3.1), and APO/FPO/DPO items over $500 get signature service only with a hardcopy return receipt (1.4.2 footnote 3). Both confirmed directly in the DMM page.
+Changes: body paragraph "When the item is insured for more than $500" rewritten; image step 2 now says eligibility limits apply to some products and items; image step 4 now says "except for returns products. Some destinations have extra conditions"; image footer cites DMM 503 (1.4, 4.0); alt text and front matter updated (723 characters); "does not define returns products" added to the not-said section. New PNG SHA-256 prefix `7fd9a4f5bbc08700` (C2PA stripped), SVG metadata stripped, overflow script printed `[]`, PNG viewed.
+Status: awaiting Gate 2 re-check on the fix commit. Schedule only from the fix commit.

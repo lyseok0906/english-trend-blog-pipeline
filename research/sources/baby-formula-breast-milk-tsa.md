@@ -8,3 +8,9 @@ Read 2026-12-02 (KST) in the built-in browser; source wording may change.
 - S4: https://www.tsa.gov/travel/tsa-cares/traveling-children — "Traveling with Children", no update date shown. Section "Liquid Formula, Breast Milk, Toddler Drinks, and Baby/Toddler food (to include puree pouches)" (accordion text read from the page): same steps as S1; adds "At any time during the screening process, you may request private screening." No mention of juice or pumping equipment.
 
 Internal link checked 2026-12-02: https://statesideexplained.com/tsa-3-1-1-liquids-rule/ (200, H1 "What Is the TSA 3-1-1 Liquids Rule? What’s Exempt?" equals the link text).
+
+## Re-read 2026-12-02 (KST, after Gate 2 HOLD) — all four TSA pages opened in the built-in browser (no block)
+- S1 Baby Formula: Last Updated July 28, 2022; every claim in the article checked against the page text (3.4 oz / 100 ml and quart bag; medically necessary; child need not be present; tell the officer at the beginning; remove for separate screening; may test; clear translucent bottles "not required"; Bottle Liquid Scanners, ETD, Vapor Analysis; never placing anything into the liquid; X-ray; additional steps and AIT/enhanced screening; ice, freezer, frozen gel packs, liquid-filled teethers; partially frozen or slushy). No "pump" or "juice" on the page.
+- S2 Baby Food: Last Updated April 9, 2020; "reasonable quantities"; remove to be screened separately; no 3.4 oz.
+- S3 FAQ: no date; juice listed; "This also applies to breast milk pumping equipment (regardless of presence of breast milk)"; teethers, canned/jarred/processed baby food; additional screening.
+- S4 Traveling with Children: no date; accordion text read from the DOM; "At any time during the screening process, you may request private screening"; toddler drinks listed; no juice, no pumping equipment.
