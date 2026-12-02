@@ -1848,3 +1848,7 @@ ChatGPT Gate 2 on `da017ba` found that the over-$500 signature record excludes r
 ## 2026-12-02 (KST) — TSA formula: source-excerpt file for ChatGPT
 
 ChatGPT cannot open the TSA pages, so at the user's direction (option 2) Claude wrote `research/sources/baby-formula-breast-milk-tsa-excerpts-2026-12-02.md`: the four pages' URLs, tab titles, page dates, the full relevant text copied on 2026-12-02, and a 24-row table of article claims against excerpts. ChatGPT will compare the draft with that file. This checks that the quoted wording and the draft agree; it is not an independent read of the live TSA site and is not recorded as one. The article stays on HOLD and is not scheduled; the December 4 9 AM slot stays empty until the review comes back.
+
+## 2026-12-02 (KST) — TSA formula: Gate 2 FIX on the excerpt comparison
+
+ChatGPT compared the draft (`da017ba`) with the excerpt file (`95b70cd`) and found one sentence to fix: the draft said the FAQ 'says the same' about cooling accessories, but the FAQ's list (formula, breast milk, juice) differs from the Baby Formula page's list (adds toddler drinks and baby/toddler food). Claude revised the sentence to give the FAQ's own list and to say the FAQ separately allows teethers, and noted in the QA file that the review compared copied excerpts and was not an independent read of the live TSA site. The article stays on HOLD for a Gate 2 re-check on the fix commit; the December 4 9 AM slot stays empty.

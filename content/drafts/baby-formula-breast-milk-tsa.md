@@ -44,7 +44,7 @@ The page says TSA X-ray machines do not adversely affect food or medicines. If y
 
 ## Ice packs, teethers and pumping equipment
 
-The Baby Formula page says ice packs, freezer packs, frozen gel packs and other accessories needed to cool formula, breast milk, toddler drinks and baby or toddler food are allowed in carry-ons, whether or not breast milk is present, along with liquid-filled teethers. If these items are partially frozen or slushy, they get the same screening described above. The FAQ says the same about cooling accessories and teethers, and adds a sentence saying the medically necessary treatment "also applies" to breast milk pumping equipment, whether or not breast milk is present. The Baby Formula page does not mention pumping equipment.
+The Baby Formula page says ice packs, freezer packs, frozen gel packs and other accessories needed to cool formula, breast milk, toddler drinks and baby or toddler food are allowed in carry-ons, whether or not breast milk is present, along with liquid-filled teethers. If these items are partially frozen or slushy, they get the same screening described above. The FAQ describes the same cooling accessories and the same screening for partially frozen or slushy ones, but it names what they cool as formula, breast milk and juice, not toddler drinks or baby and toddler food. It also says you may bring gel or liquid-filled teethers, and it adds a sentence saying the medically necessary treatment "also applies" to breast milk pumping equipment, whether or not breast milk is present. The Baby Formula page does not mention pumping equipment.
 
 ## Baby food
 

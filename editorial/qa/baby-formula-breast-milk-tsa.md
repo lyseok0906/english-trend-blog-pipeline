@@ -31,3 +31,8 @@ ChatGPT's environment got 403 on the TSA pages. Claude re-opened all four pages 
 
 ## Gate 2 status after re-check on 4abbb87: HOLD stays
 ChatGPT could read Claude's source re-read record but cannot open the TSA pages itself, so it does not record an independent Gate 2 PASS. Do not record this as a ChatGPT PASS. Not scheduled.
+
+## Gate 2 (ChatGPT) on the excerpt file `95b70cd` versus draft `da017ba`: FIX 1 — applied 2026-12-02
+Finding: the 'Ice packs, teethers and pumping equipment' section said the FAQ 'says the same' about cooling accessories, but the FAQ names formula, breast milk and juice as what is cooled, while the Baby Formula page names formula, breast milk, toddler drinks and baby/toddler food. Fixed: the sentence now gives the FAQ's own list and says the FAQ separately allows teethers. All other core claims matched the excerpts.
+Limit of this review: ChatGPT compared the draft with the excerpt file Claude copied from the TSA pages on 2026-12-02. It did not open the TSA site itself, so this is not an independent read of the live pages and is not recorded as one.
+Status: awaiting Gate 2 re-check on the fix commit; HOLD stays; not scheduled. After a pass: WordPress draft from the pushed commit, 375 and 320 px check, schedule for 2026-12-04 9 AM KST.
