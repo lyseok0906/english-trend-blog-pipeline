@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1386" viewBox="0 0 800 1386" font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<title>Diagram of what two USPS sources say about insurance. Step 1, included coverage: Priority Mail Express, Priority Mail and USPS Ground Advantage include up to $100 of insurance with the required tracking barcode. Step 2, buying more: coverage up to $5,000 can be bought in person or online, with the fee based on declared value. Step 3, what it covers: loss, damage or missing contents, limited to the actual value of the contents; keep the mailing receipt and proof of value. Step 4, over $500: a delivery scan and an electronic signature record, and the recipient may be asked to show ID.</title>
+<rect width="800" height="1386" fill="#ffffff"/>
+<text x="40" y="70" font-size="46" font-weight="bold" fill="#111827" text-anchor="start">USPS Insurance</text>
+<text x="40" y="120" font-size="32" fill="#374151" text-anchor="start">What two USPS sources say</text>
+<rect x="40" y="160" width="720" height="250" rx="14" fill="#dbeafe" stroke="#1e40af" stroke-width="4"/>
+<text x="70" y="218" font-size="38" font-weight="bold" fill="#111827" text-anchor="start">1. Included coverage</text>
+<text x="70" y="272" font-size="32" fill="#111827" text-anchor="start">Priority Mail Express, Priority Mail and</text>
+<text x="70" y="318" font-size="32" fill="#111827" text-anchor="start">Ground Advantage include up to $100</text>
+<text x="70" y="364" font-size="32" fill="#111827" text-anchor="start">with the required tracking barcode.</text>
+<rect x="40" y="440" width="720" height="250" rx="14" fill="#dcfce7" stroke="#166534" stroke-width="4"/>
+<text x="70" y="498" font-size="38" font-weight="bold" fill="#111827" text-anchor="start">2. Buying more</text>
+<text x="70" y="552" font-size="32" fill="#111827" text-anchor="start">Coverage up to $5,000 can be bought in</text>
+<text x="70" y="598" font-size="32" fill="#111827" text-anchor="start">person or online. The fee is based on</text>
+<text x="70" y="644" font-size="32" fill="#111827" text-anchor="start">the declared value.</text>
+<rect x="40" y="720" width="720" height="250" rx="14" fill="#fef3c7" stroke="#92400e" stroke-width="4"/>
+<text x="70" y="778" font-size="38" font-weight="bold" fill="#111827" text-anchor="start">3. What it covers</text>
+<text x="70" y="832" font-size="32" fill="#111827" text-anchor="start">Loss, damage or missing contents, up to</text>
+<text x="70" y="878" font-size="32" fill="#111827" text-anchor="start">the actual value of the contents. Keep</text>
+<text x="70" y="924" font-size="32" fill="#111827" text-anchor="start">your receipt and proof of value.</text>
+<rect x="40" y="1000" width="720" height="250" rx="14" fill="#f3f4f6" stroke="#4b5563" stroke-width="4" stroke-dasharray="10 8"/>
+<text x="70" y="1058" font-size="38" font-weight="bold" fill="#111827" text-anchor="start">4. Over $500</text>
+<text x="70" y="1112" font-size="32" fill="#111827" text-anchor="start">A delivery scan and an electronic signature</text>
+<text x="70" y="1158" font-size="32" fill="#111827" text-anchor="start">record. The recipient may need to show</text>
+<text x="70" y="1204" font-size="32" fill="#111827" text-anchor="start">an ID.</text>
+<text x="40" y="1308" font-size="28" fill="#374151" text-anchor="start">Sources: USPS.com Insurance &amp; Extra Services</text>
+<text x="40" y="1342" font-size="28" fill="#374151" text-anchor="start">page and DMM 503 part 4.0; read Dec. 2, 2026</text>
+</svg>

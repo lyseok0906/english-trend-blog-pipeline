@@ -1,0 +1,27 @@
+# QA: Baby formula and breast milk through TSA
+
+Article: `content/drafts/baby-formula-breast-milk-tsa.md` (draft, 2026-12-02; about 1,300 words in the body including sources and the table; meta description 149 characters; alt text 760 characters; one H1; Sources included).
+
+Stage: draft. Gate 1 (Claude) done 2026-12-02. Gate 2 pending. Written by Claude on the user's request to fill the December 4 slots; scheduling only after Gate 2 PASS.
+
+## Gate 1 — claim groups (phrase checks in the page, 2026-12-02)
+- S1 Baby Formula: 19 of 19 phrases found (one phrase failed only on a dash character and was confirmed in three shorter pieces). Absence checks: no "juice", no "pump".
+- S2 Baby Food: 6 of 6. Absence checks: no "3.4", no "medically".
+- S3 FAQ: 11 of 11. Absence check: no "toddler". No update date on the page.
+- S4 Traveling with Children: 7 of 7. Absence checks: no "juice", no "pump". No update date on the page.
+- Total 43 of 43. Page dates as stated: July 28, 2022; April 9, 2020; none; none.
+- Link: `tsa-3-1-1-liquids-rule` (public, H1 equals the link text).
+- No price or percentage in the article; 3.4 ounces (100 milliliters) is the only figure.
+- "What the pages do not say" statements (no maximum amount, no definition of toddler drinks or reasonable quantities, nothing on airlines or other countries) were checked as absences.
+
+## Where the pages differ (shown in the article, not resolved)
+- Juice (FAQ only) versus toddler drinks (Baby Formula and Traveling with Children).
+- "Reasonable quantities" (Baby Food) versus amounts over 3.4 ounces (Baby Formula).
+- Pumping equipment (FAQ only).
+- Page dates 2020 and 2022; two pages undated.
+
+## Image checks
+PNG 800 x 1386 px, 215226 bytes, SHA-256 prefix `749a495dc9498367` (C2PA chunk `caBX` removed on the device); SVG built from `mk_bf.py` with the alt text as `<title>`. The overflow script printed `[]`; the PNG was viewed. Diagram text repeats only claims in the article. Alt text equals the front matter and the body image alt.
+
+## Not checked
+Search volume (no Trends check); airline policies; actual checkpoint practice; changes to the four TSA pages between 2026-12-02 and publication (re-read all four right before publishing); mobile/editor checks (after Gate 2).

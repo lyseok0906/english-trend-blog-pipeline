@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1386" viewBox="0 0 800 1386" font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<title>Diagram of what TSA says about formula and breast milk, from four TSA pages. Step 1, over 3.4 ounces: formula, breast milk, toddler drinks and baby or toddler food, including puree pouches, are allowed in the carry-on in amounts over 3.4 ounces (100 milliliters) and do not need to fit in a quart-sized bag. Step 2, at the checkpoint: tell the officer at the start of screening and take these items out of the bag so they are screened separately. Step 3, packaging and X-ray: TSA recommends clear, translucent bottles over plastic bags or pouches, and says to tell the officer if you do not want items X-rayed or opened. Step 4, not settled: the pages differ on juice and toddler drinks, pumping equipment, and what &#x27;reasonable quantities&#x27; means for baby food.</title>
+<rect width="800" height="1386" fill="#ffffff"/>
+<text x="40" y="70" font-size="46" font-weight="bold" fill="#111827" text-anchor="start">Formula and Breast Milk at TSA</text>
+<text x="40" y="120" font-size="32" fill="#374151" text-anchor="start">What four TSA pages say</text>
+<rect x="40" y="160" width="720" height="250" rx="14" fill="#dbeafe" stroke="#1e40af" stroke-width="4"/>
+<text x="70" y="218" font-size="38" font-weight="bold" fill="#111827" text-anchor="start">1. Over 3.4 ounces</text>
+<text x="70" y="272" font-size="32" fill="#111827" text-anchor="start">Formula, breast milk, toddler drinks and</text>
+<text x="70" y="318" font-size="32" fill="#111827" text-anchor="start">baby or toddler food are allowed in the</text>
+<text x="70" y="364" font-size="32" fill="#111827" text-anchor="start">carry-on and need not fit a quart bag.</text>
+<rect x="40" y="440" width="720" height="250" rx="14" fill="#dcfce7" stroke="#166534" stroke-width="4"/>
+<text x="70" y="498" font-size="38" font-weight="bold" fill="#111827" text-anchor="start">2. At the checkpoint</text>
+<text x="70" y="552" font-size="32" fill="#111827" text-anchor="start">Tell the officer at the start of screening</text>
+<text x="70" y="598" font-size="32" fill="#111827" text-anchor="start">and take the items out of the bag.</text>
+<text x="70" y="644" font-size="32" fill="#111827" text-anchor="start">TSA says they are screened separately.</text>
+<rect x="40" y="720" width="720" height="250" rx="14" fill="#fef3c7" stroke="#92400e" stroke-width="4"/>
+<text x="70" y="778" font-size="38" font-weight="bold" fill="#111827" text-anchor="start">3. Bottles and X-ray</text>
+<text x="70" y="832" font-size="32" fill="#111827" text-anchor="start">TSA recommends clear bottles over bags</text>
+<text x="70" y="878" font-size="32" fill="#111827" text-anchor="start">or pouches. Tell the officer if you do not</text>
+<text x="70" y="924" font-size="32" fill="#111827" text-anchor="start">want items X-rayed or opened.</text>
+<rect x="40" y="1000" width="720" height="250" rx="14" fill="#f3f4f6" stroke="#4b5563" stroke-width="4" stroke-dasharray="10 8"/>
+<text x="70" y="1058" font-size="38" font-weight="bold" fill="#111827" text-anchor="start">4. Not settled</text>
+<text x="70" y="1112" font-size="32" fill="#111827" text-anchor="start">The pages differ on juice and toddler</text>
+<text x="70" y="1158" font-size="32" fill="#111827" text-anchor="start">drinks, pumping equipment and what</text>
+<text x="70" y="1204" font-size="32" fill="#111827" text-anchor="start">reasonable quantities means.</text>
+<text x="40" y="1308" font-size="28" fill="#374151" text-anchor="start">Sources: TSA Baby Formula, Baby Food, FAQ</text>
+<text x="40" y="1342" font-size="28" fill="#374151" text-anchor="start">and Traveling with Children; read Dec. 2, 2026</text>
+</svg>
