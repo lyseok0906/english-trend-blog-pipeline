@@ -28,3 +28,6 @@ Search volume (no Trends check); airline policies; actual checkpoint practice; c
 
 ## Gate 2 (ChatGPT, on da017ba): HOLD — source re-read done 2026-12-02
 ChatGPT's environment got 403 on the TSA pages. Claude re-opened all four pages in the built-in browser and re-checked each claim group; no change to the article was needed (details and page dates in `research/sources/baby-formula-breast-milk-tsa.md`). Status: awaiting Gate 2 re-check; no article edit, so da017ba stays the build commit if it passes.
+
+## Gate 2 status after re-check on 4abbb87: HOLD stays
+ChatGPT could read Claude's source re-read record but cannot open the TSA pages itself, so it does not record an independent Gate 2 PASS. Do not record this as a ChatGPT PASS. Not scheduled.
