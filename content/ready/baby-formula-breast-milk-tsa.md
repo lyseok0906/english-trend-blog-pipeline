@@ -4,8 +4,8 @@ slug: baby-formula-breast-milk-tsa
 meta_description: "TSA says formula, breast milk, toddler drinks and baby food over 3.4 ounces are allowed in carry-on and screened separately. Four TSA pages compared."
 category: Airport security rules
 focus_keyword: can you bring baby formula through tsa
-status: draft
-date: 2026-12-02
+status: ready
+date: 2026-12-04
 internal_link_candidates: tsa-3-1-1-liquids-rule (published; one link in the intro for the general liquids rule and its other exemptions); a reverse link from the 3-1-1 article to this one is a later option.
 image: assets/optimized/baby-formula-breast-milk-tsa.png
 image_alt: "Diagram of what TSA says about formula and breast milk, from four TSA pages. Step 1, over 3.4 ounces: formula, breast milk, toddler drinks and baby or toddler food, including puree pouches, are allowed in the carry-on in amounts over 3.4 ounces (100 milliliters) and do not need to fit in a quart-sized bag. Step 2, at the checkpoint: tell the officer at the start of screening and take these items out of the bag so they are screened separately. Step 3, packaging and X-ray: TSA recommends clear, translucent bottles over plastic bags or pouches, and says to tell the officer if you do not want items X-rayed or opened. Step 4, not settled: the pages differ on juice and toddler drinks, pumping equipment, and what 'reasonable quantities' means for baby food."
