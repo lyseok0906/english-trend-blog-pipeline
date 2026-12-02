@@ -4,8 +4,8 @@ slug: usps-insurance-how-it-works
 meta_description: "USPS says Priority Mail Express, Priority Mail and Ground Advantage include up to $100 of insurance, and you can buy up to $5,000. Two USPS sources compared."
 category: Postal service and stamps
 focus_keyword: usps insurance
-status: draft
-date: 2026-12-02
+status: ready
+date: 2026-12-04
 internal_link_candidates: usps-claim-how-it-works (published; claims windows and steps), usps-registered-mail-how-it-works (published; Registered Mail), usps-priority-mail-vs-ground-advantage (published; side-by-side of the two services).
 image: assets/optimized/usps-insurance-how-it-works.png
 image_alt: "Diagram of what two USPS sources say about insurance. Step 1, included coverage: Priority Mail Express, Priority Mail and USPS Ground Advantage include up to $100 of insurance with the required tracking barcode. Step 2, buying more: coverage up to $5,000 can be bought in person or online, with the fee based on declared value; eligibility limits apply to some products and items. Step 3, what it covers: loss, damage or missing contents, limited to the actual value of the contents; keep the mailing receipt and proof of value. Step 4, over $500: a delivery scan, which includes qualifying returns products; an electronic signature record for the mailer, which excludes returns products; some destinations have extra conditions; the recipient may be asked to show ID."
