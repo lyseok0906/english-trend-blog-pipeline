@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1524" viewBox="0 0 800 1524" font-family="Liberation Sans, Arial, Helvetica, sans-serif">
-<title>Diagram of what two USPS sources say about insurance. Step 1, included coverage: Priority Mail Express, Priority Mail and USPS Ground Advantage include up to $100 of insurance with the required tracking barcode. Step 2, buying more: coverage up to $5,000 can be bought in person or online, with the fee based on declared value; eligibility limits apply to some products and items. Step 3, what it covers: loss, damage or missing contents, limited to the actual value of the contents; keep the mailing receipt and proof of value. Step 4, over $500: a delivery scan and an electronic signature record for the mailer, except for returns products; some destinations have extra conditions; the recipient may be asked to show ID.</title>
-<rect width="800" height="1524" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1570" viewBox="0 0 800 1570" font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<title>Diagram of what two USPS sources say about insurance. Step 1, included coverage: Priority Mail Express, Priority Mail and USPS Ground Advantage include up to $100 of insurance with the required tracking barcode. Step 2, buying more: coverage up to $5,000 can be bought in person or online, with the fee based on declared value; eligibility limits apply to some products and items. Step 3, what it covers: loss, damage or missing contents, limited to the actual value of the contents; keep the mailing receipt and proof of value. Step 4, over $500: a delivery scan, which includes qualifying returns products; an electronic signature record for the mailer, which excludes returns products; some destinations have extra conditions; the recipient may be asked to show ID.</title>
+<rect width="800" height="1570" fill="#ffffff"/>
 <text x="40" y="70" font-size="46" font-weight="bold" fill="#111827" text-anchor="start">USPS Insurance</text>
 <text x="40" y="120" font-size="32" fill="#374151" text-anchor="start">What two USPS sources say</text>
 <rect x="40" y="160" width="720" height="250" rx="14" fill="#dbeafe" stroke="#1e40af" stroke-width="4"/>
@@ -19,13 +19,14 @@
 <text x="70" y="878" font-size="32" fill="#111827" text-anchor="start">Loss, damage or missing contents, up to</text>
 <text x="70" y="924" font-size="32" fill="#111827" text-anchor="start">the actual value of the contents. Keep</text>
 <text x="70" y="970" font-size="32" fill="#111827" text-anchor="start">your receipt and proof of value.</text>
-<rect x="40" y="1046" width="720" height="342" rx="14" fill="#f3f4f6" stroke="#4b5563" stroke-width="4" stroke-dasharray="10 8"/>
+<rect x="40" y="1046" width="720" height="388" rx="14" fill="#f3f4f6" stroke="#4b5563" stroke-width="4" stroke-dasharray="10 8"/>
 <text x="70" y="1104" font-size="38" font-weight="bold" fill="#111827" text-anchor="start">4. Over $500</text>
-<text x="70" y="1158" font-size="32" fill="#111827" text-anchor="start">A delivery scan and an electronic</text>
-<text x="70" y="1204" font-size="32" fill="#111827" text-anchor="start">signature record for the mailer, except</text>
-<text x="70" y="1250" font-size="32" fill="#111827" text-anchor="start">for returns products. Some destinations</text>
-<text x="70" y="1296" font-size="32" fill="#111827" text-anchor="start">have extra conditions. The recipient may</text>
-<text x="70" y="1342" font-size="32" fill="#111827" text-anchor="start">need to show an ID.</text>
-<text x="40" y="1446" font-size="28" fill="#374151" text-anchor="start">Sources: USPS.com Insurance &amp; Extra Services</text>
-<text x="40" y="1480" font-size="28" fill="#374151" text-anchor="start">page and DMM 503 (1.4, 4.0); read Dec. 2, 2026</text>
+<text x="70" y="1158" font-size="32" fill="#111827" text-anchor="start">A delivery scan (includes qualifying</text>
+<text x="70" y="1204" font-size="32" fill="#111827" text-anchor="start">returns products). An electronic</text>
+<text x="70" y="1250" font-size="32" fill="#111827" text-anchor="start">signature record for the mailer, but</text>
+<text x="70" y="1296" font-size="32" fill="#111827" text-anchor="start">not for returns products. Some</text>
+<text x="70" y="1342" font-size="32" fill="#111827" text-anchor="start">destinations have extra conditions.</text>
+<text x="70" y="1388" font-size="32" fill="#111827" text-anchor="start">The recipient may need to show an ID.</text>
+<text x="40" y="1492" font-size="28" fill="#374151" text-anchor="start">Sources: USPS.com Insurance &amp; Extra Services</text>
+<text x="40" y="1526" font-size="28" fill="#374151" text-anchor="start">page and DMM 503 (1.4, 4.0); read Dec. 2, 2026</text>
 </svg>
