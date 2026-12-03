@@ -24,3 +24,5 @@ Why it is not a duplicate: the other bullet covers a cart where Label Broker was
 ## Also needed if approved
 
 Image alt and picture are unaffected (the diagram does not mention this case). Re-read the FAQ again before applying. WordPress: edit the same list item in the post, check 0 invalid blocks, and re-check the live page.
+
+**Status (2026-12-03 KST): applied** after ChatGPT Gate 2 PASS, to WP post 202 and to `content/ready/usps-label-broker-how-it-works.md`; public page and editor verified (see decision log).
