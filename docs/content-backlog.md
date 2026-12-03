@@ -101,7 +101,7 @@ Pilot 12 plan: 12 published + 0 ready + 0 draft + 0 briefs = 12 slots, 4 per lan
 ## December 3, 2026: scheduled (ChatGPT-authored, Claude-reviewed)
 
 - `usps-self-service-kiosk-how-it-works` — **published 2026-12-03 9 AM KST, live QA passed 9:20 AM** (WP post 218, media 217, status `future` re-read after saving; built from `beccb3f`; Gate 2 = PASS on `beccb3f`; sources re-read before scheduling, unchanged; editor 0 invalid blocks; 375 and 320 px no overflow; links tracking status 200; the Label Broker link (post 202, scheduled 12/1 3 PM KST) must be public by then, check at the 12/1 3:20 PM live QA and remove the link before 12/3 9 AM if it is not; moved to ready); search demand unmeasured.
-- `usps-postage-adjustment-apv-how-it-works` — **scheduled 2026-12-03 3 PM KST** (WP post 220, media 219, status `future` re-read after saving; built from `beccb3f`; Gate 2 = PASS on `beccb3f`; sources re-read before scheduling, unchanged; editor 0 invalid blocks; 375 and 320 px no overflow; internal links Click-N-Ship and free shipping supplies 200; moved to ready); search demand unmeasured.
+- `usps-postage-adjustment-apv-how-it-works` — **published 2026-12-03 3 PM KST, live QA passed 3:20 PM** (WP post 220, media 219, status `future` re-read after saving; built from `beccb3f`; Gate 2 = PASS on `beccb3f`; sources re-read before scheduling, unchanged; editor 0 invalid blocks; 375 and 320 px no overflow; internal links Click-N-Ship and free shipping supplies 200; moved to ready); search demand unmeasured.
 
 ## December 4, 2026: both scheduled
 
