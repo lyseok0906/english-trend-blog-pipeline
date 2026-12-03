@@ -22,7 +22,7 @@ USPS FAQ "Hold for Pickup Service" (000008085, May 19, 2026); DMM 507 section 3.
 
 ## Scope: in and out
 
-- **In:** who chooses it; payment methods; eligibility and exclusions; notices, ID, tracking; 5/15 and 3/5 day figures; where the sources differ; comparison with Hold Mail and Redelivery.
+- **In:** who chooses it (usual path at mailing; Package Intercept mentioned only as a separate conditional fee-based route); payment methods; eligibility and exclusions; notices, ID, tracking; 5/15 and 3/5 day figures; where the sources differ; comparison with Hold Mail and Redelivery.
 - **Out:** how to select it in Click-N-Ship (steps not read), accepted IDs (DMM 608.10.3 not read), international mail, prices, local hours.
 
 ## Image plan (no photos)
@@ -32,5 +32,5 @@ Four cards: who chooses it; pickup and notices; time held; how it differs from H
 ## Risks
 
 - Overlap with the Redelivery post's hold-period table: the article states the Hold for Pickup periods only and links out.
-- The source disagreement on Priority Mail Express second notice is reported, not resolved.
+- The source disagreement on Priority Mail Express second notice is reported, not resolved. Likewise the commercial Priority Mail Express wording (FAQ exclusions vs DMM 213.4.2/213.4.3) and the day-count basis (only the Second and Final Notice FAQ gives one, for Priority Mail Express) are reported by source.
 - Demand unconfirmed: if Gate 2 judges the topic too narrow, leave the slot open.
