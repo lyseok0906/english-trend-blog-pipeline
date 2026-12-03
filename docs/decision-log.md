@@ -1904,3 +1904,10 @@ At 3:20 PM KST the published post (WP 220, scheduled 3 PM KST) was checked logge
 - Sources re-read right before scheduling: FAQ 000008085 (May 19, 2026) unchanged ("Open and Deposit" present), FAQ 000006169 (Dec 1, 2026) unchanged (Priority Mail Express Hold for Pickup row present). Three internal links return 200 with H1 equal to link text.
 - Scheduled for 2026-12-05 3 PM KST: status `future`, date 2026-12-05T01:00:00 (site time), date_gmt 2026-12-05T06:00:00, re-read after saving. Live QA reminder `trig_01QeZqkYb8HNWCFTi9Uo7sS3` at 2026-12-05T06:20:00Z (expects public count 59 if WP 234, 231 and 238 also publish). Demand unconfirmed.
 
+## 2026-12-04 (KST) — design and AdSense preparation review (nothing applied)
+
+- Request: design improvement proposal and AdSense preparation, report before any site change.
+- Read-only checks: home and an article at 375 px; AdSense sites list (Stateside still absent); live source (no ad code, ads.txt 404); plugins and theme; Privacy Policy (unchanged since Oct 8, 2026).
+- Preview made by temporary in-browser changes only (no WordPress save, no CSS, no plugin): home "Start here" box and title-only lists (page about 4,770 px to 2,680 px), article "sources read" line, "Short answer" box, "In this article" jump list, and two placeholder ad slots. Delivered as a single HTML review file. Slot B should sit above the Sources heading, not right under the source links. No revenue estimate made.
+- Pending the user's decision: which design pieces to apply, how ads would be connected, and the policy version to publish when the site is connected.
+
