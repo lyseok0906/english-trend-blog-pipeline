@@ -42,3 +42,8 @@ Fix a (scope), fix b (day-count basis by source) and fix c (commercial Priority 
 2. Overlap: the Redelivery article's table also gives 15-day and 5-day hold figures (for other services). The new article states the Hold for Pickup periods only and links out.
 3. The Redelivery article cites the Second and Final Notice FAQ as dated April 7, 2026; the live page now shows Dec 1, 2026. Not changed here; a refresh of that published article needs approval.
 4. ChatGPT may not be able to open USPS pages; review against the verbatim excerpts in the source notes, and record that limit.
+
+## Stage update 2026-12-04
+
+Gate 2 PASS on `bc50725`. WP post 241 built from it, 375/320 px checked (320 px: the comparison table scrolls 6 px inside its box), scheduled 2026-12-05 3 PM KST, live QA registered. Demand unconfirmed.
+
