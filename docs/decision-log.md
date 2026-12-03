@@ -1875,3 +1875,10 @@ At 3:20 PM KST the published post (WP 220, scheduled 3 PM KST) was checked logge
 - Click-N-Ship FAQ 000007274 now shows "Dec 2, 2026" (our Click-N-Ship post cites May 19, 2026). Re-read on 12/3: every point the post relies on still matches. The FAQ also mentions a Batch option and a USPS Label Delivery alternative that the post does not cover; whether these are new on Dec 2 is unknown (earlier source notes did not record them). No edit made. Label Broker FAQ 000006815 is unchanged (May 28, 2026). One gap in the Label Broker post: the FAQ's last bullet (an ineligible label in the cart hides the Label Broker option; eligible labels can get a code from Shipping History) is not stated in the post. Proposed one-sentence addition, not applied (published post; needs approval).
 - Candle draft created for 12/5 9 AM KST; Gate 1 only; no scheduling.
 - AdSense: Stateside is not in the site list (cleansheethq.com and ratebox.tistory.com only, both "Getting ready"). Stateside privacy policy still says no ad or analytics scripts; no change made.
+
+## 2026-12-03 (KST) — candle article scheduled, Hold for Pickup drafted
+
+- TSA candle article: ChatGPT Gate 2 PASS on `c664897` (excerpt comparison; limit recorded). WP draft built from `c664897` (post 238, media 237; PNG hash matched `c7b20d31504d9a04`), editor 19 blocks 0 invalid, 375 and 320 px no overflow, scheduled 2026-12-05 9 AM KST (date_gmt 2026-12-05T00:00:00, status `future` re-read). Live QA reminder registered for 9:20 AM KST on 12/5.
+- Hold for Pickup: new draft for the 12/5 3 PM slot; Gate 1 done; Gate 2 and scheduling pending. Demand unconfirmed (stated in brief, QA and backlog). Noted: the Redelivery article's source date (April 7, 2026) is now stale because the Second and Final Notice FAQ shows Dec 1, 2026; not edited.
+- Label Broker: one-sentence proposal written in `docs/proposed-edit-label-broker-2026-12-03.md`; not applied (published post).
+- AdSense readiness document revised after ChatGPT's review: no "ads already shown" wording before they are; a plugin is not assumed; provider, cookies, opt-out links and consent settings are to be confirmed before publishing the policy.
