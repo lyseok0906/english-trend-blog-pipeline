@@ -70,3 +70,9 @@ Rule for applying: the "last read" date shown on a live page must equal the day 
 1. Home: B3 (section 1b) is the current candidate; apply only after the owner's own go-ahead. A reviewer's question to the owner is not that go-ahead.
 2. Articles: apply the Short answer, TOC and read-date to all existing posts or only to new ones.
 3. Whether the read date should appear on every post (it must then be updated every time sources are re-read).
+
+
+## Applied on 2026-12-04 (after the user's approval)
+
+- B3 is live on page 56 (rollback revision 59). Posts 202 and 207 carry the pilot (rollback revisions 239 and 210); source date shown is December 4, 2026 because the pages were re-read that day. Private drafts 243, 244, 253, 254, 256 and posts 247, 248 are kept until the user decides.
+- Checks: editor 0 invalid; 375, 320 and 1280 px no horizontal page overflow; home links 18/18 return 200.

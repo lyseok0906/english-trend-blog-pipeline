@@ -95,3 +95,10 @@ For A2, A3 and B swap the paragraph text for the versions in the 12/3 file; the 
 ## 7. Not done
 
 Site added, plugin installed, snippet placed, ads.txt created, consent messages created, policy edited, review requested, ads placed: none. The AdSense account was only read. Each step needs the owner's explicit instruction.
+
+
+## Done on 2026-12-04 (after the user's approval)
+
+- Privacy policy published (A1, then A3). WPCode Lite 2.4.3 holds the AdSense header script (connection by code snippet). Site statesideexplained.com added, ownership/code verified, review requested; the screen shows "준비 중" and "리뷰가 요청됨" - not approved, no ads served, revenue not confirmed.
+- Consent: European regulations message not published (logo required, site has none); US state message not created.
+- ads.txt: Ads.txt Manager 1.4.6 installed, but an existing empty ads.txt file on the server takes precedence; AdSense still shows "Ads.txt 상태: 찾을 수 없음". Needs the file removed or edited in the hosting file manager.
