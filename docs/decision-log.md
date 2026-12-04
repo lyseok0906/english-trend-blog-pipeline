@@ -1933,3 +1933,9 @@ At 9:20 AM KST the published post (WP 234, scheduled 9 AM KST, not published man
 - Source-date rule written in `docs/design-pilot-2026-12-04.md`: the shown "last read" date must equal the day the named pages were re-read; re-read right before applying, otherwise keep the existing November 30 sentence.
 - AdSense: connection methods compared in `docs/adsense-application-package-2026-12-04.md` section 2a from Google AdSense Help answers 7584263 and 7527509 (code snippet, ads.txt snippet, meta tag; Site Kit recommended for WordPress; Insert Headers and Footers, Advanced Ads and Ad Inserter listed). No method chosen; WPCode is one candidate. Revenue: not confirmed.
 - Pending the user's decision: apply B2 or not; connection method; start of the AdSense steps (each needs an instruction).
+
+## 2026-12-04 (KST) — B3 home draft; no public application yet
+
+- The reviewer's message recommended applying B2, two pilot posts and AdSense add-site/review request, and asked the user whether to proceed. That is a question to the user, not an instruction; no public change and no AdSense action was taken. Waiting for the user's own answer.
+- Built private draft page 256 (B3): description colour #4a5558 (7.69:1, calculated) at weight 400; Thanksgiving pick replaced by `first-day-of-winter-2026`. Editor 0 invalid; 375 px no overflow. Demand claim limited to the Search Console impressions and Trends notes already on record; no search volume measured.
+- Not changed: home page 56 (modified 2026-10-14), privacy page, posts 202 and 207, scheduled posts 231, 238 and 241, AdSense account.

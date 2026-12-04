@@ -27,6 +27,14 @@ All variants add a "Start here" section after the "independent site" paragraph. 
 
 Based on B, descriptions shortened to one or two sentences and set in small grey text so a phone shows more titles. Each description is the first sentence (Thanksgiving: first two sentences) of the article's existing meta description; nothing new was written. Lengths: 108, 127, 71, 112, 99 and 88 characters. Titles are plain paragraphs (semi-bold, theme "medium" size) instead of list items, because a list item cannot take a different size for its second line without custom code; the cost is that the six picks are no longer a semantic list. Category lists below stay compact (as in B). Editor: 0 invalid blocks. 375 px: no horizontal overflow, page 3,444 px (B: 3,867 px; live 4,831 px; the Start here block itself is about 890 px). Screens: see the preview HTML. Pages 243, 244 and 253 are kept for comparison.
 
+## 1b. Variant B3 (private draft page 256): contrast and the Thanksgiving pick
+
+Reviewer's two points on B2, handled in B3 (B2 kept as page 254):
+
+- Description contrast: B2 used #5b6669 on white (contrast ratio 5.92:1, calculated), but the theme sets this small text in light weight (300), so it looked faint. B3 uses #4a5558 (7.69:1, calculated) and weight 400; measured in the browser: 14 px, rgb(74, 85, 88), weight 400. The "Start here" intro and the category labels are unchanged. Ratios are calculated from the colour values, not measured with a tool on screen.
+- Thanksgiving 2026 (Nov 26) is already past. Within what is confirmed, the only demand figures are Search Console impressions from 2026-10-07 to 10-11 (query "thanksgiving 2026" 249 impressions, "first day of winter 2026" 7, all with 0 clicks) and Google Trends relative indexes (seasonal ramp for Christmas shipping, mid-November to mid-December in 2025); no search volume was measured for any of these, so none is claimed. B3 swaps the Thanksgiving pick for `first-day-of-winter-2026` (public, 200; H1 "When Is the First Day of Winter in 2026? Two Answers"; description = first sentence of its meta description), because the winter solstice on December 21 is the next date in that category. Its text says "facts as of October 7, 2026", which still holds for the dates. Alternative the owner may prefer: `usps-holiday-shipping-deadlines-2026` (Christmas send-by dates, Trends-only seasonal evidence) in the postal slot in place of Informed Delivery; that article is dated content and its three USPS sources must be re-read right before it is promoted. Not built.
+- Editor: 0 invalid blocks; 375 px: no horizontal overflow, page 3,484 px.
+
 ## 2. Article pages (private drafts: post 247 = Label Broker, post 248 = knife)
 
 Each pilot is a copy of the live post (WP 202 and WP 207) with four additions; the draft titles start with "[PILOT, do not publish]" and the drafts have no category.
@@ -59,6 +67,6 @@ Rule for applying: the "last read" date shown on a live page must equal the day 
 
 ## Open decisions
 
-1. Home: B2 is the reviewer's chosen direction (section 1a); apply only after the owner's go.
+1. Home: B3 (section 1b) is the current candidate; apply only after the owner's own go-ahead. A reviewer's question to the owner is not that go-ahead.
 2. Articles: apply the Short answer, TOC and read-date to all existing posts or only to new ones.
 3. Whether the read date should appear on every post (it must then be updated every time sources are re-read).
