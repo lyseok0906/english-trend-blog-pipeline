@@ -1968,3 +1968,13 @@ At 9:20 AM KST the published post (WP 234, scheduled 9 AM KST, not published man
 - ads.txt serving path: `/ads.txt` is answered as a static file by LiteSpeed (`content-type: text/plain` without charset, ETag and Last-Modified present), body is the single AdSense line. It is not served by the Ads.txt Manager plugin (PHP output would normally carry a charset), so the plugin is not needed. Deactivating it needs the WordPress admin login (session expired); left as is until the user logs in.
 - Privacy policy vs real settings: still to be compared at the next admin login (text now says nothing about the consent message; it does not claim there is none).
 - The three statuses stay separate: review (not approved, requested), consent message (published in AdSense, display not confirmed), ads.txt (file public and correct, AdSense list still "찾을 수 없음" at last read). Revenue: not confirmed.
+
+## 2026-12-04 (KST) — read-only design audit (site unchanged)
+
+- Scope: home, regular posts and the two pilot posts compared at mobile 320/375 px and about 800 px (PC pane); 1280 px measured numerically only. No site, theme, global style, scheduled post or AdSense setting was changed; viewport emulation reset to desktop.
+- Findings: one real overflow (usps-holiday-shipping-deadlines-2026 at 320 px, unbreakable URL token); tables use 11–13 px text with weak borders and no scroll hint; 8 of 46 tables scroll at 320 px and 4 at 375 px today; text-heavy tables (knife, scissors, baby-formula, smart-locker) stay hard to read even when they scroll; post navigation is chronological.
+- Simulated common CSS (browser only): `overflow-wrap` removes the one overflow (0 pages after); table text 13 px leaves 14 tables scrolling at 320 px and 8 at 375 px (14 px: 23 and 10). Common CSS cannot fix long-sentence tables; those need per-post card-style rebuilds.
+- Recommended management: WPCode Lite CSS snippet scoped to `.wp-block-post-content` (render-time only, no post content change, rollback = switch the snippet off and purge LiteSpeed). Global Styles additional CSS is the alternative (revision history). Not applied: WordPress login expired and approval pending.
+- Must-have (proposed): common overflow-wrap + table CSS; knife table rebuild. Optional: remaining 13 scrolling tables, topical related-posts list in the template, body weight/line-height review, class-based pilot elements. Not done: ad slots, bulk Short answer/TOC, any change to scheduled posts 231/238/241 or live QA.
+- No evidence that design changes affect AdSense review either way. Review status unchanged ("리뷰가 요청됨"); approval, ad serving and revenue not confirmed.
+- Files: `docs/design-audit-2026-12-04.md`, `docs/design-audit-2026-12-04-preview.html` (private, noindex, not published).
