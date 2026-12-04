@@ -23,6 +23,10 @@ All variants add a "Start here" section after the "independent site" paragraph. 
 - Recommendation: C with smaller description text if the owner wants the least risk (nothing existing is removed and the cards already give every post a description); B if the owner prefers the compact lists. A is the fallback. The shorter lists in A/B are cleaner on a phone but remove the excerpt and date that the live cards give to each post.
 - If applied later: the card lists will have changed by then (WP 234 is already public and 231, 238 and 241 follow); rebuild the draft from the live page that day, then run the editor and 375/320 px checks again.
 
+## 1a. Variant B2 (private draft page 254), after the reviewer's note on 2026-12-04
+
+Based on B, descriptions shortened to one or two sentences and set in small grey text so a phone shows more titles. Each description is the first sentence (Thanksgiving: first two sentences) of the article's existing meta description; nothing new was written. Lengths: 108, 127, 71, 112, 99 and 88 characters. Titles are plain paragraphs (semi-bold, theme "medium" size) instead of list items, because a list item cannot take a different size for its second line without custom code; the cost is that the six picks are no longer a semantic list. Category lists below stay compact (as in B). Editor: 0 invalid blocks. 375 px: no horizontal overflow, page 3,444 px (B: 3,867 px; live 4,831 px; the Start here block itself is about 890 px). Screens: see the preview HTML. Pages 243, 244 and 253 are kept for comparison.
+
 ## 2. Article pages (private drafts: post 247 = Label Broker, post 248 = knife)
 
 Each pilot is a copy of the live post (WP 202 and WP 207) with four additions; the draft titles start with "[PILOT, do not publish]" and the drafts have no category.
@@ -36,6 +40,16 @@ Checks done: editor validity 0 invalid blocks (247: 56 blocks, 248: 48); 375 px 
 
 Known limits: the pilots were viewed in the preview with the theme's default styling; the Short answer colours (#2F5D62 border and label on #F1F6F6) were chosen to match the home page; the contrast of the label on that background was not measured. Details blocks do not print expanded. The TOC adds a block that screen readers announce as a disclosure; that is standard behaviour, not tested with a screen reader.
 
+### Source-date check against the records (for the "last read" line)
+
+| Claim shown on the page | Record behind it | Status |
+|---|---|---|
+| Knife pilot: "Official sources last read: December 4, 2026" | Six TSA pages read in the built-in browser on 2026-12-04; each "Last Updated" equals the 2026-11-30 note (Sep 14, 2023; Jun 12, 2017; Aug 22, 2017; May 3, 2023; May 4, 2017; May 23, 2017); Knives exception wording unchanged | matches the report; logged in this file and `docs/decision-log.md` |
+| Label Broker pilot: same line | USPS FAQ 000006815 and the USPS.com page read on 2026-12-04; the statements the article relies on were present; the FAQ's article date was not visible in the text read that day (May 28, 2026 rests on the 12/3 read) | matches, with that limit |
+| "read on November 30, 2026" (unchanged intro and Sources sentence) | original QA records of 2026-11-30 | unchanged |
+
+Rule for applying: the "last read" date shown on a live page must equal the day the named pages were actually re-read in a browser. Right before any public update, re-read the pages again and set the date to that day; if they cannot be re-read, do not show a new date (keep the existing November 30 sentence). The date is a typed sentence, not an automatic "latest".
+
 ## How it would be applied (not done)
 
 - Home: replace the content of page 56 with the checked draft's content through the REST API (status stays published), then check the public page logged out at 375 and 320 px.
@@ -45,6 +59,6 @@ Known limits: the pilots were viewed in the preview with the theme's default sty
 
 ## Open decisions
 
-1. Home: variant A, B or C (C or B with smaller description text; see section 1).
+1. Home: B2 is the reviewer's chosen direction (section 1a); apply only after the owner's go.
 2. Articles: apply the Short answer, TOC and read-date to all existing posts or only to new ones.
 3. Whether the read date should appear on every post (it must then be updated every time sources are re-read).
