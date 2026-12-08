@@ -37,3 +37,11 @@ Title 53 characters; meta description 145 characters; focus keyword `tsa prechec
 ## Gate 2 fix round: source re-read (2026-12-08)
 
 Re-read https://www.tsa.gov/precheck/renew and the TSA FAQ pages directly. Matches: IDEMIA $58.75 online / $66.75 in person; Telos $69.95 online / $58.75 in person; CLEAR $72.95 online / $84.95 in person; CLEAR+ one-time code for $146 (price of CLEAR+ minus cost of TSA PreCheck, terms apply); renew online up to six months before expiration; TSA recommends at least 60 days before; notifications at six months, three months, one month and two weeks; same KTN kept; any provider can be used; an expired KTN does not get PreCheck on the boarding pass; the fee covers 5 years. Result: pass. Prices change; re-read right before scheduling. Link to the Touchless ID post (`/tsa-precheck-touchless-id-how-to-use/`, slot 12/10 09:00, before this post at 15:00) must be public at scheduling or be removed.
+
+## 2026-12-08: scheduled (WP 311)
+
+- ChatGPT Gate 2 PASS on 341ac3f from user-copied TSA text (renewal page, price table, FAQs); PASS covers this post only (ConfirmID not covered).
+- Re-read right before scheduling (tsa.gov, last-modified headers 2026-12-08 03:13 to 05:03 GMT): prices IDEMIA $58.75/$66.75, Telos $69.95/$58.75, CLEAR $72.95/$84.95, CLEAR+ one-time code $146; all eight FAQ answers match the draft (six months, 60 days, KTN kept, switch providers, 45-day name change, notices at 6 months / 3 months / 1 month / 2 weeks, expired KTN gets no PreCheck).
+- Built from 341ac3f: post 311, media 310, category 5, comments and pings closed, Rank Math keyword `tsa precheck renewal` and description set (145 chars; preview head equals front matter). PNG hash repo = WP = 4884de6b59f79019; alt 426 chars equals front matter. Editor 27 blocks, 0 invalid; previews 320 px (table 260/260) and 375 px (315/315), no page overflow; one H1; no comment form; /tsa-precheck-what-it-changes/ returns 200.
+- Touchless ID link NOT included at build (WP 308 not public yet). Reminder 2026-12-10 00:35 UTC (trig_01BFdEsSLqyMaFNgHiyuyGpm) adds it only if WP 308 is public.
+- Scheduled 2026-12-10 15:00 KST (date_gmt 2026-12-10T06:00:00, site time 2026-12-10 01:00), status `future` re-read. Future list: 299, 302, 305, 308, 311. Live QA reminder 06:20 UTC (trig_0145KvpZ6ExAiE2oa3g313Ev).

@@ -4,7 +4,10 @@ slug: tsa-precheck-renewal-how-it-works
 meta_description: "TSA says you can renew PreCheck online up to six months early and keep your KTN. Its renewal page lists $58.75 to $84.95, by provider and method."
 category: Airport security rules
 focus_keyword: tsa precheck renewal
-status: draft
+status: ready
+wp_post_id: 311
+wp_media_id: 310
+wp_scheduled_for: 2026-12-10T15:00:00+09:00 (date_gmt 2026-12-10T06:00:00, site time 2026-12-10 01:00)
 date: 2026-12-08
 internal_link_candidates: tsa-precheck-what-it-changes (published) and tsa-precheck-touchless-id-how-to-use (scheduled for 2026-12-10 09:00 KST, before this post); each linked once in the body; decide at Gate 2
 image: assets/optimized/tsa-precheck-renewal-how-it-works.png

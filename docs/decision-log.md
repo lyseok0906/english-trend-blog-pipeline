@@ -2126,3 +2126,8 @@ At 9:20 AM KST the published post (WP 234, scheduled 9 AM KST, not published man
 
 - ChatGPT Gate 2 PASS on be04e1f for the Touchless ID post only. Scheduled for 2026-12-10 09:00 KST (date_gmt 00:00, site time 2026-12-09 19:00), `future` re-read. Live QA at 00:20 UTC on 12/10. Details in `editorial/qa/tsa-precheck-touchless-id-how-to-use.md`.
 - Renewal and ConfirmID are not scheduled: they need user-copied TSA text and their own Gate 2. The renewal-to-Touchless link is added only after WP 308 is public.
+
+## 2026-12-08: PreCheck renewal post scheduled (WP 311)
+
+- ChatGPT Gate 2 PASS on 341ac3f for the renewal post only. Scheduled for 2026-12-10 15:00 KST (date_gmt 06:00), `future` re-read. Built without the Touchless ID link because WP 308 is not public yet; the link is added at 2026-12-10 00:35 UTC only if WP 308 is public. Live QA at 06:20 UTC. Details in `editorial/qa/tsa-precheck-renewal-how-it-works.md`.
+- ConfirmID (12/11 09:00 KST) still needs its own Gate 2; slots 12/11 15:00 and 21:00 stay empty.
