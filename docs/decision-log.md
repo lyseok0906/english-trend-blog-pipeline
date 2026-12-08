@@ -2103,3 +2103,10 @@ At 9:20 AM KST the published post (WP 234, scheduled 9 AM KST, not published man
 - **TSA posts (Touchless ID, renewal, ConfirmID):** sources re-read directly on tsa.gov; no text change needed; they stay "TSA claims not independently verifiable by Gate 2" because ChatGPT cannot open TSA pages. ConfirmID kept as a separate post per ChatGPT.
 - **Links:** Santa to Christmas and renewal to Touchless ID are kept only if the target is public at scheduling.
 - **Slots:** 12/11 15:00 and 21:00 stay empty. No WordPress state was changed in this round.
+
+## 2026-12-08: Christmas hours post scheduled; Santa fix; TSA posts on hold
+
+- ChatGPT Gate 2 on a0d0b4d: Christmas = PASS; Santa = one FIX (card program wording); the four TSA posts = HOLD because ChatGPT cannot open tsa.gov (independent check impossible; Claude's direct re-read is recorded but not counted as Gate 2).
+- Santa: "getting these to Anchorage by December 1" changed to "putting the greetings in the mail by December 1" after re-reading Postal Bulletin 22714 ("USPS recommends putting your greetings in the mail by December 1, 2026"). Local commit 04c2e89, waiting for the user's push and a re-review.
+- Christmas post: WP 299 (media 298) scheduled for 2026-12-08 21:00 KST (date_gmt 12:00, site time 07:00), status `future` re-read. Details in `editorial/qa/usps-christmas-eve-christmas-day-2026.md`. Live QA reminder at 21:20 KST. A Dec 13 reminder (trig_01Pwq54ax5a6H2fE7eGNPk4C) re-reads Operation Santa after the Dec 12 8 p.m. ET adoption deadline.
+- Not scheduled: Santa, gifts, Touchless ID, renewal, ConfirmID. Slots 12/9 09:00 onward are empty in WordPress until Gate 2 and the user's decision on the TSA posts.

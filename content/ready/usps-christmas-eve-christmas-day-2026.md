@@ -4,10 +4,13 @@ slug: usps-christmas-eve-christmas-day-2026
 meta_description: "USPS lists Dec. 25, 2026 as Christmas Day; in 2025 it said Post Offices would close. A Nov. 27 Los Angeles notice covers Dec. 24 hours."
 category: Postal service and stamps
 focus_keyword: is the post office open on christmas
-status: draft
+status: ready
 date: 2026-12-08
-internal_link_candidates: usps-holiday-shipping-deadlines-2026 and federal-holidays-2027-list (both published; each linked once in the body; decide at Gate 2)
+internal_link_candidates: usps-holiday-shipping-deadlines-2026 and federal-holidays-2027-list (both published and returned 200 logged out on 2026-12-08)
 image: assets/optimized/usps-christmas-eve-christmas-day-2026.png
+wp_post_id: 299
+wp_media_id: 298
+wp_scheduled_for: 2026-12-08T21:00:00+09:00 (date_gmt 2026-12-08T12:00:00, site time 07:00)
 image_alt: "Christmas 2026 at the Post Office: what USPS has and has not said. Friday, December 25: USPS lists it as Christmas Day; in 2025, USPS said all Post Office locations would be closed on Christmas Day. Thursday, December 24: not on USPS's holiday list; for ZIP Codes 90090 to 90098 in Los Angeles, a November 27 notice says retail locations may close at noon and delivery stays normal. Not confirmed nationally: as of December 8, we found no national 2026 Christmas notice from USPS; check your local Post Office for hours. Sources: USPS Holidays and events page; USPS releases of Dec. 10 and Dec. 24, 2025 and Nov. 27, 2026 (Los Angeles)."
 ---
 

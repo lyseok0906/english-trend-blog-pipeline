@@ -61,3 +61,11 @@ ChatGPT found that "USPS had not published its 2026 Christmas notice" was too br
 Meta description 135 characters. PNG SHA-256 prefix after caBX removal: 80372ee5c20478fa.
 
 New source S5: https://about.usps.com/newsroom/local-releases/ca/2026/1127-greater-los-angeles-post-offices-prepped-to-deliver-for-2026-holiday-season.htm
+
+## Scheduling record (2026-12-08, after ChatGPT Gate 2 PASS on a0d0b4d)
+
+- WP post 299, media 298. Built from the repository file as pushed (a0d0b4d; the file is unchanged since). Uploaded PNG SHA-256 prefix 80372ee5c20478fa equals the repository PNG; alt equals the front matter alt (636 characters). Category 6 (Postal service and stamps); comments and pings closed; Rank Math description (135 characters) and focus keyword set and read back in the editor.
+- Editor: 20 blocks (5 headings, 11 paragraphs, 1 list, 2 tables, 1 image), 0 invalid. Preview at 375 px (page 375, tables 315, image 315, no overflow) and 320 px (page 320, tables 260, no overflow); no comment form.
+- Sources re-read right before scheduling: USPS Holidays & events page unchanged (Dec 25 Christmas Day; the open-note is for 2027 only). National releases list: latest is 12/01/26; no Christmas hours notice. Read the national release of Oct 22, 2026 ("Postal Service prepped to deliver for 2026 holiday season"): mentions extended retail and pickup hours at popular Post Offices and points to Post Office location hours, no Christmas closing. The published article does not cite the Oct 22 release; its claim ("no national 2026 Christmas notice found in the pages read") still holds.
+- Internal links `/federal-holidays-2027-list/` and `/usps-holiday-shipping-deadlines-2026/` returned 200 logged out with matching H1.
+- Scheduled: status `future`, date 2026-12-08T07:00:00 (site time), date_gmt 2026-12-08T12:00:00 = 2026-12-08 21:00 KST; re-read after saving. Live QA reminder trig_01EK3cyTbPksSxgUPKCvQHbu at 12:20 UTC. Christmas re-check task trig_012xoBcm3kxkTfuSwEKUV5pw (12/23 KST) stays.
