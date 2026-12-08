@@ -2162,3 +2162,6 @@ At 9:20 AM KST the published post (WP 234, scheduled 9 AM KST, not published man
 ## 2026-12-08: live QA, WP 299 (Christmas Eve and Christmas Day)
 - Published at 12:00 UTC; all checks pass (see `editorial/qa/usps-christmas-eve-christmas-day-2026.md`). Content equals the repository; USPS holiday and national release pages show no new Christmas notice; no edit proposed.
 - Observation: `modified_gmt` moved to 06:49:17 UTC without a new revision or a content difference; cause not identified.
+
+## 2026-12-08: Christmas link added to the Santa post (WP 302)
+- WP 299 was public at 12:00 UTC, so the held-back sentence linking to it was added to WP 302 (content only; status future, scheduled 12/9 09:00 KST unchanged). See `editorial/qa/usps-letters-to-santa-operation-santa.md`.
