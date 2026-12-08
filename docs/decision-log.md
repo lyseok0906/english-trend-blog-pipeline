@@ -2131,3 +2131,8 @@ At 9:20 AM KST the published post (WP 234, scheduled 9 AM KST, not published man
 
 - ChatGPT Gate 2 PASS on 341ac3f for the renewal post only. Scheduled for 2026-12-10 15:00 KST (date_gmt 06:00), `future` re-read. Built without the Touchless ID link because WP 308 is not public yet; the link is added at 2026-12-10 00:35 UTC only if WP 308 is public. Live QA at 06:20 UTC. Details in `editorial/qa/tsa-precheck-renewal-how-it-works.md`.
 - ConfirmID (12/11 09:00 KST) still needs its own Gate 2; slots 12/11 15:00 and 21:00 stay empty.
+
+## 2026-12-08: ConfirmID post scheduled (WP 314) on a partial Gate 2
+
+- ChatGPT checked the ConfirmID page, Pay.gov, the Federal Register and the 2025-12-17 press release; it did not read the TSA FAQ answers. Per the user's relayed instruction, Claude read the FAQ directly and found no differences; recorded as a partial Gate 2, not a full independent pass (see `editorial/qa/tsa-confirmid-45-fee-how-it-works.md`).
+- Scheduled for 2026-12-11 09:00 KST (date_gmt 00:00), `future` re-read. Live QA at 00:20 UTC on 12/11. Slots 12/11 15:00 and 21:00 stay empty (no candidate with enough evidence; backlog notes).

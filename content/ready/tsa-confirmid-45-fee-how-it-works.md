@@ -4,7 +4,10 @@ slug: tsa-confirmid-45-fee-how-it-works
 meta_description: "TSA ConfirmID costs $45, is paid on Pay.gov before the checkpoint, is non-refundable and does not guarantee TSA can verify your identity."
 category: Airport security rules
 focus_keyword: tsa confirmid
-status: draft
+status: ready
+wp_post_id: 314
+wp_media_id: 313
+wp_scheduled_for: 2026-12-11T09:00:00+09:00 (date_gmt 2026-12-11T00:00:00, site time 2026-12-10 19:00)
 date: 2026-12-08
 internal_link_candidates: real-id-to-fly-what-tsa-accepts (published; linked once in the body; it covers what TSA accepts and says ConfirmID exists but not its fee; decide at Gate 2 whether this post overlaps too much)
 image: assets/optimized/tsa-confirmid-45-fee-how-it-works.png
