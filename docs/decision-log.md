@@ -2153,3 +2153,8 @@ At 9:20 AM KST the published post (WP 234, scheduled 9 AM KST, not published man
 ## 2026-12-08: Gate 2 round 2 on the 12/11 drafts (1d524ce)
 - Perfume and cologne: FAA per-person fix passed; one wording fix (aerosol release device) applied with new image and alt. ChatGPT still did not read the TSA item pages.
 - APO/FPO: FIX applied (rank and ZIP wording, 2976-R vs 2976/2976-A explained from IMM 123 and the 2019 Postal Bulletin, 09021 list shortened with exceptions, tool screen not claimed as independently verified). Waiting for the push and re-review. WordPress not touched.
+
+## 2026-12-08: perfume (WP 317) and APO/FPO (WP 319) scheduled
+- ChatGPT Gate 2 on 0c52ee9: perfume PASS (Claude re-read TSA pages, liquids rule, FAQ and FAA PackSafe before scheduling); APO/FPO FIX (meta description, meats) applied, then scheduled as instructed.
+- Perfume: 2026-12-11 15:00 KST (06:00 UTC). APO/FPO: 2026-12-11 21:00 KST (12:00 UTC). Toothpaste stays on HOLD. Future list: 299, 302, 305, 308, 311, 314, 317, 319.
+- Live QA reminders: trig_01KiaZjZANpTHzfUZM51P6Ly (06:20 UTC) and trig_017wRSiz1enjvd1QNTB52y4h (12:20 UTC) on 2026-12-11.

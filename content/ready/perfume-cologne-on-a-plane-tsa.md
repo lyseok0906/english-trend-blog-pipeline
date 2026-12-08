@@ -4,7 +4,10 @@ slug: perfume-cologne-on-a-plane-tsa
 meta_description: "TSA lists perfume and cologne as allowed in carry-on bags at 3.4 oz (100 ml) or less and in checked bags, with FAA limits on total and per-bottle size."
 category: Airport security rules
 focus_keyword: perfume on a plane
-status: draft
+status: ready
+wp_post_id: 317
+wp_media_id: 316
+wp_scheduled_for: 2026-12-11T15:00:00+09:00 (date_gmt 2026-12-11T06:00:00, site time 2026-12-11 01:00)
 date: 2026-12-08
 internal_link_candidates: tsa-3-1-1-liquids-rule and deodorant-on-a-plane-tsa (both published; each linked once in the body; decide at Gate 2)
 image: assets/optimized/perfume-cologne-on-a-plane-tsa.png

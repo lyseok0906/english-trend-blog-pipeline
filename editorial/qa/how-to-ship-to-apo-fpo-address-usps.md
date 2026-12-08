@@ -22,7 +22,7 @@ Stage: **drafted; Gate 1 by Claude (2026-12-08); waiting for the user's push and
 Cards: Address matches C1 (name and unit, ZIP the recipient gives, 9-digit if assigned); Customs form C4/C4a; Price and boxes C5; Restrictions C6/C7. No logos; 800 px canvas, rendered 1200x2442 and read on screen; alt equals the SVG title and the body image text (742 characters); no `caBX` chunk; sha256 prefix 50dbd9218043c5bb. (First version 1200x2304, 89d29543e25d607c, superseded.)
 
 ## Front matter
-Title "How to Ship to an APO/FPO Address: What USPS Says" (51 characters); focus keyword `apo fpo address` (appears as "APO/FPO Address"; check Rank Math at build); meta description 148 characters; category Postal service and stamps; about 1,800 words including front matter and sources.
+Title "How to Ship to an APO/FPO Address: What USPS Says" (51 characters); focus keyword `apo fpo address` (appears as "APO/FPO Address"; check Rank Math at build); meta description 155 characters (rewritten in Gate 2 round 2); category Postal service and stamps; about 1,800 words including front matter and sources.
 
 ## Open points for Gate 2
 - **P1:** Page and FAQ differ on ZIP wording (9-digit vs ZIP+4 or five-digit); the article says so and says to use the ZIP the recipient gives.
@@ -37,3 +37,14 @@ ChatGPT read the USPS Military & Diplomatic Mail and Customs Forms pages directl
 3. 09021 list shortened and exceptions added (medicines, firearms); Postal Bulletin 22716 (S5) added as a printed source with the same codes; the article says the list varies by ZIP.
 4. The tool result is described as what Claude read, plus the Bulletin match; no claim of independent verification.
 Also removed the sentence about an APO/FPO/MPO ZIP in the return address (it concerns mail sent from APO addresses). Waiting for the push and re-review.
+
+## 2026-12-08: Gate 2 round 2 (ChatGPT, on 0c52ee9): FIX (2 items), then schedule 12/11 21:00 KST
+ChatGPT confirmed the 2976-R / 2976 explanation, the added IMM and 2019 Postal Bulletin sources, and the "current DMM not read" limit. It again could not reproduce the tool's 09021 result screen. Fixes applied:
+1. Meta description no longer says "9-digit ZIP": "USPS says an APO/FPO package needs a named recipient and unit, the ZIP Code they give you, no city or country, a customs form and a ZIP restrictions check." (155 characters). Body, image and alt were already consistent.
+2. "meats" removed from the 09021 prohibited list. Postal Bulletin 22716 code H wording is specific ("Meats, including preserved meats, bones, skin, hair, feathers, horns or hoofs of hoofed animals, and wool samples whether hermetically sealed or not"); the article now says a separate code covers meats and some animal products and tells readers to read the code text rather than assume all meat or all animal products are covered.
+Used source paths: S1 to S7 (Claude read directly 2026-12-08); the tool screen for 09021 is Claude's reading only, with matching Bulletin codes (S5).
+
+## 2026-12-08: Scheduling (WP 319) after the round 2 fixes
+ChatGPT's round 2 FIX (meta description, meats) was applied and the user relayed the instruction to schedule the 12/11 21:00 KST slot after the fixes. ChatGPT's own limits stay: it did not reproduce the tool's 09021 / Dec 9 result screen (Claude's reading, matched to Postal Bulletin 22716 codes); current DMM not read by either.
+Build and checks: post 319, media 318, category 6 (Postal service and stamps), comments and pings closed; text built from the pushed 0c52ee9 file with the two Gate 2 round 2 edits applied in the browser; final md sha256 prefix 0cea081897a2c04e = the local repo file; PNG hash repo = WP = 50dbd9218043c5bb, alt 742 chars equals front matter; Rank Math keyword `apo fpo address` and description (155 chars, no "9-digit") read back in the editor; editor 22 blocks, 0 invalid; internal links (holiday deadlines, free supplies, package pickup) 200; 320 and 375 px preview no horizontal overflow.
+Scheduled 2026-12-11 21:00 KST (date_gmt 2026-12-11T12:00:00, site time 2026-12-11 07:00), status `future` re-read. Live QA reminder 2026-12-11 12:20 UTC (trig_017wRSiz1enjvd1QNTB52y4h). The local repo file includes the round 2 edits; it is committed here and needs a push.

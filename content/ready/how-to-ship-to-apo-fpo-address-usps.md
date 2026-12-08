@@ -1,10 +1,13 @@
 ---
 title: "How to Ship to an APO/FPO Address: What USPS Says"
 slug: how-to-ship-to-apo-fpo-address-usps
-meta_description: "USPS says an APO or FPO package needs a named recipient, unit and 9-digit ZIP, no city or country, a customs form, and a ZIP check for banned items."
+meta_description: "USPS says an APO/FPO package needs a named recipient and unit, the ZIP Code they give you, no city or country, a customs form and a ZIP restrictions check."
 category: Postal service and stamps
 focus_keyword: apo fpo address
-status: draft
+status: ready
+wp_post_id: 319
+wp_media_id: 318
+wp_scheduled_for: 2026-12-11T21:00:00+09:00 (date_gmt 2026-12-11T12:00:00, site time 2026-12-11 07:00)
 date: 2026-12-08
 internal_link_candidates: usps-holiday-shipping-deadlines-2026, usps-free-shipping-supplies-how-it-works, usps-package-pickup-how-it-works (all published; each linked once in the body; decide at Gate 2)
 image: assets/optimized/how-to-ship-to-apo-fpo-address-usps.png
@@ -47,7 +50,7 @@ USPS says shipments to military addresses cost domestic prices. It says you can 
 
 USPS says Click-N-Ship will alert you to some prohibitions and restrictions based on the 5-digit military ZIP Code, but you are responsible for making sure the package complies with U.S. law and the destination country's law. The APO/FPO/DPO Restrictions tool asks for a ZIP Code and the date you plan to mail the item, and says the complete list is in the Postal Bulletin pull-out section.
 
-Results depend on the ZIP Code, so this article does not give a list for every address. As one example, the tool returned a list for 09021, the ZIP Code in USPS's APO example, with a mailing date of December 9, 2026. Postal Bulletin 22716 gives 09021 the same restriction codes, and its text matches. For that ZIP Code, USPS lists as prohibited cigarettes and other tobacco products, e-cigarettes and nicotine liquids, coffee, alcoholic beverages, meats, fruits and vegetables, live animals and live plants, replica weapons and inert explosive devices, and synthetic cannabinoids. Two entries have exceptions: medicines mailed to individuals are prohibited, but not when sent as Official Mail between specifically designated agencies, and firearms are prohibited except those mailed to or by official U.S. government agencies, with a separate note for firearms mailed from a military post office ZIP Code under ATF and USPS rules. The same list says a customs declaration is required for items weighing 16 ounces or more and for any item with potentially dutiable contents.
+Results depend on the ZIP Code, so this article does not give a list for every address. As one example, the tool returned a list for 09021, the ZIP Code in USPS's APO example, with a mailing date of December 9, 2026. Postal Bulletin 22716 gives 09021 the same restriction codes, and its text matches. For that ZIP Code, USPS lists as prohibited cigarettes and other tobacco products, e-cigarettes and nicotine liquids, coffee, alcoholic beverages, fruits and vegetables, live animals and live plants, replica weapons and inert explosive devices, and synthetic cannabinoids. A separate code covers meats and some animal products, and its wording is specific, so read the code text in the bulletin rather than assuming all meat or all animal products are covered. Two entries have exceptions: medicines mailed to individuals are prohibited, but not when sent as Official Mail between specifically designated agencies, and firearms are prohibited except those mailed to or by official U.S. government agencies, with a separate note for firearms mailed from a military post office ZIP Code under ATF and USPS rules. The same list says a customs declaration is required for items weighing 16 ounces or more and for any item with potentially dutiable contents.
 
 Other codes in the bulletin go further, for example prohibiting electronic items, items containing lithium batteries or liquids of any type, or setting size and weight limits, so another ZIP Code can have a very different list. Check the ZIP Code on your address.
 
