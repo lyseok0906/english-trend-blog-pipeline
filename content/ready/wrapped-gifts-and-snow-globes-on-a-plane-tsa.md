@@ -4,10 +4,13 @@ slug: wrapped-gifts-and-snow-globes-on-a-plane-tsa
 meta_description: "TSA encourages gift bags or lidded boxes so officers can inspect presents without opening wrapped ones. Snow globes and Christmas crackers have limits."
 category: Airport security rules
 focus_keyword: wrapped gifts on a plane
-status: draft
+status: ready
 date: 2026-12-08
 internal_link_candidates: tsa-3-1-1-liquids-rule and tsa-holiday-food-carry-on (both published; each linked once in the body; decide at Gate 2)
 image: assets/optimized/wrapped-gifts-and-snow-globes-on-a-plane-tsa.png
+wp_post_id: 305
+wp_media_id: 304
+wp_scheduled_for: 2026-12-09T15:00:00+09:00 (date_gmt 2026-12-09T06:00:00, site time 01:00)
 image_alt: "Gifts in your bag at TSA: what TSA's holiday pages say. Gift bags or lidded boxes: TSA encourages them so officers can inspect a gift without opening a fully wrapped present. Snow globes: TSA's December 2025 advice says checked bag; its item page allows a small one in a carry-on only if the whole globe, base included, fits your quart bag, and it lists 3.4 ounces (100 ml) or less while its text says less than 3.4 ounces. English Christmas crackers: TSA's item page says no, in both carry-on and checked bags. Sources: TSA press release of Dec. 17, 2025; TSA What Can I Bring? item pages."
 ---
 

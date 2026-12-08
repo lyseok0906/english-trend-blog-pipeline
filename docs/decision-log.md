@@ -2115,3 +2115,9 @@ At 9:20 AM KST the published post (WP 234, scheduled 9 AM KST, not published man
 
 - ChatGPT Gate 2 PASS on 7b232d0 for the Santa post. Built from that commit; scheduled for 2026-12-09 09:00 KST (date_gmt 2026-12-09T00:00:00, site time 2026-12-08 19:00), status `future` re-read. The Christmas-post link is left out until WP 299 is confirmed public (reminder at 12:35 UTC adds it from the repository text). Live QA at 00:20 UTC on 12/9. Details in `editorial/qa/usps-letters-to-santa-operation-santa.md`.
 - Still on HOLD: the four TSA posts (ChatGPT cannot open tsa.gov); waiting for the user's decision on whether to proceed on Claude's direct re-read, recorded as "no independent Gate 2".
+
+## 2026-12-08: gifts post scheduled (WP 305)
+
+- Gate 2: the user copied four TSA pages into ChatGPT (independent of Claude's excerpts); ChatGPT asked for four edits (3.4 oz header versus text wording, drop "856 links" and narrow the "only statement" claim, drop the Holiday lights row, check the image); applied in be95e5e; ChatGPT PASS on be95e5e for this post only.
+- WP 305 (media 304) scheduled 2026-12-09 15:00 KST (date_gmt 06:00, site time 01:00), `future` re-read; TSA sources re-read right before scheduling, no change. Live QA 06:20 UTC on 12/9. Details in the QA file.
+- Remaining TSA posts (Touchless ID 12/10 09:00, renewal 12/10 15:00, ConfirmID 12/11 09:00) are not scheduled: independent check still pending (see `docs/tsa-independent-check-2026-12-08.md`).

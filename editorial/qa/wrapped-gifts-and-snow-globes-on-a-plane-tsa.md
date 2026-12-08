@@ -53,3 +53,12 @@ Basis: the user pasted the text of the TSA press release and the Snow Globes, En
 4. New PNG (SHA-256 prefix f5f34853806c9123 after caBX removal) rendered and read on screen; front matter alt, body alt and SVG title are identical.
 
 Not checked by ChatGPT: the other three TSA drafts. Re-read the TSA pages, internal links and WordPress state again right before scheduling.
+
+## Scheduling record (2026-12-08, after ChatGPT Gate 2 PASS on be95e5e)
+
+- Gate 2 basis: the user copied the text of four TSA pages into ChatGPT; ChatGPT did not open tsa.gov. Limits stated by ChatGPT: the complete-list claim and the search for a 2026 release are not independently confirmed. The PASS covers this post only.
+- WP post 305, media 304, category 5 (Airport security rules). Built from the repository file as pushed (be95e5e) via raw GitHub; PNG SHA-256 prefix f5f34853806c9123 equals the repository PNG and the uploaded file (1200 x 2001, not scaled); alt equals the front matter alt (590 characters). Comments and pings closed; Rank Math description (151 characters) and focus keyword set and read back in the editor.
+- Sources re-read right before scheduling (live, cache-buster): the Dec 17, 2025 release (gift bags and lidded boxes sentence; snow globes in checked bags; liquids 3.4 ounces or less; sauces, jam, preserves and wine; MyTSA and AskTSA 275872), Snow Globes (header "Less than or equal to 3.4oz/100 ml allowed"; text "less than 3.4 ounces", whole globe including the base in one quart bag; last updated April 5, 2017), English Christmas Crackers (No / No; June 19, 2017), Christmas Lights (Yes / Yes; August 29, 2017). No change.
+- Internal links `/tsa-3-1-1-liquids-rule/` and `/tsa-holiday-food-carry-on/` returned 200 logged out with matching H1.
+- Editor: 16 blocks (5 headings, 8 paragraphs, 1 list, 1 table, 1 image), 0 invalid. Preview 375 px: no overflow (table 315). 320 px: page 320, no page overflow, table box 260 with 285 of content (scrolls 25 px inside its own box; caused by the longer snow globe cell; not changed after Gate 2). No featured image, one body image.
+- Scheduled: status `future`, date 2026-12-09T01:00:00 (site time), date_gmt 2026-12-09T06:00:00 = 2026-12-09 15:00 KST, re-read after saving. `future` posts now: 299 (12/8 21:00 KST), 302 (12/9 09:00), 305 (12/9 15:00). Live QA reminder at 06:20 UTC on 12/9.
