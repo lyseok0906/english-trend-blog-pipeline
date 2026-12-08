@@ -4,7 +4,8 @@ slug: toothpaste-on-a-plane-tsa
 meta_description: "TSA lists toothpaste as allowed in carry-on bags at 3.4 oz (100 ml) or less, inside one quart-size bag, and as allowed in checked bags."
 category: Airport security rules
 focus_keyword: toothpaste on a plane
-status: draft
+status: hold
+hold_reason: Gate 2 (ChatGPT, 4cbf3ff) 2026-12-08: core answers repeat the published 3-1-1 post; kept for later if real search data or a more specific reader question appears. The 12/11 21:00 slot goes to APO/FPO.
 date: 2026-12-08
 internal_link_candidates: tsa-3-1-1-liquids-rule (published; linked once in the body); overlap with that post is flagged for Gate 2, fallback is the APO/FPO candidate
 image: assets/optimized/toothpaste-on-a-plane-tsa.png

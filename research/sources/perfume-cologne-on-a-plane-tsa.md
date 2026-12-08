@@ -18,3 +18,8 @@ URL: https://www.ecfr.gov/current/title-49/section-175.10 . "(i) Non-radioactive
 - TSA pages do not cite 175.10(a)(1) by number; the article says "appears to point to" and does not say TSA applies exactly this text.
 ## Not read / not used
 USPS pages on mailing perfume (a different topic; USPS wording differs between its restrictions page and its Nov 12, 2026 news item), airline rules, TSA duty-free guidance beyond the rule page.
+
+## S6 — FAA PackSafe "Medicinal & Toiletry Articles" (added in the Gate 2 fix round, 2026-12-08)
+URL: https://www.faa.gov/hazmat/packsafe/medicinal-toiletry-articles . "For personal use including aerosols, hair spray, perfumes, colognes, nail polish, rubbing alcohol, shaving cream, inhalers, medicines, sunscreen. Quantity limits: The total aggregate quantity per person cannot exceed 2 kg (70 oz) or 2 L (68 fl oz). The capacity of each container must not exceed 0.5 kg (18 oz) or 500 ml (17 fl oz).* ... Aerosol release devices (button/nozzle) must be protected by caps or other suitable means to prevent accidental release. ... See the regulation: 49 CFR 175.10(a)(1) ... *Liquids, gels, and aerosols in carry-on baggage are further limited to 100-ml (3.4 oz) containers at the TSA security checkpoint. Last updated: Friday, June 7, 2024." (Read directly in the built-in browser; the PackSafe page shows no mass/volume labels; the eCFR text does.)
+## Note on the eCFR date
+Claude's read of the eCFR page showed "up to date as of 12/04/2026"; ChatGPT's showed 12/03/2026. The "up to date as of" line moves, so the article no longer states a date for it and cites the paragraph only.

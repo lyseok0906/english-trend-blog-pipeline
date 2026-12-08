@@ -28,3 +28,12 @@ Title 59 characters, contains the focus keyword `perfume on a plane` word for wo
 - **P1:** C4 and the partly-full-bottle sentence are the article's only readings across pages; confirm the wording stays within TSA's text.
 - **P2:** The article names a 2023 page date; TSA may update. Re-read before scheduling.
 - **P3:** Demand is a Trends relative index only; volume unconfirmed; no Search Console data for this topic yet.
+
+## 2026-12-08: Gate 2 round 1 (ChatGPT, on 4cbf3ff): FIX, then re-review
+ChatGPT read the draft, the 3-1-1 post, the FAA PackSafe page and 49 CFR 175.10 directly; it did not open the TSA item pages and compared Claude's source record, so this is **not** an independent TSA text check. Fixes applied (this commit):
+1. FAA total is per person for carry-on and checked baggage together: lead sentence, the section "FAA limits on the total and on each container" (renamed from "In a checked bag"), the image card "FAA limits, per person" and the alt now say so; the text notes that TSA's pages mention the total under checked baggage.
+2. The total is limited to the articles the paragraph covers ("these hazardous materials"; perfume counts toward the same total as the other medicinal and toilet articles on the FAA list, not toward a total for all cosmetics). The phrase "all of these articles" is gone.
+3. eCFR date removed (ChatGPT saw 12/03/2026, Claude saw 12/04/2026; the line moves). The source line cites the paragraph only.
+4. FAA PackSafe added as a source (S6) and used in the text; it names perfumes and colognes and links to 49 CFR 175.10(a)(1).
+5. Kept: the "read together" wording for the carry-on quart bag; mass versus volume labels (the eCFR labels them; PackSafe does not).
+New image: 1200x2166, four cards (carry-on, checked, FAA limits per person, sprays); alt equals the SVG title and the body image text (605 characters); PNG sha256 prefix 168f9c0aaccead34 (`caBX` chunk stripped). Meta description unchanged (151 characters). Waiting for the push and re-review.

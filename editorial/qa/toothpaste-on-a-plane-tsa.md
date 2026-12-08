@@ -27,3 +27,6 @@ Title 56 characters, contains the focus keyword `toothpaste on a plane` word for
 - **P1 (overlap and independence):** the 3-1-1 post covers the rule; this post adds the toothpaste-specific answers listed in the brief. If Gate 2 sees it as too close, replace with APO/FPO.
 - **P2:** C4 is the article's one inference ("so a travel tube counts toward the one bag").
 - **P3:** Demand is a Trends relative index only; volume unconfirmed; no Search Console data for this topic.
+
+## 2026-12-08: Gate 2 round 1 (ChatGPT, on 4cbf3ff): HOLD
+ChatGPT judged that the core answers (3.4 oz container, quart bag, larger containers in checked baggage) are already in the published 3-1-1 post and that much of the rest lists what TSA's pages do not say, so the post adds too little for a separate article. Draft kept, front matter `status: hold`; not deleted. Reuse only if real Search Console data or a more specific reader question appears. The 12/11 21:00 slot goes to the APO/FPO candidate. (The ChatGPT review did not read the TSA item pages; it compared Claude's source record.)

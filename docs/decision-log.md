@@ -2141,3 +2141,8 @@ At 9:20 AM KST the published post (WP 234, scheduled 9 AM KST, not published man
 
 - After ChatGPT proposed perfume mail and APO/FPO, Claude compared candidates in one Trends batch (same-batch values only; relative index, not volume; Search Console has no data for these topics). The user, relaying ChatGPT, chose perfume and cologne for 12/11 15:00 and toothpaste for 12/11 21:00, with APO/FPO as the fallback if toothpaste is not independent of the 3-1-1 post.
 - Drafts: `perfume-cologne-on-a-plane-tsa` (TSA Perfume and Cologne pages, liquids rule and FAQ, 49 CFR 175.10(a)(1); units kept as mass versus volume) and `toothpaste-on-a-plane-tsa` (TSA Toothpaste page, liquids rule and FAQ; one quart bag per passenger; pages do not address partly used tubes). Gate 1 by Claude; overlap of the toothpaste post with the 3-1-1 post is flagged for Gate 2. Waiting for the push and ChatGPT Gate 2; not scheduled.
+
+## 2026-12-08: Gate 2 round 1 on the 12/11 drafts (4cbf3ff)
+- Perfume and cologne: FIX (FAA total is per person across carry-on and checked baggage; limited to the articles the rule covers; eCFR date removed; FAA PackSafe added as a source). Fixes applied, waiting for the push and re-review.
+- Toothpaste: HOLD (overlaps the published 3-1-1 post); draft kept with `status: hold`. 12/11 21:00 moves to APO/FPO, to be researched and drafted.
+- Limit: ChatGPT read eCFR, FAA and the 3-1-1 post itself but did not open the TSA item pages; the TSA item text check is Claude's direct read only.
