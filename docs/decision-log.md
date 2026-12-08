@@ -2084,7 +2084,7 @@ At 9:20 AM KST the published post (WP 234, scheduled 9 AM KST, not published man
 - Not checked: Rank Math focus keyword saved, real-phone readability, indexing status, search demand (Hold for Pickup demand was unconfirmed at scheduling: 9 impressions, no clicks; candle demand is only an estimate). External pages not re-read. Source-page changes since 12/4 were not re-checked in this QA.
 - Scheduled tasks: all Stateside live-QA reminders have fired and are disabled; no scheduled Stateside post remains `future` (WP 238 and 241 are published). The weekly news-keyword check is the only enabled scheduled task on the account.
 
-## 2026-12-08: keyword-led posts for December 8 to 11 (five drafts; four slots open or pending)
+## 2026-12-08: keyword-led posts for December 8 to 11 (six drafts; two slots open)
 
 - **Instruction (user, 2026-12-08):** write up to eight posts for 12/8 21:00 through 12/11 21:00 KST, choose topics from US readers' questions using Google Trends (US), Search Console (US) and free tools, do not reuse a draft topic just because a draft exists, re-evaluate the three HOLD drafts, report empty slots with reasons, and keep Trends, volume estimates and our own impressions separate.
 - **Evidence:** Trends (relative index, five batches read 2026-12-08), Search Console US (28 days to 12/5: 7 clicks, 4.67K impressions), no usable free volume tool (every volume: unconfirmed). Full table: `docs/candidates-2026-12-08-to-12-11.md`.
@@ -2093,3 +2093,4 @@ At 9:20 AM KST the published post (WP 234, scheduled 9 AM KST, not published man
 - **Sources:** every official page was read directly in the built-in browser. Two fetch-agent summaries were wrong or unreliable (TSA PreCheck renewal prices; a 2025 USPS operations memo) and were not used.
 - **Known limit:** USPS had not published its 2026 Christmas notice on 12/8; the Christmas post says so and labels 2025 notices as 2025. It must be re-read and updated when USPS publishes the 2026 notice.
 - **Not decided here:** scheduling in WordPress waits for Gate 2 and the user's push. 12/11 09:00 is pending TSA ConfirmID; 12/11 15:00 and 21:00 are open.
+- **Added later on 2026-12-08:** `tsa-confirmid-45-fee-how-it-works` (12/11 09:00; Gate 1 done; overlap with the REAL ID post flagged for Gate 2). 12/11 15:00 and 21:00 remain open.

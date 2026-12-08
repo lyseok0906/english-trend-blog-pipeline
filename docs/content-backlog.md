@@ -117,5 +117,5 @@ Pilot 12 plan: 12 published + 0 ready + 0 draft + 0 briefs = 12 slots, 4 per lan
 ## December 8 to 11, 2026: keyword-led drafts (2026-12-08)
 
 - Drafted, waiting for Gate 2: `usps-christmas-eve-christmas-day-2026` (slot 12/8 21:00 KST), `usps-letters-to-santa-operation-santa` (12/9 09:00), `wrapped-gifts-and-snow-globes-on-a-plane-tsa` (12/9 15:00), `tsa-precheck-touchless-id-how-to-use` (12/10 09:00), `tsa-precheck-renewal-how-it-works` (12/10 15:00). Demand: Trends relative index only; volume and our Search Console unconfirmed. See `docs/candidates-2026-12-08-to-12-11.md`.
-- Pending: TSA ConfirmID (12/11 09:00). Open: 12/11 15:00 and 21:00.
+- Drafted: `tsa-confirmid-45-fee-how-it-works` (12/11 09:00; overlap with the REAL ID post flagged). Open: 12/11 15:00 and 21:00.
 - Not selected: USPS price increase 2027 (covered by the fuel surcharge post), USPS text scam, delivered but not received, tracking not updating, New Year's Day, TSA hand warmers, TSA PreCheck cost (folded into renewal). Improve instead of new post: `usps-hold-mail-how-it-works` (largest USPS term in Trends, 566 impressions, no clicks).
