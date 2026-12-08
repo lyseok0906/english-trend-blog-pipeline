@@ -51,7 +51,7 @@ USPS's "Letters from Santa" page lists these steps:
 
 USPS Postal Bulletin 22714, dated October 29, 2026, describes the "official" letter from Santa this way: the child writes a letter and places it in an unsealed envelope addressed to "Santa Claus, North Pole." An adult then writes a response, separately or on the back, signed from Santa. The response, or both letters, goes into an envelope addressed to the child, with the return address "Santa Claus, North Pole" and a USPS Forever stamp. That envelope goes into a Priority Mail Flat Rate envelope or box with postage, addressed to the North Pole Postmark Postmaster. Both USPS sources give November 23 to December 1, 2026 as the recommended window.
 
-The bulletin also describes a second North Pole postmark service for holiday greeting cards. You personalize and address the cards, put a Forever stamp on each, place all the stamped envelopes in one Priority Mail Flat Rate box or envelope with postage paid at a Post Office, and send them to the same Anchorage address. USPS recommends getting these to Anchorage by December 1, 2026 so they can be postmarked and delivered by December 25.
+The bulletin also describes a second North Pole postmark service for holiday greeting cards. You personalize and address the cards, put a Forever stamp on each, place all the stamped envelopes in one Priority Mail Flat Rate box or envelope with postage paid at a Post Office, and send them to the same Anchorage address. USPS recommends putting the greetings in the mail by December 1, 2026. It says sending in the recommended window helps ensure they are received in Anchorage in time to be postmarked and returned to customers by December 25.
 
 ## If you missed the recommended date
 

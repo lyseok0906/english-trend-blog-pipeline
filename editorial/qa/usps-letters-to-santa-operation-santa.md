@@ -40,10 +40,15 @@ Title 61 characters; meta description 150 characters; focus keyword `usps letter
 | F1 | Removed the unsupported "the larger one" comparison from the lead | n/a | done |
 | F2 | Adopter deadline stated as Saturday Dec 12, site closes 8 p.m. Eastern (lead and table); the article is dated "as of December 8" and the status row says adopters until that time | Operation Santa FAQs, read 12/8 | pass |
 | F3 | Added Postal Bulletin 22714 (Oct 29, 2026): official letter from Santa steps (unsealed envelope to "Santa Claus, North Pole"; adult reply; return address "Santa Claus, North Pole"; Forever stamp; Priority Mail Flat Rate envelope or box with postage; recommended Nov 23 to Dec 1) | PB 22714 cover story | pass |
-| F4 | Added the holiday greeting card program (Forever stamp per card, one Priority Mail Flat Rate box or envelope, postage at a Post Office, to Anchorage by Dec 1 for postmark and delivery by Dec 25) | PB 22714 | pass |
+| F4 | Added the holiday greeting card program (Forever stamp per card, one Priority Mail Flat Rate box or envelope, postage at a Post Office, recommended to be mailed by Dec 1; USPS says the window helps ensure arrival in Anchorage in time for postmark and return by Dec 25) | PB 22714 | pass |
 | F5 | Reconciled the two sources: Letters from Santa page says First-Class Mail stamp and "SANTA NORTH POLE" return address and no fallback; the bulletin says Forever stamp, Priority Mail Flat Rate packaging, "Santa Claus, North Pole", and Priority Mail Express if the dates are missed. The article states both and says neither gives a later cutoff or a Dec 25 promise | both pages | pass |
 | F6 | Image, alt, meta updated (third card "If you miss Dec. 1"; footer lists the Postal Bulletin); alt equals SVG title and body text | rendered and read | pass |
 
 Operation Santa facts from the bulletin match the site: postmark by Dec 5, no guarantee, ship by Dec 12, adopters pay postage and get no tracking. Meta description under 160 characters. PNG SHA-256 prefix: a6ee13ec2a5b0085.
 
 **Link check before scheduling:** the Christmas post (`/usps-christmas-eve-christmas-day-2026/`) must be publicly live (it is slotted 12/8 21:00 KST, before this post at 12/9 09:00 KST); if it is not live when this post is scheduled, remove that link.
+
+## Gate 2 second round (2026-12-08, after ChatGPT review of a0d0b4d)
+
+- FIX applied: the card program sentence said "getting these to Anchorage by December 1". The bulletin says "USPS recommends putting your greetings in the mail by December 1, 2026" (re-read directly 12/8). Now reads "putting the greetings in the mail by December 1, 2026", followed by USPS's statement that the recommended window helps ensure arrival in Anchorage in time to be postmarked and returned by December 25.
+- Follow-up after 12/12 20:00 ET (12/13 10:00 KST): re-read Operation Santa; update body, meta, image and alt so the adopter deadline is stated as passed.
