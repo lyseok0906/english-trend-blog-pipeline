@@ -33,3 +33,12 @@ Title 59 characters; meta description 151 characters; focus keyword `tsa prechec
 ## Gate 2 fix round: source re-read (2026-12-08)
 
 Re-read https://www.tsa.gov/touchless-id directly in the built-in browser (same-origin fetch). Matches the article: requirements (current PreCheck traveler, valid passport, active profile with a participating airline or Google Wallet user); six airlines; opt-in steps; Google Wallet steps; indicator must appear on the mobile boarding pass; 3-5 minutes with saved KTN, passport and consent; REAL ID-compliant physical ID still required if asked; privacy wording (images not used for law enforcement or surveillance, not shared; photo and data deleted within 24 hours of scheduled departure). Result: pass. ChatGPT cannot open TSA pages, so Gate 2 has no independent check of these claims; re-read again right before scheduling.
+
+## Gate 2 round (2026-12-08): ChatGPT check against TSA text the user copied by hand (a926730)
+
+Basis: the user pasted the Touchless ID page text and two FAQ answers (activation time; no photo match) into ChatGPT; ChatGPT did not open tsa.gov. Result: eligibility, six airlines, both activation routes, 3 to 5 minutes, boarding-pass indicator, physical ID carried on request, privacy wording all match. Not covered: the other collapsed FAQ answers.
+
+- FIX applied: removed "and you must use an acceptable physical ID" from the photo-mismatch sentence (the supplied FAQ says only that the officer uses standard passenger identity verification procedures). The separate sentence that you must carry a REAL ID-compliant physical ID and show it if asked stays. Note: the TSA FAQ "Do passengers still need to bring physical IDs to the airports?" (read by Claude live, not copied into ChatGPT) says a physical ID must be used if the biometric check fails; it was left out of the article to stay within what ChatGPT could check.
+- Optional addition applied: TSA's FAQ suggests checking in and confirming the indicator at least 24 hours before the flight (present in the copied text).
+- Image and alt were not changed: they already say that if the photo does not match, an officer uses standard identity checks.
+- Still to do before scheduling: Gate 2 re-check of the new commit; re-read the TSA page (airline list may change), the internal links (REAL ID and PreCheck posts return 200; the renewal post's link to this one only after this post is public), and WordPress state.

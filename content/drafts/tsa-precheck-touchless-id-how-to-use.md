@@ -35,7 +35,7 @@ TSA lists six participating airlines: American Airlines, Alaska Airlines, Delta 
 
 TSA's steps for an airline profile are to enter your Known Traveler Number (KTN), enter your valid passport number and country, and select "OPT IN" on your profile or at airline check-in. Once TSA confirms your enrollment, a TSA PreCheck Touchless ID indicator appears on your boarding pass. TSA says that means you are ready to use the dedicated Touchless ID lanes at the airport.
 
-On timing, TSA says activating with an airline takes about three to five minutes if your KTN, passport number and consent are already saved in your airline profile. If you wait until you arrive at the airport to update your profile, it may take longer for your information to be processed.
+On timing, TSA says activating with an airline takes about three to five minutes if your KTN, passport number and consent are already saved in your airline profile. If you wait until you arrive at the airport to update your profile, it may take longer for your information to be processed. For the best experience, TSA says to check in and confirm that the Touchless ID indicator is on your boarding pass at least 24 hours before your flight.
 
 ## How to opt in with Google Wallet
 
@@ -51,7 +51,7 @@ TSA says activating this way takes a few minutes if your Google ID pass and boar
 
 ## What you still need at the airport
 
-TSA says the Touchless ID indicator must appear on your mobile boarding pass for you to enter the dedicated lane. It also says even travelers who activate Touchless ID must carry a REAL ID-compliant physical ID and show it if a TSA officer asks. If the photo cannot be matched to your travel documents, TSA says the officer uses standard identity verification, and you must use an acceptable physical ID. Our [REAL ID article](https://statesideexplained.com/real-id-to-fly-what-tsa-accepts/) covers what TSA accepts.
+TSA says the Touchless ID indicator must appear on your mobile boarding pass for you to enter the dedicated lane. It also says even travelers who activate Touchless ID must carry a REAL ID-compliant physical ID and show it if a TSA officer asks. If the photo cannot be matched to your travel documents, TSA says the officer uses standard identity verification procedures. Our [REAL ID article](https://statesideexplained.com/real-id-to-fly-what-tsa-accepts/) covers what TSA accepts.
 
 ## What TSA says about your photo
 
