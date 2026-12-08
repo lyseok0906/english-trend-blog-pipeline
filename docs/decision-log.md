@@ -2110,3 +2110,8 @@ At 9:20 AM KST the published post (WP 234, scheduled 9 AM KST, not published man
 - Santa: "getting these to Anchorage by December 1" changed to "putting the greetings in the mail by December 1" after re-reading Postal Bulletin 22714 ("USPS recommends putting your greetings in the mail by December 1, 2026"). Local commit 04c2e89, waiting for the user's push and a re-review.
 - Christmas post: WP 299 (media 298) scheduled for 2026-12-08 21:00 KST (date_gmt 12:00, site time 07:00), status `future` re-read. Details in `editorial/qa/usps-christmas-eve-christmas-day-2026.md`. Live QA reminder at 21:20 KST. A Dec 13 reminder (trig_01Pwq54ax5a6H2fE7eGNPk4C) re-reads Operation Santa after the Dec 12 8 p.m. ET adoption deadline.
 - Not scheduled: Santa, gifts, Touchless ID, renewal, ConfirmID. Slots 12/9 09:00 onward are empty in WordPress until Gate 2 and the user's decision on the TSA posts.
+
+## 2026-12-08: Santa post scheduled (WP 302)
+
+- ChatGPT Gate 2 PASS on 7b232d0 for the Santa post. Built from that commit; scheduled for 2026-12-09 09:00 KST (date_gmt 2026-12-09T00:00:00, site time 2026-12-08 19:00), status `future` re-read. The Christmas-post link is left out until WP 299 is confirmed public (reminder at 12:35 UTC adds it from the repository text). Live QA at 00:20 UTC on 12/9. Details in `editorial/qa/usps-letters-to-santa-operation-santa.md`.
+- Still on HOLD: the four TSA posts (ChatGPT cannot open tsa.gov); waiting for the user's decision on whether to proceed on Claude's direct re-read, recorded as "no independent Gate 2".
