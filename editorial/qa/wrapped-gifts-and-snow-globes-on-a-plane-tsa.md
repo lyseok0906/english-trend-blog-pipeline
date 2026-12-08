@@ -42,3 +42,14 @@ Title 63 characters; meta description 151 characters; focus keyword `wrapped gif
 | F3 | Alt equals SVG title and body text; rendered and read | n/a | pass |
 
 PNG SHA-256 prefix: 4db8c0fda00c64ca. ChatGPT could not open TSA pages; the TSA claims remain "independently unverified by Gate 2" and were re-read by Claude directly in the built-in browser (same-origin fetch) on 2026-12-08.
+
+## Gate 2 round 3 (2026-12-08): ChatGPT check against four TSA pages the user copied by hand
+
+Basis: the user pasted the text of the TSA press release and the Snow Globes, English Christmas Crackers and Christmas Lights pages into ChatGPT; ChatGPT did not open tsa.gov itself. Result: content matches; three edits requested and applied:
+
+1. Snow globe wording. The live page (re-read by Claude 12/8) says in its header "Carry On Bags: Yes (Less than or equal to 3.4oz/100 ml allowed)" and in its text "that appear to contain less than 3.4 ounces of liquid (approximately tennis ball size)". The body table now quotes both, a sentence states that the page does not say which applies at exactly 3.4 ounces and that the officer decides; the image card and alt now say "lists 3.4 oz (100 ml) or less; its text says less than 3.4 oz".
+2. Removed "which has 856 links"; the claim about the complete list is now "we did not find an entry for wrapped gifts or presents", and "the only TSA statement on wrapping" is limited to "that we found in the pages read for this article".
+3. Removed the Holiday lights row and its source (separate item page, not among the four pages ChatGPT checked). The "four pages" count now matches: complete list, Snow Globes, English Christmas Crackers, Christmas Lights.
+4. New PNG (SHA-256 prefix f5f34853806c9123 after caBX removal) rendered and read on screen; front matter alt, body alt and SVG title are identical.
+
+Not checked by ChatGPT: the other three TSA drafts. Re-read the TSA pages, internal links and WordPress state again right before scheduling.
