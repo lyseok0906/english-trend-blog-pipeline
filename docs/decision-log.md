@@ -2158,3 +2158,7 @@ At 9:20 AM KST the published post (WP 234, scheduled 9 AM KST, not published man
 - ChatGPT Gate 2 on 0c52ee9: perfume PASS (Claude re-read TSA pages, liquids rule, FAQ and FAA PackSafe before scheduling); APO/FPO FIX (meta description, meats) applied, then scheduled as instructed.
 - Perfume: 2026-12-11 15:00 KST (06:00 UTC). APO/FPO: 2026-12-11 21:00 KST (12:00 UTC). Toothpaste stays on HOLD. Future list: 299, 302, 305, 308, 311, 314, 317, 319.
 - Live QA reminders: trig_01KiaZjZANpTHzfUZM51P6Ly (06:20 UTC) and trig_017wRSiz1enjvd1QNTB52y4h (12:20 UTC) on 2026-12-11.
+
+## 2026-12-08: live QA, WP 299 (Christmas Eve and Christmas Day)
+- Published at 12:00 UTC; all checks pass (see `editorial/qa/usps-christmas-eve-christmas-day-2026.md`). Content equals the repository; USPS holiday and national release pages show no new Christmas notice; no edit proposed.
+- Observation: `modified_gmt` moved to 06:49:17 UTC without a new revision or a content difference; cause not identified.
