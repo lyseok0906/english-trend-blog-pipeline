@@ -2094,3 +2094,12 @@ At 9:20 AM KST the published post (WP 234, scheduled 9 AM KST, not published man
 - **Known limit:** USPS had not published its 2026 Christmas notice on 12/8; the Christmas post says so and labels 2025 notices as 2025. It must be re-read and updated when USPS publishes the 2026 notice.
 - **Not decided here:** scheduling in WordPress waits for Gate 2 and the user's push. 12/11 09:00 is pending TSA ConfirmID; 12/11 15:00 and 21:00 are open.
 - **Added later on 2026-12-08:** `tsa-confirmid-45-fee-how-it-works` (12/11 09:00; Gate 1 done; overlap with the REAL ID post flagged for Gate 2). 12/11 15:00 and 21:00 remain open.
+
+## 2026-12-08: Gate 2 fix round for the six drafts (after ChatGPT review of ada7be3)
+
+- **Christmas:** replaced "USPS has not published its 2026 Christmas notice" with a limited statement ("no national 2026 notice found in the pages read") and added the USPS Greater Los Angeles release of Nov 27, 2026 (ZIP Codes 90090-90098 may close at noon on Dec 24; delivery normal), labeled local. Meta, image, alt, sources, QA and brief updated.
+- **Santa:** removed "the larger one"; stated the Dec 12 8 p.m. ET adopter deadline; added Postal Bulletin 22714 (two North Pole postmark programs, Forever stamp, Priority Mail Flat Rate packaging, Priority Mail Express fallback) and reconciled it with the Letters from Santa page. Image, alt, meta, QA, sources updated.
+- **Gifts:** image and alt now carry the 3.4 oz (100 ml) and base-included quart bag condition.
+- **TSA posts (Touchless ID, renewal, ConfirmID):** sources re-read directly on tsa.gov; no text change needed; they stay "TSA claims not independently verifiable by Gate 2" because ChatGPT cannot open TSA pages. ConfirmID kept as a separate post per ChatGPT.
+- **Links:** Santa to Christmas and renewal to Touchless ID are kept only if the target is public at scheduling.
+- **Slots:** 12/11 15:00 and 21:00 stay empty. No WordPress state was changed in this round.

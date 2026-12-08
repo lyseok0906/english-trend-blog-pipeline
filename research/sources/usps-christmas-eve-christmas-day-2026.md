@@ -25,3 +25,9 @@ URL: https://about.usps.com/newsroom/national-releases/2026/0922-usps-recommends
 ## Not found / not used
 - No USPS 2026 Christmas notice (RSS and the Nov. 27, 2026 local releases checked: they carry send-by dates only).
 - Subagent-fetched copies of S2/S3 were not relied on; the text above was read directly. A third document (USPS FOIA delivery-operations holiday letter, Dec. 18, 2025, PDF) was seen only through a fetch summary and is **not used**.
+
+## S5 (added 2026-12-08, Gate 2 fix)
+
+USPS Newsroom, California release, "Greater Los Angeles Post Offices Prepped to Deliver for 2026 Holiday Season," Nov. 27, 2026. https://about.usps.com/newsroom/local-releases/ca/2026/1127-greater-los-angeles-post-offices-prepped-to-deliver-for-2026-holiday-season.htm
+Read directly in the built-in browser on 2026-12-08. Key text (paraphrased): retail locations in ZIP Codes 90090-90098 may close at noon on Thursday, Dec. 24, 2026 and Thursday, Dec. 31, 2026; customers should check posted signage; delivery service keeps normal operations on those dates; retail locations with an attached delivery unit conduct package pickup after noon; passport centers (Main Office Government Center, Signal Hill, Airport) also close early. Local, not national.
+Also read, no Christmas hours: Florida local release (Nov. 27, 2026); Detroit local release (Dec. 7, 2026).

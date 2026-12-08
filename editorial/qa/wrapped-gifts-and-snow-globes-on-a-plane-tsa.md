@@ -32,3 +32,13 @@ Title 63 characters; meta description 151 characters; focus keyword `wrapped gif
 - **P1:** TSA's only statement on wrapping is a Dec 2025 local release; the article says so and does not extend it.
 - **P2:** the snow globe wording combines two TSA statements (holiday release: checked bags; item page: small ones in the quart bag); both are quoted as TSA's own and not reconciled beyond saying the item page gives the exception.
 - **P3:** demand is a Trends relative index only; volume unconfirmed.
+
+## Gate 2 fix round (2026-12-08, after ChatGPT review of ada7be3)
+
+| # | Fix | Source | Result |
+|---|---|---|---|
+| F1 | Image and alt snow globe card now carry the condition: appears to hold 3.4 oz (100 ml) or less, and the whole globe, base included, fits the quart bag; December 2025 advice (checked bag) kept separate | TSA Snow Globes item page; TSA release Dec 17, 2025 (read directly 12/8) | pass |
+| F2 | Body table already had the 3.4 oz / base-included condition; image now matches the body | n/a | pass |
+| F3 | Alt equals SVG title and body text; rendered and read | n/a | pass |
+
+PNG SHA-256 prefix: 4db8c0fda00c64ca. ChatGPT could not open TSA pages; the TSA claims remain "independently unverified by Gate 2" and were re-read by Claude directly in the built-in browser (same-origin fetch) on 2026-12-08.

@@ -40,7 +40,24 @@ Title 62 characters; slug as file name; meta description 153 characters; focus k
 
 ## Open points for Gate 2
 
-- **P1 (timing and evidence):** the 2026 USPS notice does not exist yet. The article is written as "what is listed / what was said last year / what is not confirmed". If the reviewer prefers waiting, the alternative is to hold until about Dec 10-24; the Trends signal peaks in the week of Dec 21.
+- **P1 (timing and evidence; superseded by the Gate 2 fix below):** no national 2026 USPS notice found. The article is written as "what is listed / what was said last year / what is not confirmed". If the reviewer prefers waiting, the alternative is to hold until about Dec 10-24; the Trends signal peaks in the week of Dec 21.
 - **P2 (2025 notices as examples):** used only as dated 2025 statements, never as 2026 facts.
 - **P3 (update):** after USPS publishes the 2026 notice, update the article (live QA reminder set for Dec 23).
 - **P4 (demand):** Trends relative index only; no volume estimate; our own Search Console has no data for this query.
+
+## Gate 2 fix round (2026-12-08, after ChatGPT review of ada7be3)
+
+ChatGPT found that "USPS had not published its 2026 Christmas notice" was too broad: a USPS Greater Los Angeles local release dated 2026-11-27 exists. Fixed in body, meta, image, alt and sources.
+
+| # | Claim now in the article | Source (read directly 2026-12-08) | Result |
+|---|---|---|---|
+| F1 | "We found no national 2026 Christmas notice" (scope: Holidays & events page, the 2025 releases, the Sept 22 2026 release, and the Nov 27 Florida, Dec 7 Detroit and Nov 27 Los Angeles releases); "other local releases may exist that we did not read" | S1; S5 and others as read | pass (claim limited to pages read) |
+| F2 | Retail locations in ZIP Codes 90090-90098 may close at noon on Thu Dec 24 and Thu Dec 31, 2026; check posted signage | S5 (USPS California release, Nov 27, 2026) | pass |
+| F3 | Delivery keeps normal operations on Dec 24 and Dec 31; retail locations with an attached delivery unit do package pickup after noon; three passport centers close early | S5 | pass |
+| F4 | The notice is local (Greater Los Angeles), not national | S5 | pass |
+| F5 | Florida (Nov 27, 2026) and Detroit (Dec 7, 2026) releases carry no Christmas hours | both read | pass |
+| F6 | Image and alt: card Dec 24 mentions the LA notice; card "Not confirmed nationally"; footer lists the Nov 27, 2026 release; alt equals SVG title and body text | rendered and read on screen | pass |
+
+Meta description 135 characters. PNG SHA-256 prefix after caBX removal: 80372ee5c20478fa.
+
+New source S5: https://about.usps.com/newsroom/local-releases/ca/2026/1127-greater-los-angeles-post-offices-prepped-to-deliver-for-2026-holiday-season.htm

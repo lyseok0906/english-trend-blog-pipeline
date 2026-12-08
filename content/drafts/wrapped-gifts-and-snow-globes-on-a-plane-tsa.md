@@ -8,7 +8,7 @@ status: draft
 date: 2026-12-08
 internal_link_candidates: tsa-3-1-1-liquids-rule and tsa-holiday-food-carry-on (both published; each linked once in the body; decide at Gate 2)
 image: assets/optimized/wrapped-gifts-and-snow-globes-on-a-plane-tsa.png
-image_alt: "Gifts in your bag at TSA: what TSA's holiday pages say. Gift bags or lidded boxes: TSA encourages them so officers can inspect a gift without opening a fully wrapped present. Snow globes: TSA's December 2025 advice says checked bag; its item page allows a small one in a carry-on only if it fits your quart bag. English Christmas crackers: TSA's item page says no, in both carry-on and checked bags. Sources: TSA press release of Dec. 17, 2025; TSA What Can I Bring? item pages."
+image_alt: "Gifts in your bag at TSA: what TSA's holiday pages say. Gift bags or lidded boxes: TSA encourages them so officers can inspect a gift without opening a fully wrapped present. Snow globes: TSA's December 2025 advice says checked bag; its item page allows one that appears to hold 3.4 ounces (100 ml) or less in a carry-on only if the whole globe, base included, fits your quart bag. English Christmas crackers: TSA's item page says no, in both carry-on and checked bags. Sources: TSA press release of Dec. 17, 2025; TSA What Can I Bring? item pages."
 ---
 
 # Wrapped Gifts on a Plane: What TSA Says About Wrapping Presents
@@ -17,7 +17,7 @@ image_alt: "Gifts in your bag at TSA: what TSA's holiday pages say. Gift bags or
 
 This article is based on TSA's holiday travel press release of December 17, 2025 and four pages from TSA's "What Can I Bring?" tool, all read on December 8, 2026. It covers gifts and holiday items only, and it does not say what a TSA officer will decide at your checkpoint: TSA's item pages say that decision rests with the officer.
 
-![Gifts in your bag at TSA: what TSA's holiday pages say. Gift bags or lidded boxes: TSA encourages them so officers can inspect a gift without opening a fully wrapped present. Snow globes: TSA's December 2025 advice says checked bag; its item page allows a small one in a carry-on only if it fits your quart bag. English Christmas crackers: TSA's item page says no, in both carry-on and checked bags. Sources: TSA press release of Dec. 17, 2025; TSA What Can I Bring? item pages.](assets/optimized/wrapped-gifts-and-snow-globes-on-a-plane-tsa.png)
+![Gifts in your bag at TSA: what TSA's holiday pages say. Gift bags or lidded boxes: TSA encourages them so officers can inspect a gift without opening a fully wrapped present. Snow globes: TSA's December 2025 advice says checked bag; its item page allows one that appears to hold 3.4 ounces (100 ml) or less in a carry-on only if the whole globe, base included, fits your quart bag. English Christmas crackers: TSA's item page says no, in both carry-on and checked bags. Sources: TSA press release of Dec. 17, 2025; TSA What Can I Bring? item pages.](assets/optimized/wrapped-gifts-and-snow-globes-on-a-plane-tsa.png)
 
 ## What TSA says about wrapped presents
 

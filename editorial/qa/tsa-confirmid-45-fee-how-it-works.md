@@ -27,3 +27,7 @@ Title 55 characters; meta description 137 characters; focus keyword `tsa confirm
 - **P1 (overlap):** the REAL ID post already names ConfirmID; this one adds the fee and payment steps. If the reviewer sees cannibalization, drop it and leave 12/11 09:00 empty.
 - **P2:** the article does not link to Pay.gov or tell readers to pay; it describes TSA's page.
 - **P3:** demand is a Trends relative index only; volume unconfirmed.
+
+## Gate 2 fix round: source re-read (2026-12-08)
+
+Re-read https://www.tsa.gov/tsaconfirm-id and /tsaconfirm-id/confirmid-faqs directly. Matches: $45 fee; Pay.gov only; non-refundable under any circumstance; optional; no guarantee TSA can verify identity; valid 10 days from the travel start date entered; each adult 18 or older without acceptable ID completes it separately; show the receipt at the checkpoint; children under 18 need no ID for domestic flights. Result: pass. ChatGPT allowed this as a separate post (overlap with the REAL ID post kept limited to the fee process). Re-read right before scheduling.

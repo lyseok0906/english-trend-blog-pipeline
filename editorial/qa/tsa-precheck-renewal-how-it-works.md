@@ -33,3 +33,7 @@ Title 53 characters; meta description 145 characters; focus keyword `tsa prechec
 - **P1:** prices are provider offers that change; the article dates them and tells readers to check TSA's page.
 - **P2:** Telos in-person ($58.75) is cheaper than Telos online ($69.95) on the page; reported as listed, without comment.
 - **P3:** demand is a Trends relative index only; volume unconfirmed.
+
+## Gate 2 fix round: source re-read (2026-12-08)
+
+Re-read https://www.tsa.gov/precheck/renew and the TSA FAQ pages directly. Matches: IDEMIA $58.75 online / $66.75 in person; Telos $69.95 online / $58.75 in person; CLEAR $72.95 online / $84.95 in person; CLEAR+ one-time code for $146 (price of CLEAR+ minus cost of TSA PreCheck, terms apply); renew online up to six months before expiration; TSA recommends at least 60 days before; notifications at six months, three months, one month and two weeks; same KTN kept; any provider can be used; an expired KTN does not get PreCheck on the boarding pass; the fee covers 5 years. Result: pass. Prices change; re-read right before scheduling. Link to the Touchless ID post (`/tsa-precheck-touchless-id-how-to-use/`, slot 12/10 09:00, before this post at 15:00) must be public at scheduling or be removed.

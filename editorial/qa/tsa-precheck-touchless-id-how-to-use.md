@@ -29,3 +29,7 @@ Title 59 characters; meta description 151 characters; focus keyword `tsa prechec
 - **P1:** the lead originally said the photo replaces a physical ID; it was reworded to "at a dedicated checkpoint lane with a quick photo" because S1 still requires carrying a REAL ID-compliant physical ID (stated in its own section).
 - **P2:** single-source article; the page shows no update date.
 - **P3:** demand is a Trends relative index only; volume unconfirmed. Airlines and airports change; re-read S1 before scheduling.
+
+## Gate 2 fix round: source re-read (2026-12-08)
+
+Re-read https://www.tsa.gov/touchless-id directly in the built-in browser (same-origin fetch). Matches the article: requirements (current PreCheck traveler, valid passport, active profile with a participating airline or Google Wallet user); six airlines; opt-in steps; Google Wallet steps; indicator must appear on the mobile boarding pass; 3-5 minutes with saved KTN, passport and consent; REAL ID-compliant physical ID still required if asked; privacy wording (images not used for law enforcement or surveillance, not shared; photo and data deleted within 24 hours of scheduled departure). Result: pass. ChatGPT cannot open TSA pages, so Gate 2 has no independent check of these claims; re-read again right before scheduling.

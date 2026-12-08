@@ -1,23 +1,23 @@
 ---
 title: "USPS Letters to Santa: Operation Santa and North Pole Postmark"
 slug: usps-letters-to-santa-operation-santa
-meta_description: "USPS says Operation Santa is no longer accepting letters for 2026; adopters have until Dec. 12. A separate USPS page explains the North Pole postmark."
+meta_description: "USPS says Operation Santa is no longer accepting letters for 2026; adopters have until Dec. 12. USPS also explains North Pole postmark letters."
 category: Postal service and stamps
 focus_keyword: usps letters to santa
 status: draft
 date: 2026-12-08
 internal_link_candidates: usps-holiday-shipping-deadlines-2026 and usps-christmas-eve-christmas-day-2026 (the second is scheduled for 2026-12-08 21:00 KST, before this post); each linked once in the body; decide at Gate 2
 image: assets/optimized/usps-letters-to-santa-operation-santa.png
-image_alt: "USPS letters to Santa: two programs, as of December 8, 2026. Operation Santa: letters had to be postmarked by Dec. 5, and USPS says it is no longer accepting letters; adopters have until Dec. 12. North Pole postmark: an adult writes Santa's reply and mails it to a USPS Postmaster in Alaska; USPS recommends Nov. 23 to Dec. 1. Not in USPS's pages: whether USPS will accept North Pole postmark letters after Dec. 1. Sources: USPS Operation Santa site and release of Sept. 14, 2026; USPS Letters from Santa page."
+image_alt: "USPS letters to Santa: two programs, as of December 8, 2026. Operation Santa: letters had to be postmarked by Dec. 5, and USPS says it is no longer accepting letters; the last day to adopt is Dec. 12. North Pole postmark: an adult writes Santa's reply and mails it to a USPS Postmaster in Alaska; USPS recommends Nov. 23 to Dec. 1. If you miss Dec. 1: USPS's Postal Bulletin recommends Priority Mail Express; USPS gives no later cutoff. Sources: USPS Operation Santa site, Sept. 14 release, Postal Bulletin of Oct. 29, 2026, and Letters from Santa page."
 ---
 
 # USPS Letters to Santa: Operation Santa and North Pole Postmark
 
-**USPS runs two different Santa programs, and its own pages say the 2026 window for the larger one, Operation Santa, has closed for letter writers.** Letters had to be postmarked by Saturday, December 5, 2026, and the program's site says it is no longer accepting letters this year. People who want to adopt a letter and send a gift have until Saturday, December 12. A separate USPS page explains how a parent can get a reply from Santa postmarked from the North Pole, and it recommends sending those letters between November 23 and December 1.
+**USPS runs two different Santa programs, and its own pages say the 2026 window for Operation Santa has closed for letter writers.** Letters had to be postmarked by Saturday, December 5, 2026, and the program's site says it is no longer accepting letters this year. People who want to adopt a letter and send a gift have until Saturday, December 12, when the site closes at 8 p.m. Eastern. USPS also explains how an adult can get a reply from Santa postmarked from the North Pole; it recommends sending those letters between November 23 and December 1, and a USPS Postal Bulletin says to use Priority Mail Express if that date is missed.
 
-This article is based on four USPS pages read on December 8, 2026. It does not cover private Santa letter services or other programs.
+This article is based on five USPS pages and documents read on December 8, 2026. It does not cover private Santa letter services or other programs.
 
-![USPS letters to Santa: two programs, as of December 8, 2026. Operation Santa: letters had to be postmarked by Dec. 5, and USPS says it is no longer accepting letters; adopters have until Dec. 12. North Pole postmark: an adult writes Santa's reply and mails it to a USPS Postmaster in Alaska; USPS recommends Nov. 23 to Dec. 1. Not in USPS's pages: whether USPS will accept North Pole postmark letters after Dec. 1. Sources: USPS Operation Santa site and release of Sept. 14, 2026; USPS Letters from Santa page.](assets/optimized/usps-letters-to-santa-operation-santa.png)
+![USPS letters to Santa: two programs, as of December 8, 2026. Operation Santa: letters had to be postmarked by Dec. 5, and USPS says it is no longer accepting letters; the last day to adopt is Dec. 12. North Pole postmark: an adult writes Santa's reply and mails it to a USPS Postmaster in Alaska; USPS recommends Nov. 23 to Dec. 1. If you miss Dec. 1: USPS's Postal Bulletin recommends Priority Mail Express; USPS gives no later cutoff. Sources: USPS Operation Santa site, Sept. 14 release, Postal Bulletin of Oct. 29, 2026, and Letters from Santa page.](assets/optimized/usps-letters-to-santa-operation-santa.png)
 
 ## The two programs
 
@@ -25,8 +25,8 @@ This article is based on four USPS pages read on December 8, 2026. It does not c
 |---|---|---|
 | What it is | Children and families write to Santa; adopters read the letters and can fulfill wishes | A parent writes the child's reply as Santa; USPS postmarks it from the North Pole |
 | Address | Santa Claus, 123 Elf Road, North Pole, 88888 | North Pole Postmark Postmaster, 4141 Postmark Dr, Anchorage AK 99530-9998 |
-| 2026 dates | Letters postmarked by December 5; adopters until December 12 | USPS recommends sending between November 23 and December 1 |
-| Status on December 8 | Closed to letter writers; open to adopters | USPS gives no later cutoff |
+| 2026 dates | Letters postmarked by December 5; adopters until December 12 | USPS recommends sending between November 23 and December 1 (recommended window, not a cutoff) |
+| Status on December 8 | Closed to letter writers; adopters until 8 p.m. Eastern on December 12 | Recommended window has passed; USPS recommends Priority Mail Express if it is missed |
 
 ## Operation Santa
 
@@ -38,6 +38,8 @@ Adopters pay for shipping. The FAQ says packages must be under 70 pounds with a 
 
 ## The North Pole postmark
 
+USPS describes this program in two places, and the two descriptions differ in some details.
+
 USPS's "Letters from Santa" page lists these steps:
 
 1. Have the child write a letter to Santa.
@@ -47,11 +49,13 @@ USPS's "Letters from Santa" page lists these steps:
 5. Put a First-Class Mail stamp on the envelope.
 6. Place that envelope inside a larger envelope with postage and mail it to the North Pole Postmark Postmaster address in the table above.
 
-USPS says it recommends sending these letters between November 23 and December 1.
+USPS Postal Bulletin 22714, dated October 29, 2026, describes the "official" letter from Santa this way: the child writes a letter and places it in an unsealed envelope addressed to "Santa Claus, North Pole." An adult then writes a response, separately or on the back, signed from Santa. The response, or both letters, goes into an envelope addressed to the child, with the return address "Santa Claus, North Pole" and a USPS Forever stamp. That envelope goes into a Priority Mail Flat Rate envelope or box with postage, addressed to the North Pole Postmark Postmaster. Both USPS sources give November 23 to December 1, 2026 as the recommended window.
 
-## What USPS's pages do not say
+The bulletin also describes a second North Pole postmark service for holiday greeting cards. You personalize and address the cards, put a Forever stamp on each, place all the stamped envelopes in one Priority Mail Flat Rate box or envelope with postage paid at a Post Office, and send them to the same Anchorage address. USPS recommends getting these to Anchorage by December 1, 2026 so they can be postmarked and delivered by December 25.
 
-The Letters from Santa page gives a recommended window, not a cutoff, so it does not say whether USPS will postmark letters that arrive after December 1, or when they would be returned. For mail timing in the last days before Christmas, our [Christmas Eve and Christmas Day article](https://statesideexplained.com/usps-christmas-eve-christmas-day-2026/) covers what USPS has said about the holiday.
+## If you missed the recommended date
+
+For both North Pole postmark programs, the Postal Bulletin says USPS recommends Priority Mail Express if the recommended dates are missed. The Letters from Santa page does not mention Priority Mail Express. Neither source gives a later cutoff or promises delivery by December 25 for letters sent after December 1, so this article cannot say whether a late letter will be postmarked in time. For mail timing in the last days before Christmas, our [Christmas Eve and Christmas Day article](https://statesideexplained.com/usps-christmas-eve-christmas-day-2026/) covers what USPS has said about the holiday.
 
 ## Sources
 
@@ -60,3 +64,4 @@ The pages were checked on December 8, 2026.
 - USPS Newsroom, "USPS Operation Santa Program Is Now Accepting Letters," September 14, 2026. https://about.usps.com/newsroom/national-releases/2026/0914-usps-operation-santa-program-now-accepting-letters.htm
 - USPS Operation Santa, home page, FAQs and "Writing to Santa." https://www.uspsoperationsanta.com/ , https://www.uspsoperationsanta.com/faqs , https://www.uspsoperationsanta.com/getinvolved
 - USPS, "Greetings from the North Pole - Letters from Santa" (no update date shown). https://about.usps.com/holidaynews/letters-from-santa.htm
+- USPS Postal Bulletin 22714, October 29, 2026, cover story on the Operation Santa and North Pole postmark programs. https://about.usps.com/postal-bulletin/2026/pb22714/html/cover.htm

@@ -18,4 +18,4 @@
 
 ## Known limit (report to the user)
 
-USPS had not published a 2026 Christmas notice on 2026-12-08. The article says so, lists what the Events page shows for 2026, and labels last year's notices as 2025. It makes no claim that 2026 will match. **Re-read and update when USPS publishes the 2026 notice (last year: Dec 10 and Dec 24).**
+No national 2026 Christmas notice was found on 2026-12-08, but a USPS Greater Los Angeles local release (Nov 27, 2026) gives Dec 24 noon closings for ZIP Codes 90090-90098 and is included, labeled local. The article says what was found, lists what the Events page shows for 2026, and labels last year's notices as 2025. It makes no claim that 2026 will match. **Re-read and update when USPS publishes the 2026 notice (last year: Dec 10 and Dec 24).**
