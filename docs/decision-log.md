@@ -2146,3 +2146,6 @@ At 9:20 AM KST the published post (WP 234, scheduled 9 AM KST, not published man
 - Perfume and cologne: FIX (FAA total is per person across carry-on and checked baggage; limited to the articles the rule covers; eCFR date removed; FAA PackSafe added as a source). Fixes applied, waiting for the push and re-review.
 - Toothpaste: HOLD (overlaps the published 3-1-1 post); draft kept with `status: hold`. 12/11 21:00 moves to APO/FPO, to be researched and drafted.
 - Limit: ChatGPT read eCFR, FAA and the 3-1-1 post itself but did not open the TSA item pages; the TSA item text check is Claude's direct read only.
+
+## 2026-12-08: 12/11 21:00 slot replaced with APO/FPO
+- Draft `how-to-ship-to-apo-fpo-address-usps` written from USPS pages read directly (Military & Diplomatic Mail, Customs Forms, FAQ, Restrictions tool). Demand: Trends relative index, lower than perfume, seasonal; volume unconfirmed. Toothpaste stays on HOLD. Nothing created in WordPress for perfume or APO yet; both wait for ChatGPT Gate 2 after the push.
