@@ -2136,3 +2136,8 @@ At 9:20 AM KST the published post (WP 234, scheduled 9 AM KST, not published man
 
 - ChatGPT checked the ConfirmID page, Pay.gov, the Federal Register and the 2025-12-17 press release; it did not read the TSA FAQ answers. Per the user's relayed instruction, Claude read the FAQ directly and found no differences; recorded as a partial Gate 2, not a full independent pass (see `editorial/qa/tsa-confirmid-45-fee-how-it-works.md`).
 - Scheduled for 2026-12-11 09:00 KST (date_gmt 00:00), `future` re-read. Live QA at 00:20 UTC on 12/11. Slots 12/11 15:00 and 21:00 stay empty (no candidate with enough evidence; backlog notes).
+
+## 2026-12-08: 12/11 empty slots, two drafts written
+
+- After ChatGPT proposed perfume mail and APO/FPO, Claude compared candidates in one Trends batch (same-batch values only; relative index, not volume; Search Console has no data for these topics). The user, relaying ChatGPT, chose perfume and cologne for 12/11 15:00 and toothpaste for 12/11 21:00, with APO/FPO as the fallback if toothpaste is not independent of the 3-1-1 post.
+- Drafts: `perfume-cologne-on-a-plane-tsa` (TSA Perfume and Cologne pages, liquids rule and FAQ, 49 CFR 175.10(a)(1); units kept as mass versus volume) and `toothpaste-on-a-plane-tsa` (TSA Toothpaste page, liquids rule and FAQ; one quart bag per passenger; pages do not address partly used tubes). Gate 1 by Claude; overlap of the toothpaste post with the 3-1-1 post is flagged for Gate 2. Waiting for the push and ChatGPT Gate 2; not scheduled.

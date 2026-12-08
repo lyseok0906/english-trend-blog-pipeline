@@ -126,3 +126,5 @@ Pilot 12 plan: 12 published + 0 ready + 0 draft + 0 briefs = 12 slots, 4 per lan
 - Not selected: USPS price increase 2027 (covered by the fuel surcharge post), USPS text scam, delivered but not received, tracking not updating, New Year's Day, TSA hand warmers, TSA PreCheck cost (folded into renewal). Improve instead of new post: `usps-hold-mail-how-it-works` (largest USPS term in Trends, 566 impressions, no clicks).
 
 - Scheduled 2026-12-08: `tsa-confirmid-45-fee-how-it-works` (WP 314, 12/11 09:00 KST). Gate 2 was partial (see QA record); slots 12/11 15:00 and 21:00 stay empty.
+
+- Drafted 2026-12-08, waiting for Gate 2: `perfume-cologne-on-a-plane-tsa` (12/11 15:00 KST), `toothpaste-on-a-plane-tsa` (12/11 21:00 KST, fallback APO/FPO). Not chosen: perfume mail (smallest demand, USPS wording conflicts). Sources already read for APO/FPO: USPS Military & Diplomatic Mail page and Customs Forms FAQ.
