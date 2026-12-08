@@ -8,16 +8,16 @@ status: draft
 date: 2026-12-08
 internal_link_candidates: tsa-3-1-1-liquids-rule and deodorant-on-a-plane-tsa (both published; each linked once in the body; decide at Gate 2)
 image: assets/optimized/perfume-cologne-on-a-plane-tsa.png
-image_alt: "Perfume and cologne on a plane: what TSA says. Carry-on bag: yes, in containers of 3.4 ounces (100 ml) or less; larger containers go in checked baggage, per TSA's liquids rule page. Checked bag: yes. FAA limits for these articles, per person with carry-on and checked baggage together: 2 kg (70 ounces) or 2 L (68 fluid ounces) in total, and 0.5 kg (18 ounces) or 500 ml (17 fluid ounces) per container. Sprays: protect the nozzle with a cap or other suitable means so it cannot release by accident. Sources: TSA Perfume and Cologne pages, TSA liquids rule, FAA PackSafe, 49 CFR 175.10, read Dec. 8, 2026."
+image_alt: "Perfume and cologne on a plane: what TSA says. Carry-on bag: yes, in containers of 3.4 ounces (100 ml) or less; larger containers go in checked baggage, per TSA's liquids rule page. Checked bag: yes. FAA limits for these articles, per person with carry-on and checked baggage together: 2 kg (70 ounces) or 2 L (68 fluid ounces) in total, and 0.5 kg (18 ounces) or 500 ml (17 fluid ounces) per container. Aerosol sprays: a permitted aerosol's release device (button or nozzle) must be protected by a cap or other suitable means so it cannot release by accident. Sources: TSA Perfume and Cologne pages, TSA liquids rule, FAA PackSafe, 49 CFR 175.10, read Dec. 8, 2026."
 ---
 
 # Perfume on a Plane: What TSA Says About Perfume and Cologne
 
-**Yes. TSA's pages list perfume and cologne as allowed in carry-on bags in containers of 3.4 ounces (100 ml) or less, and as allowed in checked bags. FAA limits also apply: a total per person across carry-on and checked baggage, and a maximum size for each container.** TSA's pages also say a spray nozzle must be protected so it cannot release by accident.
+**Yes. TSA's pages list perfume and cologne as allowed in carry-on bags in containers of 3.4 ounces (100 ml) or less, and as allowed in checked bags. FAA limits also apply: a total per person across carry-on and checked baggage, and a maximum size for each container.** TSA's pages also say the release device (button or nozzle) of a permitted aerosol must be protected so it cannot release by accident.
 
 This article is based on TSA's Perfume and Cologne "What Can I Bring?" pages, TSA's liquids rule page, the FAA's PackSafe page on medicinal and toiletry articles and the FAA rule it points to, 49 CFR 175.10(a)(1), all read on December 8, 2026. It does not cover mailing perfume, an airline's own rules, other countries' rules or duty-free purchases. For the rule behind the 3.4-ounce figure, see our [TSA 3-1-1 liquids rule article](https://statesideexplained.com/tsa-3-1-1-liquids-rule/).
 
-![Perfume and cologne on a plane: what TSA says. Carry-on bag: yes, in containers of 3.4 ounces (100 ml) or less; larger containers go in checked baggage, per TSA's liquids rule page. Checked bag: yes. FAA limits for these articles, per person with carry-on and checked baggage together: 2 kg (70 ounces) or 2 L (68 fluid ounces) in total, and 0.5 kg (18 ounces) or 500 ml (17 fluid ounces) per container. Sprays: protect the nozzle with a cap or other suitable means so it cannot release by accident. Sources: TSA Perfume and Cologne pages, TSA liquids rule, FAA PackSafe, 49 CFR 175.10, read Dec. 8, 2026.](assets/optimized/perfume-cologne-on-a-plane-tsa.png)
+![Perfume and cologne on a plane: what TSA says. Carry-on bag: yes, in containers of 3.4 ounces (100 ml) or less; larger containers go in checked baggage, per TSA's liquids rule page. Checked bag: yes. FAA limits for these articles, per person with carry-on and checked baggage together: 2 kg (70 ounces) or 2 L (68 fluid ounces) in total, and 0.5 kg (18 ounces) or 500 ml (17 fluid ounces) per container. Aerosol sprays: a permitted aerosol's release device (button or nozzle) must be protected by a cap or other suitable means so it cannot release by accident. Sources: TSA Perfume and Cologne pages, TSA liquids rule, FAA PackSafe, 49 CFR 175.10, read Dec. 8, 2026.](assets/optimized/perfume-cologne-on-a-plane-tsa.png)
 
 ## What the two TSA pages say
 
@@ -42,7 +42,7 @@ The FAA's PackSafe page on medicinal and toiletry articles names perfumes and co
 
 The two figures in each pair are different measures: the first is by mass (kilograms and ounces) and the second is by volume (liters or milliliters and fluid ounces). The eCFR labels them "by mass" and "by volume." The total applies to the articles the paragraph covers, taken together, so perfume counts toward the same total as the other medicinal and toilet articles on the FAA's list, not toward a total for all cosmetics. Our [deodorant article](https://statesideexplained.com/deodorant-on-a-plane-tsa/) shows the same FAA wording on TSA's aerosol and liquid deodorant pages. The TSA pages do not cite the paragraph by number, so this article does not say TSA applies exactly this text.
 
-## Sprays and release devices
+## Aerosol release devices
 
 Both pages say permitted aerosol release devices (button or nozzle) must be protected by caps or other suitable means to prevent accidental release. 49 CFR 175.10(a)(1) says the same about the release devices on aerosols, and adds that the release of gas must not cause extreme annoyance or discomfort to crew members. The pages do not say which kinds of perfume sprayers count as aerosols.
 

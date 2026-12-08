@@ -2149,3 +2149,7 @@ At 9:20 AM KST the published post (WP 234, scheduled 9 AM KST, not published man
 
 ## 2026-12-08: 12/11 21:00 slot replaced with APO/FPO
 - Draft `how-to-ship-to-apo-fpo-address-usps` written from USPS pages read directly (Military & Diplomatic Mail, Customs Forms, FAQ, Restrictions tool). Demand: Trends relative index, lower than perfume, seasonal; volume unconfirmed. Toothpaste stays on HOLD. Nothing created in WordPress for perfume or APO yet; both wait for ChatGPT Gate 2 after the push.
+
+## 2026-12-08: Gate 2 round 2 on the 12/11 drafts (1d524ce)
+- Perfume and cologne: FAA per-person fix passed; one wording fix (aerosol release device) applied with new image and alt. ChatGPT still did not read the TSA item pages.
+- APO/FPO: FIX applied (rank and ZIP wording, 2976-R vs 2976/2976-A explained from IMM 123 and the 2019 Postal Bulletin, 09021 list shortened with exceptions, tool screen not claimed as independently verified). Waiting for the push and re-review. WordPress not touched.
