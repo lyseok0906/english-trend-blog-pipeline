@@ -42,3 +42,11 @@ Basis: the user pasted the Touchless ID page text and two FAQ answers (activatio
 - Optional addition applied: TSA's FAQ suggests checking in and confirming the indicator at least 24 hours before the flight (present in the copied text).
 - Image and alt were not changed: they already say that if the photo does not match, an officer uses standard identity checks.
 - Still to do before scheduling: Gate 2 re-check of the new commit; re-read the TSA page (airline list may change), the internal links (REAL ID and PreCheck posts return 200; the renewal post's link to this one only after this post is public), and WordPress state.
+
+## 2026-12-08: scheduled (WP 308)
+
+- ChatGPT Gate 2 PASS on be04e1f (Touchless ID post only; renewal and ConfirmID not covered).
+- Re-read right before scheduling: tsa.gov/touchless-id unchanged (six airlines American, Alaska, Delta, Hawaiian, Southwest, United; 3-5 minute activation; REAL ID-compliant physical ID; 24-hour deletion; no-match goes to standard identity verification; 24-hour check-in tip).
+- Built from be04e1f: post 308, media 307, category 5, comments and pings closed, Rank Math keyword and description set (151 chars). PNG hash repo = WP = 63713836a6ece204; alt equals front matter (507 chars); internal links /tsa-precheck-what-it-changes/ and /real-id-to-fly-what-tsa-accepts/ return 200; editor 21 blocks, 0 invalid; previews at 320 and 375 px no page overflow; one H1; no comment form.
+- Scheduled 2026-12-10 09:00 KST (date_gmt 2026-12-10T00:00:00, site time 2026-12-09 19:00); status `future` re-read. Future list: 299, 302, 305, 308.
+- Live QA reminder 2026-12-10 00:20 UTC (trig_01Nh5519bNCskqbmQaYtyWwD). The renewal post may link here only after this post is public.

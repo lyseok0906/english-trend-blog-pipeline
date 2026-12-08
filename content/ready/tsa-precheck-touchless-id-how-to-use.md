@@ -4,7 +4,10 @@ slug: tsa-precheck-touchless-id-how-to-use
 meta_description: "TSA says PreCheck members with a valid passport can opt in through six airlines or Google Wallet, and must still carry a REAL ID-compliant physical ID."
 category: Airport security rules
 focus_keyword: tsa precheck touchless id
-status: draft
+status: ready
+wp_post_id: 308
+wp_media_id: 307
+wp_scheduled_for: 2026-12-10T09:00:00+09:00 (date_gmt 2026-12-10T00:00:00, site time 2026-12-09 19:00)
 date: 2026-12-08
 internal_link_candidates: tsa-precheck-what-it-changes and real-id-to-fly-what-tsa-accepts (both published; each linked once in the body; decide at Gate 2)
 image: assets/optimized/tsa-precheck-touchless-id-how-to-use.png

@@ -2121,3 +2121,8 @@ At 9:20 AM KST the published post (WP 234, scheduled 9 AM KST, not published man
 - Gate 2: the user copied four TSA pages into ChatGPT (independent of Claude's excerpts); ChatGPT asked for four edits (3.4 oz header versus text wording, drop "856 links" and narrow the "only statement" claim, drop the Holiday lights row, check the image); applied in be95e5e; ChatGPT PASS on be95e5e for this post only.
 - WP 305 (media 304) scheduled 2026-12-09 15:00 KST (date_gmt 06:00, site time 01:00), `future` re-read; TSA sources re-read right before scheduling, no change. Live QA 06:20 UTC on 12/9. Details in the QA file.
 - Remaining TSA posts (Touchless ID 12/10 09:00, renewal 12/10 15:00, ConfirmID 12/11 09:00) are not scheduled: independent check still pending (see `docs/tsa-independent-check-2026-12-08.md`).
+
+## 2026-12-08: Touchless ID post scheduled (WP 308)
+
+- ChatGPT Gate 2 PASS on be04e1f for the Touchless ID post only. Scheduled for 2026-12-10 09:00 KST (date_gmt 00:00, site time 2026-12-09 19:00), `future` re-read. Live QA at 00:20 UTC on 12/10. Details in `editorial/qa/tsa-precheck-touchless-id-how-to-use.md`.
+- Renewal and ConfirmID are not scheduled: they need user-copied TSA text and their own Gate 2. The renewal-to-Touchless link is added only after WP 308 is public.

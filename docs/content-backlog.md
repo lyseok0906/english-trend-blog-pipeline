@@ -119,6 +119,7 @@ Pilot 12 plan: 12 published + 0 ready + 0 draft + 0 briefs = 12 slots, 4 per lan
 - Scheduled: `usps-christmas-eve-christmas-day-2026` (WP 299, 12/8 21:00 KST, Gate 2 PASS on a0d0b4d; file in `content/ready`).
 - Scheduled: `usps-letters-to-santa-operation-santa` (WP 302, 12/9 09:00 KST, Gate 2 PASS on 7b232d0; Christmas link added after WP 299 is public).
 - Scheduled: `wrapped-gifts-and-snow-globes-on-a-plane-tsa` (WP 305, 12/9 15:00 KST, Gate 2 PASS on be95e5e from user-copied TSA text).
-- Drafted, HOLD for independent TSA check: `tsa-precheck-touchless-id-how-to-use` (12/10 09:00), `tsa-precheck-renewal-how-it-works` (12/10 15:00). Demand: Trends relative index only; volume and our Search Console unconfirmed. See `docs/candidates-2026-12-08-to-12-11.md`.
+- Scheduled 2026-12-08: `tsa-precheck-touchless-id-how-to-use` (WP 308, 12/10 09:00 KST, Gate 2 PASS on be04e1f).
+- Drafted, HOLD for independent TSA check: `tsa-precheck-renewal-how-it-works` (12/10 15:00). Demand: Trends relative index only; volume and our Search Console unconfirmed. See `docs/candidates-2026-12-08-to-12-11.md`.
 - Drafted: `tsa-confirmid-45-fee-how-it-works` (12/11 09:00; overlap with the REAL ID post flagged). Open: 12/11 15:00 and 21:00.
 - Not selected: USPS price increase 2027 (covered by the fuel surcharge post), USPS text scam, delivered but not received, tracking not updating, New Year's Day, TSA hand warmers, TSA PreCheck cost (folded into renewal). Improve instead of new post: `usps-hold-mail-how-it-works` (largest USPS term in Trends, 566 impressions, no clicks).
