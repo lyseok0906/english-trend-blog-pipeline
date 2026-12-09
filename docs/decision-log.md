@@ -2165,3 +2165,7 @@ At 9:20 AM KST the published post (WP 234, scheduled 9 AM KST, not published man
 
 ## 2026-12-08: Christmas link added to the Santa post (WP 302)
 - WP 299 was public at 12:00 UTC, so the held-back sentence linking to it was added to WP 302 (content only; status future, scheduled 12/9 09:00 KST unchanged). See `editorial/qa/usps-letters-to-santa-operation-santa.md`.
+
+## 2026-12-09: live QA, WP 302 (Letters to Santa)
+- Published at 00:00 UTC; all checks pass (see `editorial/qa/usps-letters-to-santa-operation-santa.md`). Operation Santa site (adopters until 8 p.m. ET on Dec. 12) and Postal Bulletin 22714 re-read: no change. No edit needed.
+- ee20443 (WP 299 QA) and 169fc31 (WP 302 link record) were already pushed; only this record is local.
