@@ -2173,3 +2173,7 @@ At 9:20 AM KST the published post (WP 234, scheduled 9 AM KST, not published man
 ## 2026-12-09: live QA, WP 305 (wrapped gifts and snow globes)
 - Published at 06:00 UTC; all checks pass (see `editorial/qa/wrapped-gifts-and-snow-globes-on-a-plane-tsa.md`). TSA pages and the Dec 17, 2025 release re-read: no change. No edit.
 - Observation: all seven Stateside posts (299, 305, 308, 311, 314, 317, 319) show `modified_gmt` between 06:49 and 06:58 UTC on 12/8 with no new revision and unchanged content, status and dates. Cause not identified. WP 311 still lacks the Touchless sentence by design (reminder trig_01BFdEsSLqyMaFNgHiyuyGpm, 12/10 00:35 UTC).
+
+## 2026-12-10: live QA, WP 308 (Touchless ID)
+- Published at 00:00 UTC by the scheduler; all checks pass (see `editorial/qa/tsa-precheck-touchless-id-how-to-use.md`). TSA Touchless ID page and two FAQ answers re-read: no change. No edit.
+- WP 308 is public, so the Touchless sentence can be added to WP 311 (task at 00:35 UTC).

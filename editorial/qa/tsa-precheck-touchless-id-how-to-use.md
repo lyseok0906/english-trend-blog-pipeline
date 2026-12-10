@@ -50,3 +50,17 @@ Basis: the user pasted the Touchless ID page text and two FAQ answers (activatio
 - Built from be04e1f: post 308, media 307, category 5, comments and pings closed, Rank Math keyword and description set (151 chars). PNG hash repo = WP = 63713836a6ece204; alt equals front matter (507 chars); internal links /tsa-precheck-what-it-changes/ and /real-id-to-fly-what-tsa-accepts/ return 200; editor 21 blocks, 0 invalid; previews at 320 and 375 px no page overflow; one H1; no comment form.
 - Scheduled 2026-12-10 09:00 KST (date_gmt 2026-12-10T00:00:00, site time 2026-12-09 19:00); status `future` re-read. Future list: 299, 302, 305, 308.
 - Live QA reminder 2026-12-10 00:20 UTC (trig_01Nh5519bNCskqbmQaYtyWwD). The renewal post may link here only after this post is public.
+
+## 2026-12-10: live QA after publish (WP 308)
+
+Checked logged out (credentials omitted, no-store, cache-buster) from the built-in browser at about 00:21 UTC, 21 minutes after the scheduled time.
+
+- REST: status `publish`, date_gmt 2026-12-10T00:00:00 (published by the scheduler); modified_gmt 2026-12-08T06:56:00, no edit since scheduling.
+- Page: HTTP 200, canonical self, one H1, robots index/follow, no comment form. Title and meta description (151 chars) equal the front matter.
+- Image: PNG hash prefix 63713836a6ece204 (280,892 bytes) equals the repo; alt (507 chars) equals the front matter.
+- Links: /tsa-precheck-what-it-changes/ and /real-id-to-fly-what-tsa-accepts/ return 200; the category link and a related-post link returned 200 as well.
+- In the post sitemap and in the feed.
+- 375 px and 320 px: no horizontal page scroll (scrollWidth equals the viewport; the table fits its box).
+- TSA re-read (built-in browser): tsa.gov/touchless-id, the activation-time FAQ and the no-match FAQ are unchanged from 2026-12-08: requirements (current PreCheck traveler, valid passport, active profile with a participating airline or Google Wallet), six airlines (American, Alaska, Delta, Hawaiian, Southwest, United), opt-in and Google Wallet steps, indicator on the mobile boarding pass, REAL ID-compliant physical ID carried and shown if asked, photo and data deleted within 24 hours of scheduled departure, 3-5 minutes with KTN, passport number and consent already saved, standard identity verification when no match. The page shows no update date.
+- Not checked: Google indexing, traffic, ad display. The web-fetch helper could not open tsa.gov, so the page was read in the browser.
+- Result: pass; no edit to the live post. The renewal post (WP 311) may now link to this post (see the 00:35 UTC task).
