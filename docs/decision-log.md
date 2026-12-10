@@ -2180,3 +2180,6 @@ At 9:20 AM KST the published post (WP 234, scheduled 9 AM KST, not published man
 
 ## 2026-12-10: Touchless ID link added to WP 311
 - WP 308 was public at 00:00 UTC, so the Touchless ID sentence was added to the renewal post (WP 311, still `future`, 06:00 UTC) via REST at 00:36 UTC. Only that clause changed; status and date unchanged; link returns 200. Repo `content/ready` already had the text. See `editorial/qa/tsa-precheck-renewal-how-it-works.md`.
+
+## 2026-12-10: live QA, WP 311 (PreCheck renewal)
+- Published at 06:00 UTC; all checks pass (see `editorial/qa/tsa-precheck-renewal-how-it-works.md`), including the Touchless ID link added at 00:36 UTC. TSA renewal page prices and the eight FAQ answers re-read: no change. No edit.

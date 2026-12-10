@@ -52,3 +52,17 @@ Re-read https://www.tsa.gov/precheck/renew and the TSA FAQ pages directly. Match
 - At 00:36 UTC the single paragraph in "If your membership expires" was extended through REST (content only) to end: "..., and for the newer opt-in feature that requires an active membership, see our [Touchless ID article](https://statesideexplained.com/tsa-precheck-touchless-id-how-to-use/)." This is the text already in `content/ready/tsa-precheck-renewal-how-it-works.md`.
 - Re-read after the update: status `future`, date_gmt 2026-12-10T06:00:00 unchanged, comments and pings closed; the only difference from the previous content is the added clause (+182 characters, nothing removed); the new link returns 200 logged out. The link is internal, no target attribute.
 - The post publishes at 06:00 UTC (15:00 KST); live QA at 06:20 UTC will check the link on the public page.
+
+## 2026-12-10: live QA after publish (WP 311)
+
+Checked logged out (credentials omitted, no-store, cache-buster) from the built-in browser at about 06:21 UTC, 21 minutes after the scheduled time.
+
+- REST: status `publish`, date_gmt 2026-12-10T06:00:00 (published by the scheduler); modified_gmt 2026-12-10T00:36:00 is the Touchless link edit made before publishing; comments closed.
+- Page: HTTP 200, canonical self, one H1, robots index/follow, no comment form. Title, meta description (145 chars) and alt (426 chars) equal the front matter in `content/ready`.
+- Image: PNG hash prefix 4884de6b59f79019 (258,511 bytes) equals the repo.
+- Links: category, /tsa-precheck-what-it-changes/ and the new /tsa-precheck-touchless-id-how-to-use/ link all return 200; the Touchless link is present in the body. Eight TSA links are external and were not fetched from the site.
+- In the post sitemap and in the feed.
+- 375 px: no horizontal page scroll (scrollWidth 375; table 315/315).
+- TSA re-read (built-in browser): tsa.gov/precheck/renew shows the same prices: CLEAR online $72.95 / in person $84.95 (renew free when joining CLEAR+, one-time code $146), IDEMIA $58.75 / $66.75, Telos $69.95 / $58.75. All eight FAQ pages still return 200 and match the article: online renewal up to six months before expiry, recommended at least 60 days before, renewals keep the same KTN, any provider may be chosen, in-person renewal when a name change has not gone through TSA's process (up to 45 days), notices at six months, three months, one month and two weeks, an expired KTN gets no PreCheck on the boarding pass, 5-year membership.
+- Not checked: 320 px (not requested for this run; 12/8 build check passed), Google indexing, traffic, ad display.
+- Result: pass; no edit to the live post.
