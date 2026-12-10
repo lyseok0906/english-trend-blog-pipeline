@@ -45,3 +45,10 @@ Re-read https://www.tsa.gov/precheck/renew and the TSA FAQ pages directly. Match
 - Built from 341ac3f: post 311, media 310, category 5, comments and pings closed, Rank Math keyword `tsa precheck renewal` and description set (145 chars; preview head equals front matter). PNG hash repo = WP = 4884de6b59f79019; alt 426 chars equals front matter. Editor 27 blocks, 0 invalid; previews 320 px (table 260/260) and 375 px (315/315), no page overflow; one H1; no comment form; /tsa-precheck-what-it-changes/ returns 200.
 - Touchless ID link NOT included at build (WP 308 not public yet). Reminder 2026-12-10 00:35 UTC (trig_01BFdEsSLqyMaFNgHiyuyGpm) adds it only if WP 308 is public.
 - Scheduled 2026-12-10 15:00 KST (date_gmt 2026-12-10T06:00:00, site time 2026-12-10 01:00), status `future` re-read. Future list: 299, 302, 305, 308, 311. Live QA reminder 06:20 UTC (trig_0145KvpZ6ExAiE2oa3g313Ev).
+
+## 2026-12-10: Touchless ID link added to WP 311 (before publish)
+
+- Condition met: WP 308 (Touchless ID) was public (status publish, HTTP 200 logged out, date_gmt 2026-12-10T00:00:00; live QA passed at 00:21 UTC).
+- At 00:36 UTC the single paragraph in "If your membership expires" was extended through REST (content only) to end: "..., and for the newer opt-in feature that requires an active membership, see our [Touchless ID article](https://statesideexplained.com/tsa-precheck-touchless-id-how-to-use/)." This is the text already in `content/ready/tsa-precheck-renewal-how-it-works.md`.
+- Re-read after the update: status `future`, date_gmt 2026-12-10T06:00:00 unchanged, comments and pings closed; the only difference from the previous content is the added clause (+182 characters, nothing removed); the new link returns 200 logged out. The link is internal, no target attribute.
+- The post publishes at 06:00 UTC (15:00 KST); live QA at 06:20 UTC will check the link on the public page.

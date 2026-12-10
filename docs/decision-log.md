@@ -2177,3 +2177,6 @@ At 9:20 AM KST the published post (WP 234, scheduled 9 AM KST, not published man
 ## 2026-12-10: live QA, WP 308 (Touchless ID)
 - Published at 00:00 UTC by the scheduler; all checks pass (see `editorial/qa/tsa-precheck-touchless-id-how-to-use.md`). TSA Touchless ID page and two FAQ answers re-read: no change. No edit.
 - WP 308 is public, so the Touchless sentence can be added to WP 311 (task at 00:35 UTC).
+
+## 2026-12-10: Touchless ID link added to WP 311
+- WP 308 was public at 00:00 UTC, so the Touchless ID sentence was added to the renewal post (WP 311, still `future`, 06:00 UTC) via REST at 00:36 UTC. Only that clause changed; status and date unchanged; link returns 200. Repo `content/ready` already had the text. See `editorial/qa/tsa-precheck-renewal-how-it-works.md`.
